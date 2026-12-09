@@ -60,7 +60,9 @@ export function Link({ to, href, replace, ...rest }: LinkProps) {
   };
   
   // For external links or same-page navigation, use default behavior
-  return <NextLink href={url} replace={replace} scroll {...(rest as any)} onClick={handleClick} />;
+  // prefetch disabled: internal links do a full page load anyway (see handleClick),
+  // so prefetching /_next/data + chunks for every visible link was wasted requests.
+  return <NextLink href={url} replace={replace} scroll prefetch={false} {...(rest as any)} onClick={handleClick} />;
 }
 
 export type NavLinkProps = Omit<LinkProps, "className"> & {
