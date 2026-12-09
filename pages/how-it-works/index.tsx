@@ -11,7 +11,7 @@ export default function HowItWorks() {
           <Crumbs items={[{ name: 'Home', href: '/' }, { name: 'How it works', href: '/how-it-works' }]} />
           <h1 className="x-h1">From search <em>to a booked chair</em></h1>
           <p className="x-lead">No account is needed to search or to send a request.</p>
-          <div className="x-chips"><A className="x-btn" href="/search">Find a dentist</A><A className="x-btn ghost" href="/claim-profile">I run a practice</A></div>
+          <div className="x-chips"><A className="x-btn" href="/find-a-dentist">Find a dentist</A><A className="x-btn ghost" href="/claim-profile">I run a practice</A></div>
         </div>
         <div className="x-window">
           <div className="x-window-head"><h2>For patients</h2></div>

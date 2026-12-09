@@ -434,7 +434,7 @@ const BlogPostPage = ({ initialPost, initialRelatedPosts }: BlogPostPageProps) =
   return (
     <PageLayout>
       <SEOHead
-        title={(post.seo_title || post.title).replace(/\s*[–—:|-]\s*(Expert Guide|Dentist[- ]Recommended)\s*$/i, '')}
+        title={(post.seo_title || post.title).replace(/(\s*[–—:|-])?\s+(Expert Guide|Dentist[- ]Recommended)\s*$/i, '')}
         noindex={isRankingList(post.title)}
         description={post.seo_description || post.excerpt || `Read "${post.title}" on AppointPanda's dental health blog.`}
         canonical={`/blog/${post.slug}/`}

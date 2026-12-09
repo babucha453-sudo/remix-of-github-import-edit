@@ -2,14 +2,14 @@
 // signal is the practice's own name (for example "Boston Orthodontics").
 export type SpecialtyKey = 'orthodontics' | 'pediatric' | 'surgery' | 'periodontics' | 'endodontics' | 'cosmetic' | 'prosthodontics';
 
-export const SPECIALTIES: { key: SpecialtyKey; label: string; plural: string; match: RegExp }[] = [
-  { key: 'orthodontics', label: 'Orthodontics', plural: 'orthodontic practices', match: /orthodont|\bbraces\b|\baligners?\b|invisalign/i },
-  { key: 'pediatric', label: 'Pediatric', plural: 'children’s dental practices', match: /pediatric|pedodont|\bchildren|\bkids?\b|kid['’]s/i },
-  { key: 'surgery', label: 'Oral surgery', plural: 'oral surgery and implant practices', match: /oral\b.*surg|maxillofacial|implant/i },
-  { key: 'periodontics', label: 'Gum care', plural: 'periodontal practices', match: /periodont|\bperio\b/i },
-  { key: 'endodontics', label: 'Root canal', plural: 'endodontic practices', match: /endodont|root canal/i },
-  { key: 'cosmetic', label: 'Cosmetic', plural: 'cosmetic dentistry practices', match: /cosmetic|a?esthetic/i },
-  { key: 'prosthodontics', label: 'Dentures', plural: 'prosthodontic and denture practices', match: /prosthodont|denture/i },
+export const SPECIALTIES: { key: SpecialtyKey; label: string; who: string; plural: string; match: RegExp }[] = [
+  { key: 'orthodontics', label: 'Orthodontics', who: 'Orthodontists', plural: 'orthodontic practices', match: /orthodont|\bbraces\b|\baligners?\b|invisalign/i },
+  { key: 'pediatric', label: 'Pediatric', who: 'Pediatric dentists', plural: 'children’s dental practices', match: /pediatric|pedodont|\bchildren|\bkids?\b|kid['’]s/i },
+  { key: 'surgery', label: 'Oral surgery', who: 'Oral surgeons and implant dentists', plural: 'oral surgery and implant practices', match: /oral\b.*surg|maxillofacial|implant/i },
+  { key: 'periodontics', label: 'Gum care', who: 'Periodontists (gum care)', plural: 'periodontal practices', match: /periodont|\bperio\b/i },
+  { key: 'endodontics', label: 'Root canal', who: 'Endodontists (root canals)', plural: 'endodontic practices', match: /endodont|root canal/i },
+  { key: 'cosmetic', label: 'Cosmetic', who: 'Cosmetic dentists', plural: 'cosmetic dentistry practices', match: /cosmetic|a?esthetic/i },
+  { key: 'prosthodontics', label: 'Dentures', who: 'Denture specialists', plural: 'prosthodontic and denture practices', match: /prosthodont|denture/i },
 ];
 
 export const specialtyOf = (name: string): SpecialtyKey[] => SPECIALTIES.filter((s) => s.match.test(name)).map((s) => s.key);

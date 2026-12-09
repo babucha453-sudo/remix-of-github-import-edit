@@ -1,0 +1,502 @@
+{
+ "delta-dental": {
+  "name": "Delta Dental",
+  "about": "Delta Dental is a national system of independent Delta Dental companies that sell dental coverage through employers, health insurance marketplaces and directly to individuals. PPO plans let you see any licensed dentist but usually cost less in network. Premier is a second, separate network. DeltaCare USA is an HMO-style plan where you use an assigned or chosen network dentist. Benefits, limits and waiting periods depend on your specific plan, not just the Delta Dental name.",
+  "networks": [
+   "Delta Dental PPO",
+   "Delta Dental Premier",
+   "Delta Dental PPO plus Premier",
+   "DeltaCare USA (HMO-style)"
+  ],
+  "directory": "https://www.deltadental.com/us/en/member/find-a-dentist.html",
+  "questions": [
+   {
+    "q": "What is the difference between Delta Dental PPO and Premier?",
+    "a": "Both are Delta Dental networks with contracted dentists. PPO dentists generally agree to lower fees, so your share is often lower with them. The Premier network is broader in many areas but usually discounts less. Your plan documents say which networks count as in network for you."
+   },
+   {
+    "q": "How do I check whether a dentist takes my Delta Dental plan?",
+    "a": "Search the Delta Dental directory using the exact network named on your ID card or benefits summary, then call the office. Ask whether the dentist participates in that network, not just whether they \"take Delta Dental,\" and whether they are accepting new patients."
+   },
+   {
+    "q": "Does Delta Dental cover implants, crowns or braces?",
+    "a": "It depends on the plan your employer or you bought. Check your benefits summary for covered services, waiting periods, the annual maximum and any orthodontic benefit. Before major work, ask your dentist to request a pre-treatment estimate so you can see what the plan expects to pay."
+   }
+  ],
+  "states": {
+   "ca": {
+    "title": "Delta Dental of California",
+    "body": "Delta Dental of California serves Californians with PPO plans and the DeltaCare USA HMO-style plan. It is one of the dental insurers on Covered California for 2027. State employees also see a change: starting January 1, 2027, CalHR offers dental through Delta Dental and MetLife, and the Delta Dental PPO plans take new names. Check which network your ID card shows, because a DeltaCare USA member and a PPO member need different dentist searches. DeltaCare USA members have a separate customer service line, 800-422-4234.",
+    "directory": "https://www.deltadentalins.com/find-a-dentist",
+    "phone": "888-335-8227"
+   },
+   "ma": {
+    "title": "Delta Dental of Massachusetts",
+    "body": "Delta Dental of Massachusetts covers people through employers, individual and family plans, and the Massachusetts Health Connector, where it is one of the dental carriers alongside Altus Dental. Phone support depends on how you got coverage: employer and Health Connector members call 800-872-0500, while people who bought an individual plan directly call 888-899-3734. Use the Find a Dentist tool and choose the network that matches your plan, since Health Connector EPO-type plans and PPO plans do not work the same way out of network.",
+    "directory": "https://www.deltadentalma.com/fad/search",
+    "phone": "800-872-0500"
+   },
+   "ct": {
+    "title": "Delta Dental of Connecticut",
+    "body": "Delta Dental of Connecticut has an office in Glastonbury and offers employer and individual dental plans. Its dentist search lets you filter by Delta Dental PPO, Premier, or PPO plus Premier, so match the filter to the plan name on your ID card. If you are a State of Connecticut employee, note that state dental plans are administered by Cigna, not Delta Dental. HUSKY Health members also use a different system, the Connecticut Dental Health Partnership.",
+    "directory": "https://www.deltadental.com/us/en/member/find-a-dentist.html",
+    "phone": "800-452-9310"
+   },
+   "nj": {
+    "title": "Delta Dental of New Jersey",
+    "body": "Delta Dental of New Jersey sells employer and individual dental coverage, and the state lists Delta Dental among carriers certified for stand-alone individual dental plans, which can be bought through Get Covered New Jersey or directly. Many group members have PPO plus Premier, which counts both networks. Use the Find a Dentist tool on the New Jersey company's website and select your plan's network. NJ FamilyCare members get dental through their Medicaid health plan instead.",
+    "directory": "https://www.deltadental.com/us/en/member/find-a-dentist.html",
+    "phone": "800-452-9310"
+   }
+  }
+ },
+ "metlife": {
+  "name": "MetLife",
+  "about": "MetLife is an insurance company whose dental coverage is most often offered as an employee or retiree benefit. Its PPO plans use the PDP Plus network: you may see any licensed dentist, but in-network dentists accept negotiated fees. In some states MetLife also has Dental HMO or managed care plans, where you choose a primary care dentist in the network. Your employer's plan design decides what is covered, the yearly limit and any waiting periods.",
+  "networks": [
+   "PDP Plus (PPO)",
+   "Dental HMO / Managed Care (CA, FL, NJ, NY and TX only)"
+  ],
+  "directory": "https://www.metlife.com/insurance/dental-insurance/",
+  "questions": [
+   {
+    "q": "What is the MetLife PDP Plus network?",
+    "a": "PDP Plus is MetLife's PPO dental network. Dentists in it have agreed to negotiated fees. With a PPO plan you can still visit an out-of-network dentist, but you will usually pay more. Select PDP Plus when searching if that is the network listed in your plan materials."
+   },
+   {
+    "q": "Do I need a MetLife dental ID card to see a dentist?",
+    "a": "Many offices can verify MetLife coverage without a card using your name, date of birth and identifying details, but practices differ. Call ahead, give the office your employer or group name, and ask them to confirm eligibility and network status before your visit."
+   },
+   {
+    "q": "What is the difference between MetLife's dental PPO and DHMO?",
+    "a": "A PPO lets you choose any licensed dentist and rewards staying in network. A Dental HMO requires you to select a primary care dentist from its network, who handles your care. The HMO option is only sold in certain states, so check which type your plan is."
+   }
+  ],
+  "states": {
+   "ca": {
+    "title": "MetLife Dental in California",
+    "body": "In California you may have either a MetLife PPO plan or a Dental HMO; the HMO benefits are provided by SafeGuard Health Plans, a MetLife company. State employees should check their 2027 enrollment: from January 1, 2027, CalHR offers MetLife and Delta Dental for both HMO and PPO dental, and members of some older MetLife HMO options are moved to MetLife Select DHMO if they made no other choice. HMO members must use their selected network dentist.",
+    "directory": "https://www.metlife.com/insurance/dental-insurance/",
+    "phone": "800-942-0854"
+   },
+   "ma": {
+    "title": "MetLife Dental in Massachusetts",
+    "body": "MetLife's Dental HMO is not sold in Massachusetts, so MetLife coverage here is generally the PPO using the PDP Plus network. If you are covered through the state's Group Insurance Commission, check your card: the GIC Retiree Dental Plan moved from MetLife to Altus Dental on July 1, 2025, and GIC's 2026-2027 materials name Altus as its dental carrier. Private employers may still offer MetLife, so confirm your carrier with your benefits office before searching for a dentist.",
+    "directory": "https://www.metlife.com/insurance/dental-insurance/",
+    "phone": "800-942-0854"
+   },
+   "ct": {
+    "title": "MetLife Dental in Connecticut",
+    "body": "Connecticut is not among the states where MetLife sells its Dental HMO, so members here are typically on a PPO plan with the PDP Plus network. That means no assigned primary care dentist, though your out-of-pocket cost is usually lower with an in-network office. Coverage comes mainly through employers, and each employer chooses its own benefit levels. Check your plan summary, then confirm with the dental office that it participates in PDP Plus.",
+    "directory": "https://www.metlife.com/insurance/dental-insurance/",
+    "phone": "800-942-0854"
+   },
+   "nj": {
+    "title": "MetLife Dental in New Jersey",
+    "body": "New Jersey is one of the few states where MetLife offers a managed care dental option as well as its PPO. In New Jersey, these plans are Dental Plan Organization products provided by MetLife Health Plans and Metropolitan Life Insurance Company. If you have that option, you select a primary care dentist from its network, which is separate from PDP Plus. PPO members should search PDP Plus. Your ID card or benefits summary shows which of the two you have.",
+    "directory": "https://www.metlife.com/insurance/dental-insurance/",
+    "phone": "800-942-0854"
+   }
+  }
+ },
+ "cigna": {
+  "name": "Cigna",
+  "about": "Cigna Healthcare offers dental coverage through employers and to individuals. Its dental PPO plans let you visit any licensed dentist, with lower costs in network, and use network tiers such as DPPO Advantage. Its Cigna Dental Care plan is an HMO-style option (DHMO) in which you choose a network general dentist, who refers you to specialists when needed. Not every plan type is sold everywhere, and covered services and limits vary by plan.",
+  "networks": [
+   "Cigna DPPO",
+   "Cigna DPPO Advantage",
+   "Total Cigna DPPO",
+   "Cigna Dental Care (DHMO)"
+  ],
+  "directory": "https://hcpdirectory.cigna.com/",
+  "questions": [
+   {
+    "q": "What is the difference between Cigna DPPO and DHMO?",
+    "a": "A DPPO plan lets you see any licensed dentist and pay less in network. A DHMO, called Cigna Dental Care, requires you to choose a network general dentist, and generally does not pay for care outside the network. The two use different directories, so check your plan type first."
+   },
+   {
+    "q": "How do I find a Cigna dentist?",
+    "a": "Sign in to myCigna.com so the search reflects your own plan, or use Cigna's public provider directory and choose the dental network named on your card. Then call the office to confirm it still participates and is taking new patients."
+   },
+   {
+    "q": "Do I have to choose a primary dentist with Cigna?",
+    "a": "Only with the DHMO-style Cigna Dental Care plan, where you select a network general dentist. PPO members do not need to name one. If you are unsure which you have, look at your ID card or plan documents, or call Cigna customer service."
+   }
+  ],
+  "states": {
+   "ca": {
+    "title": "Cigna Dental in California",
+    "body": "California members may have a Cigna dental PPO or the Cigna Dental Care HMO, which is offered here through Cigna Dental Health of California. HMO members need to pick a network general dentist before booking. If you have a problem with a dental HMO that Cigna's own grievance process does not resolve, the California Department of Managed Health Care runs a Help Center at 1-888-466-2219. For a dentist search, select the dental network exactly as it appears on your card.",
+    "directory": "https://hcpdirectory.cigna.com/",
+    "phone": "800-244-6224"
+   },
+   "ma": {
+    "title": "Cigna Dental in Massachusetts",
+    "body": "Massachusetts has a consumer rule worth knowing if your Cigna dental plan is fully insured rather than self-funded by your employer: dental carriers must spend at least 83% of premium on care and quality improvement, or refund the difference. It does not change which dentists are in network or what your plan covers. To find care, search Cigna's directory using your dental network name, or sign in to myCigna.com, then confirm participation directly with the office.",
+    "directory": "https://hcpdirectory.cigna.com/",
+    "phone": "800-244-6224"
+   },
+   "ct": {
+    "title": "Cigna Dental in Connecticut (including State of Connecticut plans)",
+    "body": "Cigna administers all State of Connecticut employee dental plans, and the state reported no dental coverage changes for the July 2026 to June 2027 plan year. The options are Basic and Enhanced PPO plans, which allow any dentist or specialist for covered services, and a Total Care DHMO that is closed to new enrollment. State plan details are on the Care Compass website. If your Cigna coverage comes from a private employer, benefits will differ, so use your own plan documents.",
+    "directory": "https://hcpdirectory.cigna.com/",
+    "phone": "800-244-6224"
+   },
+   "nj": {
+    "title": "Cigna Dental in New Jersey",
+    "body": "In New Jersey, Cigna's HMO-style dental plan is offered through Cigna Dental Health of New Jersey, and Cigna also covers employer groups with PPO plans. The distinction matters when booking: an HMO member generally needs to be seen by the chosen network general dentist, while a PPO member can pick any office and pays less in network. Check your card for the plan type, run the matching search, and ask the office to verify your eligibility before treatment.",
+    "directory": "https://hcpdirectory.cigna.com/",
+    "phone": "800-244-6224"
+   }
+  }
+ },
+ "aetna": {
+  "name": "Aetna",
+  "about": "Aetna, a CVS Health company, offers dental plans through employers and to individuals. The two main types work differently. A PPO plan lets you see any licensed dentist without referrals, and you usually pay less in network. A DMO (Dental Maintenance Organization) plan requires a primary care dentist from the DMO network, who generally refers you to specialists. Coverage, costs and availability depend on the plan and where you live or work.",
+  "networks": [
+   "Aetna Dental PPO",
+   "Aetna DMO (Dental Maintenance Organization)"
+  ],
+  "directory": "https://www.aetna.com/individuals-families/find-a-doctor.html",
+  "questions": [
+   {
+    "q": "What is an Aetna DMO dental plan?",
+    "a": "It is an HMO-style plan. You choose a primary care dentist in the DMO network for your routine care, and specialist visits generally need that dentist's referral, although orthodontist visits do not. Care from a dentist outside the network is usually not covered the way PPO care is."
+   },
+   {
+    "q": "How can I tell if a dentist is in network with Aetna?",
+    "a": "Log in to your Aetna member account before searching so results match your plan, or choose your plan type in the public directory. Because PPO and DMO networks differ, call the dental office and name your plan type to confirm before you book."
+   },
+   {
+    "q": "Is Aetna medical insurance the same as Aetna dental?",
+    "a": "Not necessarily. Dental is often a separate plan with its own ID information, network and limits, and some people have Aetna medical but another dental carrier. Medicare Advantage plans may include their own dental benefit. Check your plan documents or the number on your ID card."
+   }
+  ],
+  "states": {
+   "ca": {
+    "title": "Aetna Dental in California",
+    "body": "California members may have an Aetna PPO or a DMO plan; DMO coverage here involves Aetna Dental of California Inc. To enroll in the DMO you must live or work within its approved service area. DMO members choose a primary care dentist, so confirm that office is assigned to you before your visit. Unresolved problems with a dental HMO-type plan can be taken to the California Department of Managed Health Care Help Center at 1-888-466-2219. Member phone numbers are on your ID card.",
+    "directory": "https://www.aetna.com/individuals-families/find-a-doctor.html",
+    "phone": null
+   },
+   "ma": {
+    "title": "Aetna Dental in Massachusetts",
+    "body": "Aetna dental in Massachusetts is not equally available everywhere: DMO enrollment requires living or working in an approved service area, and the number of participating dentists varies by county. Search near your home or workplace before assuming there is a participating dentist close by. For fully insured dental plans, state law also requires carriers to spend at least 83% of premium on care and quality improvement or issue rebates. Use the number on your ID card for member help.",
+    "directory": "https://www.aetna.com/individuals-families/find-a-doctor.html",
+    "phone": null
+   },
+   "ct": {
+    "title": "Aetna Dental in Connecticut",
+    "body": "A common mix-up in Connecticut: Medicare-eligible State of Connecticut retirees get their medical coverage through an Aetna Medicare Advantage plan, but state dental plans are administered by Cigna. So a dentist search under Aetna would be the wrong one for that group. If your Aetna dental coverage comes from a private employer or an individual plan, search by your plan type (PPO or DMO) and use the member services number printed on your card.",
+    "directory": "https://www.aetna.com/individuals-families/find-a-doctor.html",
+    "phone": null
+   },
+   "nj": {
+    "title": "Aetna Dental in New Jersey (including SHBP/SEHBP)",
+    "body": "Aetna plays a large role for New Jersey public employees. In the State Health Benefits and School Employees' programs, Aetna and Horizon administer the Dental Expense Plan, a PPO, and the Aetna DMO is offered as a Dental Plan Organization that requires a primary dentist and in-network care. Which employers participate in state dental coverage varies, so check your enrollment. Private-sector Aetna members should follow their own plan documents and ID card.",
+    "directory": "https://www.aetna.com/individuals-families/find-a-doctor.html",
+    "phone": null
+   }
+  }
+ },
+ "guardian": {
+  "name": "Guardian",
+  "about": "Guardian (The Guardian Life Insurance Company of America) offers dental coverage through employers, to individuals and on some insurance marketplaces. Its PPO plans mostly use the DentalGuard Preferred network: you can see other dentists, but in-network dentists accept negotiated fees. In some states Guardian companies also offer managed care (DHMO) plans where you use a network primary dentist. Your certificate or benefits summary sets what is covered and the limits.",
+  "networks": [
+   "DentalGuard Preferred (PPO)",
+   "Local Elite (PPO)",
+   "Managed Dental Care / Managed DentalGuard (DHMO)"
+  ],
+  "directory": "https://www.guardianlife.com/find-a-dentist",
+  "questions": [
+   {
+    "q": "How do I find a Guardian DentalGuard Preferred dentist?",
+    "a": "Use Guardian's Find a Provider tool, choose \"PPO: DentalGuard Preferred\" if that network appears on your ID card, and enter your location. Cards showing a DHMO or prepaid network use the Managed Dental Care option instead. Always confirm participation with the dental office."
+   },
+   {
+    "q": "Does Guardian dental have waiting periods?",
+    "a": "Some plans do, especially for major work such as crowns or dentures, while others do not. It depends on the group contract or individual policy you have. Read your certificate or benefits summary, or ask Guardian member services, before scheduling expensive treatment."
+   },
+   {
+    "q": "Can I see an out-of-network dentist with Guardian?",
+    "a": "With a PPO plan, usually yes, though you may pay more because out-of-network dentists have not agreed to Guardian's negotiated fees and may bill the difference. Managed care (DHMO) plans generally require network dentists. Check your plan type before booking."
+   }
+  ],
+  "states": {
+   "ca": {
+    "title": "Guardian Dental in California",
+    "body": "California is one of the states where Guardian members may have managed care dental as well as a PPO. The HMO-style coverage is offered through Managed Dental Care, a Guardian subsidiary licensed as a California prepaid dental plan. Those members search under Managed Dental Care and use a network dentist; their service line is 1-800-273-3330. Employer PPO members use DentalGuard Preferred or the network on their card, with group dental member services at 1-800-541-7846.",
+    "directory": "https://www.guardianlife.com/find-a-dentist",
+    "phone": "800-541-7846"
+   },
+   "ma": {
+    "title": "Guardian Dental in Massachusetts",
+    "body": "Massachusetts members commonly get Guardian dental through work as a PPO plan. Check your ID card for the network name, then search it near home or work. If your plan is fully insured, the state's dental loss ratio law applies: carriers must put at least 83% of premium toward care and quality improvement or refund the shortfall. Group members can call 1-800-541-7846; individual policyholders should use the number on their plan materials.",
+    "directory": "https://www.guardianlife.com/find-a-dentist",
+    "phone": "800-541-7846"
+   },
+   "ct": {
+    "title": "Guardian Dental in Connecticut",
+    "body": "In Connecticut, confirm the network printed on your Guardian ID card, usually a DentalGuard PPO for employer plans, and search that exact network before booking. Group members can reach dental member services at 1-800-541-7846. If you have a claim dispute on an insured plan that Guardian does not resolve, the Connecticut Insurance Department's consumer helpline is 800-203-3447. Self-funded employer plans may follow different appeal routes, so ask your benefits office.",
+    "directory": "https://www.guardianlife.com/find-a-dentist",
+    "phone": "800-541-7846"
+   },
+   "nj": {
+    "title": "Guardian Dental in New Jersey",
+    "body": "New Jersey residents may meet Guardian in two ways. The state lists Guardian among carriers certified to sell stand-alone individual dental plans, available through Get Covered New Jersey or directly; exchange plan members can call 1-844-561-5600. Employer coverage may be a PPO or a managed care plan issued here by Managed DentalGuard, Inc. Managed care members search under Managed Dental Care, not DentalGuard Preferred. Group PPO members can call 1-800-541-7846.",
+    "directory": "https://www.guardianlife.com/find-a-dentist",
+    "phone": "800-541-7846"
+   }
+  }
+ },
+ "united-healthcare": {
+  "name": "UnitedHealthcare",
+  "about": "UnitedHealthcare offers dental coverage in several forms: employer plans, individual plans (many underwritten by Golden Rule Insurance Company), dental benefits inside some Medicare Advantage plans, and Medicaid plans in certain states. Most commercial plans are PPOs, with HMO-style and in-network-only options in select areas. Each of these can use a different dentist network, so the exact plan name on your ID card matters more than the UnitedHealthcare brand.",
+  "networks": [
+   "Dental PPO",
+   "Dental HMO (DHMO), select areas",
+   "In-network-only plans, select areas"
+  ],
+  "directory": "https://www.uhc.com/member-resources/choosing-a-doctor/choosing-a-dentist",
+  "questions": [
+   {
+    "q": "Does UnitedHealthcare health insurance include dental?",
+    "a": "Not automatically. Adult dental is usually a separate plan or add-on, although some Medicare Advantage and Medicaid plans include dental benefits. Look at your benefits summary or sign in to your member account to see whether dental is listed, and which dental network applies."
+   },
+   {
+    "q": "How do I find a UnitedHealthcare dentist?",
+    "a": "Sign in to your member account and use the dentist search so results match your plan, or call the member number on your ID card. Medicare, Medicaid and employer plans can use different directories. Confirm with the office that it participates in your specific plan."
+   },
+   {
+    "q": "Do I need a referral to see a dental specialist?",
+    "a": "PPO plans generally do not require referrals. Dental HMO plans usually have you select a primary care dentist who coordinates specialty care, and some services need prior authorization. Your plan documents state the rule, so check them before booking with a specialist."
+   }
+  ],
+  "states": {
+   "ca": {
+    "title": "UnitedHealthcare Dental in California",
+    "body": "California is one place where UnitedHealthcare has an HMO-style dental option: its Dental DHMO plans are provided by Dental Benefit Providers of California, Inc., and benefits generally apply only with participating dentists. PPO members have wider choice. These two types use different networks, so check which you hold before searching. Find a dentist through your member account or call 1-800-445-9090, and ask the office to verify eligibility before your appointment.",
+    "directory": "https://www.uhc.com/member-resources/choosing-a-doctor/choosing-a-dentist",
+    "phone": "800-445-9090"
+   },
+   "ma": {
+    "title": "UnitedHealthcare Dental in Massachusetts",
+    "body": "One Massachusetts-specific option is UnitedHealthcare Senior Care Options, a plan for people 65 and older who have MassHealth Standard and also qualify under the plan's Medicare rules. It includes dental coverage, with network requirements and prior authorization for some services, so read the current Evidence of Coverage. Employer and individual UnitedHealthcare dental plans are separate products with their own networks. Check your ID card, then search that plan or call the number on it.",
+    "directory": "https://www.uhc.com/member-resources/choosing-a-doctor/choosing-a-dentist",
+    "phone": null
+   },
+   "ct": {
+    "title": "UnitedHealthcare Dental in Connecticut",
+    "body": "Connecticut residents generally have UnitedHealthcare dental through an employer, an individually purchased plan, or a Medicare Advantage benefit. It is not how HUSKY Health works: HUSKY dental is handled by the Connecticut Dental Health Partnership, so HUSKY members should use that directory even if they also have other coverage cards. For UnitedHealthcare plans, sign in to your member account, search your dental network, and confirm with the dentist's office before you book.",
+    "directory": "https://www.uhc.com/member-resources/choosing-a-doctor/choosing-a-dentist",
+    "phone": null
+   },
+   "nj": {
+    "title": "UnitedHealthcare Dental in New Jersey (including Community Plan)",
+    "body": "UnitedHealthcare Community Plan is one of the NJ FamilyCare health plans, and its members get Medicaid dental through it; Community Plan member services is 1-800-941-4647 (TTY 711). Choose the New Jersey Community Plan when searching for a dentist. Separately, the state lists UnitedHealth Insurance Company among carriers certified for stand-alone individual dental plans. Commercial and employer members should use their own ID card number, since those networks differ from the FamilyCare network.",
+    "directory": "https://www.uhc.com/member-resources/choosing-a-doctor/choosing-a-dentist",
+    "phone": null
+   }
+  }
+ },
+ "humana": {
+  "name": "Humana",
+  "about": "Humana offers dental coverage to individuals and employer groups, and many of its Medicare Advantage plans include dental benefits. PPO plans let you visit dentists in or out of network, usually paying less in network. DHMO or prepaid plans require a network primary care dentist and are sometimes provided through partner companies. Not every Humana dental plan is sold in every state, so check availability by ZIP code and read the plan's benefit summary.",
+  "networks": [
+   "Humana Dental PPO",
+   "DHMO / Prepaid plans"
+  ],
+  "directory": "https://www.humana.com/dental-insurance/find-a-dentist",
+  "questions": [
+   {
+    "q": "How do I find a dentist who accepts Humana?",
+    "a": "Use Humana's Find a Dentist tool, pick your coverage type, enter your ZIP code and choose the network name shown on your member ID card. Medicare Advantage members should search under their Medicare plan. Then call the office to confirm before booking."
+   },
+   {
+    "q": "Does Humana Medicare Advantage include dental?",
+    "a": "Many Humana Medicare Advantage plans include some dental benefit, but the services, limits and network differ from plan to plan and county to county, and can change each year. Check your plan's Evidence of Coverage or call the number on your ID card."
+   },
+   {
+    "q": "Can I buy Humana dental insurance on my own?",
+    "a": "Humana sells individual dental plans, but not every plan is available in every state. Enter your ZIP code on Humana's website to see what is offered, and compare waiting periods, yearly limits and network dentists near you before enrolling."
+   }
+  ],
+  "states": {
+   "ca": {
+    "title": "Humana Dental in California",
+    "body": "Humana Insurance Company is one of the five dental insurers Covered California announced for 2027, alongside Anthem Blue Cross, Blue Shield of California, Delta Dental and DentaQuest. Separately, Humana's California DHMO or prepaid dental plans are offered by LIBERTY Dental Plan of California and administered by HumanaDental. The PPO and DHMO versions use different dentists, so match your search to the plan name on your card, then confirm participation with the office.",
+    "directory": "https://www.humana.com/dental-insurance/find-a-dentist",
+    "phone": null
+   },
+   "ma": {
+    "title": "Humana Dental in Massachusetts",
+    "body": "Humana is not among the dental carriers on the Massachusetts Health Connector, whose comparison tool lists Altus Dental and Delta Dental. If you have Humana dental here, it is likely through an employer, a Medicare plan or another route. Humana says its plans are not offered in all states, so confirm availability by ZIP code before shopping. Members should search the network named on their ID card and confirm with the office.",
+    "directory": "https://www.humana.com/dental-insurance/find-a-dentist",
+    "phone": null
+   },
+   "ct": {
+    "title": "Humana Dental in Connecticut",
+    "body": "Access Health CT's marketplace carriers are Anthem and ConnectiCare, so a Humana dental plan in Connecticut would come from somewhere else, such as an employer or a Medicare Advantage plan. Availability is limited by plan and ZIP code, so check Humana's site for your address. Existing members should use the network name on their card and call the number printed there to verify benefits and any dental limits before treatment.",
+    "directory": "https://www.humana.com/dental-insurance/find-a-dentist",
+    "phone": null
+   },
+   "nj": {
+    "title": "Humana Dental in New Jersey",
+    "body": "New Jersey has an unusual arrangement for Humana's HMO-style dental: DHMO or prepaid plans here are offered by Dominion National, underwritten by Dominion Dental Services, Inc., and administered by Humana Insurance Company. If your card mentions Dominion, search that network, not the Humana PPO list. PPO members should choose their PPO network in Humana's dentist finder. Either way, call the office to confirm it participates before you book a visit.",
+    "directory": "https://www.humana.com/dental-insurance/find-a-dentist",
+    "phone": null
+   }
+  }
+ },
+ "blue-cross-blue-shield": {
+  "name": "Blue Cross Blue Shield",
+  "about": "Blue Cross Blue Shield is not one insurer. It is a group of independent companies that license the Blue names, each serving its own area with its own dental plans, networks and rules. In California there are two: Blue Shield of California and Anthem Blue Cross. Your member ID card shows which company covers you. Dental is often a separate plan from medical, so confirm you actually have it before looking for a dentist.",
+  "networks": [
+   "Blue Shield of California dental PPO and HMO",
+   "Anthem Dental Complete (Anthem)",
+   "Dental Blue (Massachusetts)",
+   "Horizon dental networks (New Jersey)"
+  ],
+  "directory": "https://www.bcbs.com/member-services/find-a-doctor",
+  "questions": [
+   {
+    "q": "Does Blue Cross Blue Shield cover dental?",
+    "a": "Some Blue plans include dental and many sell it separately. Adult dental is often not part of a medical plan. Check your benefits summary or member account for a dental section, or call the number on your ID card and ask whether you have dental coverage."
+   },
+   {
+    "q": "Can I use my Blue Cross dental plan in another state?",
+    "a": "It depends on your plan's dental network. Medical coverage rules for travel do not automatically apply to dental. Before visiting a dentist outside your home state, ask your Blue company which network to search there and how out-of-network care is paid."
+   },
+   {
+    "q": "How do I know which Blue Cross company I have?",
+    "a": "Look at the front and back of your member ID card for the company name, plan name and phone numbers. Use that company's dentist directory, and choose the dental plan or network it names. A medical provider search may not show dentists."
+   }
+  ],
+  "states": {
+   "ca": {
+    "title": "Blue Shield of California and Anthem Blue Cross",
+    "body": "California has two separate Blue companies, so check your card first. Both Blue Shield of California and Anthem Blue Cross are among the dental insurers on Covered California for 2027, and both have dental coverage with their own networks. Blue Shield individual and family dental members can call 888-256-3650 and search at blueshieldca.com/fad. Anthem members should search at anthem.com/ca, selecting their dental network, for example Dental Complete, or call the dental number on their card.",
+    "directory": "https://www.blueshieldca.com/fad",
+    "phone": null
+   },
+   "ma": {
+    "title": "Blue Cross Blue Shield of Massachusetts (Dental Blue)",
+    "body": "Blue Cross Blue Shield of Massachusetts calls its dental coverage Dental Blue, with versions for employer groups and Dental Blue 65 plans for people with Medicare. In its Find a Doctor tool, choose the network that matches the plan name on your ID card, usually Dental Blue or Dental Blue PPO. You do not need to sign in to search. For coverage questions, call Member Service at the number on your card, then confirm with the dental office.",
+    "directory": "https://myfindadoctor.bluecrossma.com/",
+    "phone": null
+   },
+   "ct": {
+    "title": "Anthem Blue Cross and Blue Shield of Connecticut",
+    "body": "Connecticut's Blue company is Anthem Blue Cross and Blue Shield. It sells employer and individual dental plans, including family dental plans listed for Access Health CT, where dental can be bought even without a marketplace health plan. Anthem's dentist results depend on the dental network, so log in or select your plan before searching. Federal employees with Blue Cross dental coverage use a separate program and directory. The right member number is on your ID card.",
+    "directory": "https://www.anthem.com/find-care/",
+    "phone": null
+   },
+   "nj": {
+    "title": "Horizon Blue Cross Blue Shield of New Jersey",
+    "body": "Horizon is New Jersey's Blue company, with several dental networks and plans, including individual Healthy Smiles plans. For public employees, Horizon is one of two administrators (with Aetna) of the State Health Benefits and School Employees' Dental Expense Plan. In Horizon's Doctor Finder, select your exact dental plan, because the networks are not interchangeable. Dental customer service is 1-800-4-DENTAL (1-800-433-6825). Horizon NJ Health, the NJ FamilyCare plan, is separate from commercial coverage.",
+    "directory": "https://www.horizonblue.com/doctorfinder/",
+    "phone": "800-433-6825"
+   }
+  }
+ },
+ "medicaid": {
+  "name": "Medicaid",
+  "about": "Medicaid is public health coverage funded by states and the federal government, under a different name in each state. Dental care for children is a required benefit. Adult dental is set by each state, so covered services, limits and approval rules differ. California, Massachusetts, Connecticut and New Jersey all cover adult dental to some degree. You generally need a dentist who participates in your state program or health plan, and some treatments require approval first.",
+  "networks": [
+   "Medi-Cal Dental (California)",
+   "MassHealth Dental Program (Massachusetts)",
+   "Connecticut Dental Health Partnership (HUSKY Health)",
+   "NJ FamilyCare managed care plans (New Jersey)"
+  ],
+  "directory": "https://www.insurekidsnow.gov/find-a-dentist",
+  "questions": [
+   {
+    "q": "Does Medicaid cover dental for adults?",
+    "a": "In California, Massachusetts, Connecticut and New Jersey, yes, but the services and limits are different in each, and some rules changed in 2026. Many treatments have frequency limits or need prior approval. Check your state program's current adult benefit list before starting treatment."
+   },
+   {
+    "q": "Does Medicaid cover braces?",
+    "a": "Orthodontic coverage is mainly for children and young people under 21, and only when they meet the program's medical necessity rules. Cosmetic straightening is not covered. A participating orthodontist or dentist can evaluate your child and request approval from the program or plan."
+   },
+   {
+    "q": "How do I find a dentist who takes Medicaid?",
+    "a": "Use your state program's dentist directory or call its dental member line. In New Jersey, search your NJ FamilyCare health plan's dental network. Then call the office to confirm it accepts your coverage and is taking new Medicaid patients."
+   }
+  ],
+  "states": {
+   "ca": {
+    "title": "Medi-Cal Dental",
+    "body": "Medi-Cal Dental, formerly called Denti-Cal, covers children and adults, including exams, cleanings, fillings, crowns, root canals, dentures and extractions, subject to limits. A planned cut was postponed: from July 1, 2027, many adults 19 and older with unsatisfactory immigration status will have emergency dental only. Children under 19, pregnant and postpartum members, and certain former foster youth keep full coverage. Sacramento uses dental managed care plans, and Los Angeles members may choose one. Call 800-322-6384.",
+    "directory": "https://dental.dhcs.ca.gov/find-a-dentist/home?locale=en",
+    "phone": "800-322-6384"
+   },
+   "ma": {
+    "title": "MassHealth Dental",
+    "body": "The MassHealth Dental Program has been administered by DentaQuest since February 1, 2026. Since August 1, 2026, most adults 21 and older have a $1,750 yearly limit on covered dental care; the first benefit year ends June 30, 2027, then runs July to June. Members under 21 and Department of Developmental Services clients are not subject to the limit. Certain services, including extractions, some emergency care and denture repairs, can still be covered after you reach it.",
+    "directory": "https://provider.masshealth-dental.org/MH_Find_a_Provider",
+    "phone": "866-616-2699"
+   },
+   "ct": {
+    "title": "HUSKY Health Dental (Connecticut Dental Health Partnership)",
+    "body": "HUSKY dental is handled by the Connecticut Dental Health Partnership. Adults get exams, a yearly cleaning, X-rays, fillings, crowns, root canals, extractions and dentures, with limits and approvals; implants and fixed bridges are not covered. Changes on October 1, 2026 added adult fluoride and root canal retreatment, and gum treatment for people with certain medical conditions. Children's benefits are broader, including sealants and qualifying orthodontics. A yearly adult limit can apply, so ask before major work.",
+    "directory": "https://ctdhp.org/find-a-dentist/",
+    "phone": "855-283-3682"
+   },
+   "nj": {
+    "title": "NJ FamilyCare Dental",
+    "body": "NJ FamilyCare members get dental through their health plan: Aetna Better Health, Fidelis Care, Horizon NJ Health, UnitedHealthcare Community Plan or Wellpoint. Both children and adults have comprehensive benefits, spanning exams, cleanings, X-rays, fillings, root canals, gum care, dentures and oral surgery, with some approvals required; cosmetic work is excluded. Plans keep a directory of dentists who treat children under 6. New federal eligibility rules, including work requirements for some adults, start in 2027, so read renewal notices.",
+    "directory": "https://njfamilycare.dhs.state.nj.us/",
+    "phone": "800-701-0710"
+   }
+  }
+ },
+ "medicare": {
+  "name": "Medicare",
+  "about": "Original Medicare (Parts A and B) generally does not pay for routine dental care: cleanings, fillings, most extractions, dentures or implants. It can cover certain dental services closely tied to other covered care, such as exams or infection treatment before a heart valve procedure or organ transplant, care related to some cancer treatment or dialysis, and some inpatient hospital situations. Many Medicare Advantage (Part C) plans add dental benefits, with their own networks and limits.",
+  "networks": [
+   "Original Medicare (very limited dental)",
+   "Medicare Advantage plans with added dental benefits"
+  ],
+  "directory": "https://www.medicare.gov/plan-compare/",
+  "questions": [
+   {
+    "q": "Does Medicare cover dentures or implants?",
+    "a": "Original Medicare generally does not cover dentures or implants. Some Medicare Advantage plans offer help with them, often with limits, network rules or prior approval. Check the plan's Evidence of Coverage, or buy separate dental insurance and compare its waiting periods and exclusions."
+   },
+   {
+    "q": "Do Medigap plans include dental?",
+    "a": "Medigap (Medicare Supplement) policies help with Original Medicare's cost sharing and generally do not add routine dental coverage. Some insurers sell separate dental plans or optional add-ons alongside them. Those are not part of the standard Medigap benefits, so read the terms carefully."
+   },
+   {
+    "q": "When can I switch to a Medicare plan with dental?",
+    "a": "The yearly Open Enrollment Period runs October 15 to December 7. People already in Medicare Advantage can also make one change from January 1 to March 31. Certain life events allow other changes. Compare dentists and dental limits, not only whether dental is listed."
+   }
+  ],
+  "states": {
+   "ca": {
+    "title": "Medicare dental help in California (HICAP)",
+    "body": "California's free, unbiased Medicare counseling is called HICAP, the Health Insurance Counseling and Advocacy Program, run through the Department of Aging and local offices. A trained counselor can explain what a Medicare Advantage plan's dental benefit actually includes and help with claims or appeals. If you have both Medicare and Medi-Cal, ask how Medi-Cal Dental can help with care Medicare does not cover. Reach your county's HICAP program at 1-800-434-0222.",
+    "directory": "https://aging.ca.gov/Programs_and_Services/Medicare_Counseling/",
+    "phone": "800-434-0222"
+   },
+   "ma": {
+    "title": "Medicare dental help in Massachusetts (SHINE)",
+    "body": "In Massachusetts, free Medicare counseling comes from SHINE (Serving the Health Insurance Needs of Everyone). Counselors meet by phone or in person, often at senior centers, and can compare dental benefits across plans and screen you for programs that lower Medicare costs. People 65 and older with MassHealth may also qualify for Senior Care Options plans that combine coverage. Call 1-800-243-4636 to be connected with a local SHINE counselor near you.",
+    "directory": "https://www.mass.gov/shine-program",
+    "phone": "800-243-4636"
+   },
+   "ct": {
+    "title": "Medicare dental help in Connecticut (CHOICES)",
+    "body": "CHOICES is Connecticut's Medicare counseling program, offered through Aging and Disability Services, the Area Agencies on Aging and partners. Counselors can walk you through whether a Medicare Advantage plan's dental benefit includes your dentist, and screen for savings programs. People who also qualify for HUSKY Health get dental through the Connecticut Dental Health Partnership. The statewide line, 1-800-994-9422, routes you to local help; waits can be longer during enrollment season.",
+    "directory": "https://portal.ct.gov/ads/programs-and-services/choices",
+    "phone": "800-994-9422"
+   },
+   "nj": {
+    "title": "Medicare dental help in New Jersey (SHIP)",
+    "body": "New Jersey's State Health Insurance Assistance Program, known as SHIP, offers free counseling in all 21 counties, by phone, virtually or in person. Counselors can help you understand benefits and claims, compare Medigap policies, and check what dental extras a Medicare Advantage plan offers in your county. Because plan benefits are set county by county and change yearly, ask for a current comparison. The statewide NJ SHIP hotline is 1-800-792-8820.",
+    "directory": "https://www.nj.gov/humanservices/doas/services/q-z/ship/",
+    "phone": "800-792-8820"
+   }
+  }
+ }
+}

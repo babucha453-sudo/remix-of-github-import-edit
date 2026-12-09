@@ -4,6 +4,7 @@ import { SEOHead } from '@/components/seo/SEOHead';
 import { A, Crumbs, Faq } from '@/dir/parts';
 import { getInsurers } from '@/dir/data';
 import { DAY } from '@/dir/server';
+import { PLANS, STATE_PROGRAMS } from '@/dir/insurance';
 
 type Props = { insurers: { slug: string; name: string }[] };
 
@@ -29,7 +30,15 @@ export default function InsuranceHub({ insurers }: Props) {
           <h2>Plans people ask about</h2>
           <div className="x-tiles">
             {insurers.map((i) => (
-              <A key={i.slug} className="x-tile" href={`/insurance/${i.slug}`}><h3>{i.name}</h3><p>What to confirm</p></A>
+              <A key={i.slug} className="x-tile" href={`/insurance/${i.slug}`}><h3>{PLANS[i.slug] ? `${PLANS[i.slug].name} dentists` : i.name}</h3><p>{PLANS[i.slug] ? 'Networks, directory and state guides' : 'What to confirm'}</p></A>
+            ))}
+          </div>
+        </section>
+        <section className="x-section">
+          <h2>State dental programs</h2>
+          <div className="x-tiles">
+            {Object.entries(STATE_PROGRAMS).map(([state, program]) => (
+              <A key={state} className="x-tile" href={`/insurance/medicaid/${state}`}><h3>{program} dentists</h3><p>{PLANS.medicaid?.states[state]?.title}</p></A>
             ))}
           </div>
         </section>

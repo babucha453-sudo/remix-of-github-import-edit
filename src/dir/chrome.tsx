@@ -35,7 +35,7 @@ export function SiteHeader() {
     <header className="x-wrap x-top">
       <A href="/" className="x-logo"><Mark />AppointPanda</A>
       <nav className="x-nav" aria-label="Main">
-        <A href="/search" className={on(path === '/search')}>Find a dentist</A>
+        <A href="/find-a-dentist" className={on(path === '/find-a-dentist')}>Find a dentist</A>
         <details className="x-drop">
           <summary className={on(STATE_NAV.some((s) => path === `/${s.slug}` || path.startsWith(`/${s.slug}/`)))}>Locations ▾</summary>
           <div className="x-menu">
@@ -64,7 +64,7 @@ export function SiteHeader() {
       <details className="x-burger x-drop">
         <summary>Menu</summary>
         <div className="x-menu">
-          <A href="/search">Find a dentist</A>
+          <A href="/find-a-dentist">Find a dentist</A>
           <A href="/services">Treatments</A>
           {STATE_NAV.map((s) => <A key={s.slug} href={`/${s.slug}`}>{s.name}</A>)}
           <A href="/insurance">Insurance</A>
@@ -94,15 +94,15 @@ export function SiteFooter() {
             <A href="/services">All treatments</A>
           </div>
           <div>
-            <h3>AppointPanda</h3>
-            <A href="/about">About</A><A href="/how-it-works">How it works</A><A href="/contact">Contact</A><A href="/faq">FAQ</A>
+            <h3>AppointPanda USA</h3>
+            <A href="/find-a-dentist">Find a dentist</A><A href="/about">About</A><A href="/how-it-works">How it works</A><A href="/contact">Contact</A><A href="/faq">FAQ</A>
             <A href="/claim-profile">Claim a listing</A><A href="/pricing">Pricing</A><A href="/sitemap">Sitemap</A>
             <A href="/emergency-dentist">Emergency dentist</A><A href="/tools/dental-cost-calculator">Cost calculator</A><A href="/tools/insurance-checker">Insurance checker</A>
           </div>
         </div>
-        <div className="x-giantfoot" aria-hidden="true">AppointPanda</div>
+        <div className="x-giantfoot" aria-hidden="true">AppointPanda USA</div>
         <div className="x-legal">
-          <span>© {new Date().getFullYear()} AppointPanda, Quick Commerce LLC. A dental directory; not medical advice. Some practice details © OpenStreetMap contributors.</span>
+          <span>© {new Date().getFullYear()} AppointPanda USA, Quick Commerce LLC. A US dental directory; not medical advice. Some practice details © OpenStreetMap contributors.</span>
           <span style={{ display: 'flex', gap: 16 }}><A href="/privacy">Privacy</A><A href="/terms">Terms</A></span>
         </div>
       </div>

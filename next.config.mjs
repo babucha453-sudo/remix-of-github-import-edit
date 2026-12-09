@@ -51,6 +51,8 @@ const nextConfig = {
   async redirects() {
     return [
       { source: "/home-old", destination: "/", permanent: true },
+      { source: "/search", destination: "/find-a-dentist", permanent: true },
+      { source: "/find-dentist", destination: "/find-a-dentist", permanent: true },
       { source: "/garments", destination: "/", permanent: true },
       { source: "/cookie-policy", destination: "/privacy", permanent: true },
     ];

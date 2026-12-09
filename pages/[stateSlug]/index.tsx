@@ -1,3 +1,4 @@
+import { PLANS, PLAN_SLUGS, planLabel } from '@/dir/insurance';
 import type { GetStaticPaths, GetStaticProps } from 'next';
 import { Frame } from '@/dir/chrome';
 import { SEOHead } from '@/components/seo/SEOHead';
@@ -87,6 +88,11 @@ export default function StatePage({ slug, name, abbr, guide, stats, top, all, ci
               ))}
             </aside>
           </div>
+        </section>
+
+        <section className="x-section">
+          <h2>Dental insurance in {name}</h2>
+          <LinkCloud items={PLAN_SLUGS.map((s) => ({ href: `/insurance/${s}/${slug}`, label: `${planLabel(s, slug, PLANS[s].name)} dentists` }))} />
         </section>
 
         <section className="x-section">

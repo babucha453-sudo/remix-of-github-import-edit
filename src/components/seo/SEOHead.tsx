@@ -16,6 +16,8 @@ export interface SEOHeadProps {
 }
 
 const SITE_NAME = 'AppointPanda';
+// The UAE site shares the brand, so share previews say which country this one is.
+const SITE_LABEL = 'AppointPanda USA';
 const BASE_URL = SITE_CONFIG.baseUrl;
 const DEFAULT_OG_IMAGE = `${BASE_URL}/og-image.png`;
 
@@ -31,8 +33,11 @@ export const SEOHead = ({
   publishedAt,
   modifiedAt,
 }: SEOHeadProps) => {
-  // Avoid double branding: if title already contains the site name, use it as-is
-  const fullTitle = title.includes(SITE_NAME) ? title : `${title} | ${SITE_NAME}`;
+  // Add the brand only where it fits: search results cut titles at about 65 characters.
+  const branded = `${title} | ${SITE_NAME}`;
+  const fullTitle = title.includes(SITE_NAME) || branded.length > 65 ? title : branded;
+  // Long descriptions are cut at a word boundary rather than mid-word by the search engine.
+  if (description && description.length > 170) description = `${description.slice(0, 166).replace(/\s+\S*$/, '').replace(/[,;:.]$/, '')}…`;
   
   // next/head renders these tags into the server HTML, so everything here must be
   // computed from the router, never from window.
@@ -72,7 +77,7 @@ export const SEOHead = ({
       <meta key="og:title" property="og:title" content={fullTitle} />
       <meta key="og:description" property="og:description" content={description} />
       <meta key="og:image" property="og:image" content={imageUrl} />
-      <meta key="og:site_name" property="og:site_name" content={SITE_NAME} />
+      <meta key="og:site_name" property="og:site_name" content={SITE_LABEL} />
       
       {/* Twitter */}
       <meta key="twitter:card" name="twitter:card" content="summary_large_image" />

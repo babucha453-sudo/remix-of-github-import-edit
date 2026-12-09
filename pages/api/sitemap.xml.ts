@@ -1,7 +1,8 @@
 import type { NextApiRequest, NextApiResponse } from 'next';
 import { createClient } from '@supabase/supabase-js';
 
-import { getAllHours, getIndex } from '@/dir/data';
+import { getAllHours, getIndex, topCities } from '@/dir/data';
+import { CITY_PLANS, PLANS, PLAN_CITIES_PER_STATE, PLAN_SLUGS, cityPlanSlug } from '@/dir/insurance';
 import { isRankingList, MIN_CITY_CLINICS, MIN_LOCAL_MATCHES, MIN_WEEKEND_FOR_EMERGENCY, PRIMARY_TREATMENT, focusOf, type SpecialtyKey } from '@/dir/specialty';
 
 // Sitemap index and child sitemaps. /sitemap.xml is rewritten to this route (next.config.mjs).
@@ -10,8 +11,8 @@ const BASE_URL = 'https://www.appointpanda.com';
 const PAGE_SIZE = 5000;
 
 const STATIC_PATHS = [
-  '', '/services', '/insurance', '/blog', '/emergency-dentist', '/how-it-works',
-  '/about', '/contact', '/faq', '/pricing', '/privacy', '/terms',
+  '', '/find-a-dentist', '/services', '/insurance', '/blog', '/emergency-dentist', '/how-it-works',
+  '/about', '/contact', '/faq', '/pricing', '/privacy', '/terms', '/sitemap',
 ];
 
 type Entry = { path: string; lastmod?: string | null };
@@ -47,6 +48,19 @@ async function localTreatmentEntries(): Promise<Entry[]> {
   return out;
 }
 
+// Plan pages, plan by state, and plan by city for the larger cities only.
+async function insuranceEntries(): Promise<Entry[]> {
+  const index = await getIndex();
+  const out: Entry[] = PLAN_SLUGS.map((plan) => ({ path: `/insurance/${plan}` }));
+  for (const state of index.states) {
+    for (const plan of PLAN_SLUGS) if (PLANS[plan].states[state.slug]) out.push({ path: `/insurance/${plan}/${state.slug}` });
+    for (const city of topCities(index, state.slug, PLAN_CITIES_PER_STATE)) {
+      for (const plan of CITY_PLANS) out.push({ path: `${city.href}/${cityPlanSlug(plan)}` });
+    }
+  }
+  return out;
+}
+
 // A record with nothing but a name, address and phone is too thin to offer to search engines.
 async function clinicPages() {
   const [index, hours] = await Promise.all([getIndex(), getAllHours()]);
@@ -72,6 +86,8 @@ async function entries(type: string, page: number): Promise<Entry[] | null> {
     }
     case 'city-treatments':
       return localTreatmentEntries();
+    case 'insurance':
+      return insuranceEntries();
     case 'blog': {
       const { data, error } = await client().from('blog_posts').select('slug, title, updated_at').eq('status', 'published');
       if (error) throw new Error(error.message);
@@ -87,7 +103,7 @@ async function entries(type: string, page: number): Promise<Entry[] | null> {
 
 async function index(): Promise<string[]> {
   const pages = Math.max(1, Math.ceil((await clinicPages()).length / PAGE_SIZE));
-  const children = ['static', 'states', 'cities', 'services', 'city-treatments', 'blog'].map((t) => `type=${t}`);
+  const children = ['static', 'states', 'cities', 'services', 'city-treatments', 'insurance', 'blog'].map((t) => `type=${t}`);
   for (let page = 1; page <= pages; page++) children.push(`type=clinics&page=${page}`);
   return children.map((query) => urlTag('sitemap', `${BASE_URL}/api/sitemap.xml?${query}`));
 }

@@ -231,12 +231,13 @@ export function LinkCloud({ items }: { items: { href: string; label: string; not
   );
 }
 
-export function SearchBar({ cities, treatments, city = '', treatment = '' }: {
+export function SearchBar({ cities, treatments, plans, city = '', treatment = '' }: {
   cities: { value: string; label: string; state: string }[]; treatments: { slug: string; name: string }[]; city?: string; treatment?: string;
+  plans?: { slug: string; name: string }[];
 }) {
   const states = [...new Set(cities.map((c) => c.state))];
   return (
-    <form className="x-search" action="/api/go" method="get">
+    <form className={plans?.length ? 'x-search three' : 'x-search'} action="/api/go" method="get">
       <label>
         Location
         <select name="city" required defaultValue={city}>
@@ -255,6 +256,15 @@ export function SearchBar({ cities, treatments, city = '', treatment = '' }: {
           {treatments.map((t) => <option key={t.slug} value={t.slug}>{t.name}</option>)}
         </select>
       </label>
+      {plans && plans.length > 0 && (
+        <label>
+          Insurance
+          <select name="plan" defaultValue="">
+            <option value="">Any or none</option>
+            {plans.map((p) => <option key={p.slug} value={p.slug}>{p.name}</option>)}
+          </select>
+        </label>
+      )}
       <button className="x-btn" type="submit">Search</button>
     </form>
   );

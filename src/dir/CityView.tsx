@@ -3,6 +3,7 @@ import { CityList } from './CityList';
 import { SEOHead } from '@/components/seo/SEOHead';
 import { A, Card, ClinicRows, Columns, Crumbs, Faq, JsonLd, Lanes, LinkCloud, Meters, Radar, SearchBar, SITE, WeekChart, DAYS, type RowClinic } from './parts';
 import type { CityLink, Stats } from './data';
+import { CITY_PLANS, PLANS, cityPlanSlug, planLabel } from './insurance';
 
 export type Named = { name: string; href: string };
 export type CityNote = { county: string; intro: string; areas: string[]; around: string };
@@ -15,6 +16,7 @@ export type CityProps = {
   open: { saturday: Named[]; sunday: Named[]; evening: Named[] };
   focus: { label: string; plural: string; names: Named[]; total: number }[];
   nearby: CityLink[];
+  planPages: boolean;
   cities: { value: string; label: string; state: string }[]; treatments: { slug: string; name: string }[];
 };
 
@@ -38,12 +40,14 @@ export function CityView(p: CityProps) {
     stats.saturday ? `${stats.saturday} open Saturdays.` : '',
     stats.evening ? `${stats.evening} open to 6pm or later.` : '',
     p.zips.length ? `ZIPs ${p.zips.slice(0, 3).map((z) => z.name).join(', ')}.` : '',
+    'Compare addresses, phone numbers and opening hours.',
   ].filter(Boolean).join(' ');
 
   const faqs = [
     p.open.saturday.length > 0 && { q: `Which ${p.cityName} dentists open on Saturday?`, a: `${stats.saturday} listed ${stats.saturday === 1 ? 'practice lists' : 'practices list'} Saturday hours, including ${p.open.saturday.slice(0, 4).map((c) => c.name).join(', ')}. Call to confirm before you go.` },
     p.open.sunday.length > 0 && { q: `Is any dentist in ${p.cityName} open on Sunday?`, a: `Yes. Sunday hours are listed for ${p.open.sunday.slice(0, 3).map((c) => c.name).join(', ')}. Weekend hours change often, so phone first.` },
     p.open.sunday.length === 0 && stats.withHours > 0 && { q: `Is any dentist in ${p.cityName} open on Sunday?`, a: `No ${p.cityName} listing shows Sunday hours.${p.nearby[0] ? ` Try ${p.nearby.slice(0, 2).map((c) => `${c.name} (about ${c.miles} miles)`).join(' or ')},` : ''} or call your dentist’s after-hours line.` },
+    stats.total > 0 && { q: `Where can I find an emergency dentist in ${p.cityName}?`, a: `Call your own dentist first. Otherwise ring a practice below that is open today${stats.saturday ? `; ${stats.saturday} in ${p.cityName} list Saturday hours` : ''}. Go to an emergency room for swelling that affects breathing or swallowing, or heavy bleeding.` },
     p.zips.length > 1 && { q: `Which part of ${p.cityName} has the most dentists?`, a: `By address, ZIP ${p.zips[0].name} has ${p.zips[0].count} listings and ${p.zips[1].name} has ${p.zips[1].count}.${p.streets[0] ? ` ${p.streets[0].name} alone has ${p.streets[0].count}.` : ''}` },
   ].filter(Boolean) as { q: string; a: string }[];
 
@@ -70,7 +74,7 @@ export function CityView(p: CityProps) {
         {p.page === 1 && stats.withHours > 0 && (
           <div className="x-window">
             <div className="x-window-head">
-              <h2>{p.cityName}, <em>at a glance</em></h2>
+              <h2>{p.cityName} dentist hours <em>and locations</em></h2>
               <a className="x-suggest" href="#practices">See all practices <i aria-hidden="true">↓</i></a>
             </div>
             <div className="x-grid">
@@ -138,11 +142,11 @@ export function CityView(p: CityProps) {
 
         {p.page === 1 && (p.focus.length > 0 || p.open.saturday.length > 0 || p.open.evening.length > 0) && (
           <section className="x-section">
-            <h2>Finding the right fit in {p.cityName}</h2>
+            <h2>Weekend, evening and specialist dentists in {p.cityName}</h2>
             <div className="x-prose">
-              {p.open.saturday.length > 0 && (<><h3>Saturday appointments</h3><p><Names items={p.open.saturday.slice(0, 8)} />{stats.saturday > 8 ? `, plus ${stats.saturday - 8} more,` : ''} list Saturday hours.</p></>)}
-              {p.open.sunday.length > 0 && (<><h3>Sunday openings</h3><p><Names items={p.open.sunday.slice(0, 6)} />.</p></>)}
-              {p.open.evening.length > 0 && (<><h3>After work</h3><p>Open to 6pm or later on at least one weekday: <Names items={p.open.evening.slice(0, 8)} />.</p></>)}
+              {p.open.saturday.length > 0 && (<><h3>Dentists open on Saturday in {p.cityName}</h3><p><Names items={p.open.saturday.slice(0, 8)} />{stats.saturday > 8 ? `, plus ${stats.saturday - 8} more,` : ''} list Saturday hours.</p></>)}
+              {p.open.sunday.length > 0 && (<><h3>Dentists open on Sunday in {p.cityName}</h3><p><Names items={p.open.sunday.slice(0, 6)} />.</p></>)}
+              {p.open.evening.length > 0 && (<><h3>Evening dentists in {p.cityName}</h3><p>Open to 6pm or later on at least one weekday: <Names items={p.open.evening.slice(0, 8)} />.</p></>)}
               {p.focus.map((f) => (
                 <div key={f.label}>
                   <h3>{f.label} in {p.cityName}</h3>
@@ -156,6 +160,12 @@ export function CityView(p: CityProps) {
         <section className="x-section">
           <h2>Treatments in {p.cityName}</h2>
           <LinkCloud items={p.treatments.map((t) => ({ href: `${base}/${t.slug}`, label: t.name }))} />
+        </section>
+
+        <section className="x-section">
+          <h2>Dental insurance in {p.cityName}</h2>
+          <p className="x-note">Check your plan’s directory, then confirm with the office. We have not verified which practices take which plan.</p>
+          <LinkCloud items={CITY_PLANS.map((s) => ({ href: p.planPages ? `${base}/${cityPlanSlug(s)}` : `/insurance/${s}/${p.stateSlug}`, label: `${planLabel(s, p.stateSlug, PLANS[s].name)} dentists` }))} />
         </section>
 
         {p.nearby.length > 0 && (

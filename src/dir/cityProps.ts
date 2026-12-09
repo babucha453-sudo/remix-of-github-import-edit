@@ -1,7 +1,8 @@
 // Server-only: gathers everything a city page shows.
-import { getHoursFor, getIndex, getTreatments, nearbyCities, placesIn, statsFor, type ClinicRow } from './data';
+import { getHoursFor, getIndex, getTreatments, nearbyCities, placesIn, statsFor, topCities, type ClinicRow } from './data';
 import { findCity, row, searchCities } from './server';
 import { PER_PAGE, SPECIALTIES, focusOf } from './specialty';
+import { PLAN_CITIES_PER_STATE } from './insurance';
 import type { CityNote, CityProps } from './CityView';
 import ca from './content/cities/ca.json';
 import caTowns from './content/cities/towns-ca.json';
@@ -48,9 +49,10 @@ export async function cityProps(stateSlug: string, citySlug: string, page: numbe
     },
     focus: SPECIALTIES.map((s) => {
       const matches = clinics.filter((c) => focusOf(c).includes(s.key));
-      return { label: s.label, plural: s.plural, total: matches.length, names: named(matches.slice(0, 6)) };
+      return { label: s.who, plural: s.plural, total: matches.length, names: named(matches.slice(0, 6)) };
     }).filter((f) => f.total > 0),
     nearby: nearbyCities(index, city, 12),
+    planPages: topCities(index, stateSlug, PLAN_CITIES_PER_STATE).some((c) => c.href === `/${stateSlug}/${citySlug}`),
     cities: searchCities(index).filter((c) => c.value.startsWith(`${stateSlug}/`)),
     treatments,
   };

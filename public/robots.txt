@@ -21,8 +21,7 @@ Disallow: /appointment/
 Disallow: /review/
 Disallow: /rq/
 Disallow: /form/
-Allow: /search
-Allow: /find-dentist
+Allow: /find-a-dentist
 Disallow: /ae/
 Disallow: /*?p=*
 Disallow: /*?utm_*
@@ -50,8 +49,7 @@ Disallow: /appointment/
 Disallow: /review/
 Disallow: /rq/
 Disallow: /form/
-Allow: /search
-Allow: /find-dentist
+Allow: /find-a-dentist
 Disallow: /ae/
 Disallow: /*?p=*
 Disallow: /*?utm_*
@@ -136,8 +134,7 @@ Disallow: /appointment/
 Disallow: /review/
 Disallow: /rq/
 Disallow: /form/
-Allow: /search
-Allow: /find-dentist
+Allow: /find-a-dentist
 Disallow: /ae/
 Disallow: /*?p=*
 Disallow: /*?utm_*

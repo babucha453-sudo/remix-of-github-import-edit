@@ -160,7 +160,8 @@ export function getIndex(): Promise<Index> {
     const cities = source.map((c) => ({ ...c }));
     const cityByName = new Map(cities.map((c) => [`${c.stateSlug}:${norm(c.name)}`, c]));
 
-    const listed: ClinicRow[] = rawClinics.filter((c: any) => c.slug && isDentalListing(c.name)).map((c: any) => {
+    // A few stored web addresses contain spaces or tabs and cannot be linked.
+    const listed: ClinicRow[] = rawClinics.filter((c: any) => c.slug && !/[\s/?#]/.test(c.slug) && isDentalListing(c.name)).map((c: any) => {
       return toClinic(c, resolveCity(cityById.get(c.city_id), c.address, (key) => cityByName.get(key))?.id ?? null);
     });
     // A database listing wins over a public record that uses the same page address.

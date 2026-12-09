@@ -1,4 +1,4 @@
-# AppointPanda
+# AppointPanda USA
 
 > A dental directory for California, Massachusetts, Connecticut and New Jersey. Patients can find dental practices by city and treatment and request an appointment.
 
@@ -18,6 +18,8 @@
 ## Main pages
 
 - [Home](https://www.appointpanda.com/)
+- [Find a dentist](https://www.appointpanda.com/find-a-dentist)
+- [Dental insurance](https://www.appointpanda.com/insurance)
 - [Dentists in California](https://www.appointpanda.com/ca)
 - [Dentists in Massachusetts](https://www.appointpanda.com/ma)
 - [Dentists in Connecticut](https://www.appointpanda.com/ct)

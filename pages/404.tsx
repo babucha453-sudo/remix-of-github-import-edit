@@ -32,7 +32,7 @@ export default function Custom404() {
           </Link>
           
           <Link prefetch={false} 
-            href="/search/" 
+            href="/find-a-dentist" 
             className="inline-flex items-center justify-center gap-2 px-4 py-2 rounded-md border border-input bg-background hover:bg-accent hover:text-accent-foreground transition-colors"
           >
             <svg className="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
