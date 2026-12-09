@@ -1,4 +1,5 @@
 // Building blocks shared by the directory pages. Charts are plain CSS and SVG (no client libraries).
+import { ONLINE_REQUESTS } from './flags';
 import Link from 'next/link';
 import Head from 'next/head';
 import type { Week } from './data';
@@ -193,7 +194,7 @@ export function ClinicRows({ clinics }: { clinics: RowClinic[] }) {
           </div>
           <div className="x-actions">
             {c.phone && <a className="x-btn ghost" href={telHref(c.phone)}>Call</a>}
-            {c.record
+            {c.record || !ONLINE_REQUESTS
               ? <A className="x-btn" href={`/clinic/${c.slug}`}>Details</A>
               : (
                 <>

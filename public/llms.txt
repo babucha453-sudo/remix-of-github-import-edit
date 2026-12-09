@@ -1,6 +1,6 @@
 # AppointPanda USA
 
-> A dental directory for California, Massachusetts, Connecticut and New Jersey. Patients can find dental practices by city and treatment and request an appointment.
+> A dental directory for California, Massachusetts, Connecticut and New Jersey. Patients can find dental practices by city and treatment, then call to book.
 
 ## What is here
 
@@ -11,7 +11,7 @@
 ## How to read listings
 
 - A listing may be unclaimed. Only listings marked as claimed or verified have been confirmed by the practice or by AppointPanda.
-- An appointment request is not confirmed until the practice replies.
+- Online appointment requests are paused; patients book by phone.
 - Check insurance coverage, services and hours with the practice.
 - AppointPanda does not give medical advice.
 

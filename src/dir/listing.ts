@@ -11,5 +11,6 @@ export const tidyName = (name: string) => name.normalize('NFKC').trim();
 /** Shops, vets, post offices and similar that slipped into the listings are not shown. */
 export function isDentalListing(name: string) {
   const n = tidyName(name);
+  if (/^babucha dental practice$/i.test(n)) return false; // our own test listing
   return !never.test(n) && (dental.test(n) || !unlessDental.test(n));
 }

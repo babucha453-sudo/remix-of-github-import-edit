@@ -227,7 +227,7 @@ const DentistPage = () => {
     <PageLayout>
       <SEOHead
         title={`${dentist.name}${dentist.title ? `, ${dentist.title}` : ''} - Dentist${locationDisplay ? ` in ${locationDisplay}` : ''}`}
-        description={dentist.bio || `${dentist.name} is a dental professional${locationDisplay ? ` in ${locationDisplay}` : ''}. View the profile and request an appointment on AppointPanda.`}
+        description={dentist.bio || `${dentist.name} is a dental professional${locationDisplay ? ` in ${locationDisplay}` : ''}. View the profile and how to book on AppointPanda.`}
         canonical={`/dentist/${dentist.slug}/`}
         keywords={[dentist.name, `dentist ${cityName}`, dentist.title || 'dental specialist']}
         ogType="profile"
@@ -512,6 +512,7 @@ const DentistPage = () => {
                   clinicLatitude={dentist.clinic?.latitude ? Number(dentist.clinic.latitude) : undefined}
                   clinicLongitude={dentist.clinic?.longitude ? Number(dentist.clinic.longitude) : undefined}
                   clinicAddress={dentist.clinic?.address || undefined}
+                  clinicPhone={dentist.clinic?.phone || undefined}
                 />
               </div>
             )}

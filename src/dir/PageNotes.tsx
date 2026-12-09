@@ -9,7 +9,7 @@ export const PAGE_NOTES: Record<string, Notes> = {
     blocks: [
       { h: 'Correcting a listing', p: ['Send the practice name, the address of its page on this site and what is wrong. Hours, phone numbers and addresses matter most, because people plan a visit around them. If you work at the practice, say so, since claiming the listing lets you make changes yourself.'] },
       { h: 'Removing a listing', p: ['If a practice has closed, moved out of the area or should not appear here, tell us which one and how you are connected to it. A listing shown twice is worth reporting too: send both page addresses.'] },
-      { h: 'Questions about an appointment request', p: ['A request is not a confirmed booking. The time is only set once the dental office agrees it with you. To change or cancel an agreed visit, or if the matter is urgent, phone the office directly. The number is on its page.'] },
+      { h: 'Booking or changing a visit', p: ['Phone the dental office directly to book, change or cancel a visit, and for anything urgent. The number is on its page.'] },
       { h: 'Your own details', p: ['To ask what you have sent us, or to have it deleted, choose “Something else” and write from the email address you used. Please leave medical records, insurance numbers and payment details out of your message.'] },
     ],
     links: [['Privacy policy', '/privacy'], ['How the directory works', '/how-it-works'], ['Emergency dental help', '/emergency-dentist']],
@@ -26,7 +26,7 @@ export const PAGE_NOTES: Record<string, Notes> = {
     blocks: [
       { h: 'What to have ready', list: ['The practice name exactly as it appears on your door and website.', 'Street address, including suite number, and the town it is really in.', 'Front desk phone number and a work email address.', 'Opening hours for all seven days.', 'The treatments you provide in house.'] },
       { h: 'Where your page appears', p: ['A listing sits on the page for its town or city, where visitors can narrow the list by Saturday, Sunday, evening and early morning hours. Accurate hours decide which of those lists you are in. The directory currently covers California, Massachusetts, Connecticut and New Jersey.'] },
-      { h: 'Appointment requests', p: ['Listing a practice is separate from the paid plans. A claimed practice can see and manage requests from its dashboard. See the pricing page for what each plan includes before you choose one.'] },
+      { h: 'Listing and plans', p: ['Listing a practice is separate from the paid plans. See the pricing page for what each plan includes before you choose one.'] },
     ],
     links: [['Claim an existing listing', '/claim-profile'], ['Plans for practices', '/pricing'], ['How the directory works', '/how-it-works']],
   },

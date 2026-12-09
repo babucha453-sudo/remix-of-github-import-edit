@@ -1,3 +1,4 @@
+import { ONLINE_REQUESTS } from '@/dir/flags';
 import { isDentalListing } from '@/dir/listing';
 import type { GetStaticPaths, GetStaticProps } from 'next';
 import Link from 'next/link';
@@ -9,14 +10,28 @@ export default function BookPage(props: BookingProps) {
   const { clinic } = props;
   return (
     <div className="x-page">
-      <SEOHead title={`Request an appointment at ${clinic.name}`} description={`Send an appointment request for ${clinic.name} or find its phone number.`} noindex />
+      <SEOHead
+        title={ONLINE_REQUESTS ? `Request an appointment at ${clinic.name}` : `Call ${clinic.name} to book`}
+        description={`How to book with ${clinic.name}, and its phone number.`}
+        noindex
+      />
       <div className="x-wrap">
         <div className="x-top">
           <Link href={`/clinic/${clinic.slug}`} prefetch={false} className="x-btn ghost">← Back</Link>
           <Link href="/" prefetch={false} className="x-logo">AppointPanda</Link>
         </div>
         <main>
-          <Booking key={clinic.id} {...props} />
+          {ONLINE_REQUESTS ? <Booking key={clinic.id} {...props} /> : (
+            <div className="x-done x-card">
+              <h1>Call to book</h1>
+              <p>Online appointment requests are paused for now. Please phone the office to arrange your visit.</p>
+              <p><strong>{clinic.name}</strong>{clinic.address && <><br />{clinic.address}</>}</p>
+              <p className="x-chips" style={{ justifyContent: 'center' }}>
+                {clinic.phone && <a className="x-btn" href={`tel:${clinic.phone.replace(/[^\d+]/g, '')}`}>Call {clinic.phone}</a>}
+                <Link href={`/clinic/${clinic.slug}`} prefetch={false} className="x-btn ghost">Opening hours</Link>
+              </p>
+            </div>
+          )}
         </main>
         <div style={{ height: 40 }} />
       </div>

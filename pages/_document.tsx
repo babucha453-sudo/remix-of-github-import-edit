@@ -44,7 +44,7 @@ export default class MyDocument extends Document {
                 name: "AppointPanda",
                 url: "https://www.appointpanda.com",
                 logo: "https://www.appointpanda.com/logo.png",
-                description: "Find dentists in California, Massachusetts, Connecticut and New Jersey and request an appointment",
+                description: "Find dentists in California, Massachusetts, Connecticut and New Jersey",
               }),
             }}
           />

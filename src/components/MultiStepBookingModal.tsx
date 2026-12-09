@@ -1,3 +1,5 @@
+import { ONLINE_REQUESTS } from "@/dir/flags";
+import { CallToBook } from "@/components/booking/CallToBook";
 import {
   Dialog,
   DialogContent,
@@ -30,6 +32,7 @@ export function MultiStepBookingModal({
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
       <DialogContent className="sm:max-w-md rounded-3xl border-0 bg-card p-0 overflow-hidden max-h-[90vh] max-w-[calc(100vw-2rem)]">
+        {!ONLINE_REQUESTS ? <CallToBook name={profileName} /> : (
         <ZocdocBookingForm
           profileId={profileId}
           profileName={profileName}
@@ -40,6 +43,7 @@ export function MultiStepBookingModal({
           clinicAddress={clinicAddress}
           onClose={() => onOpenChange(false)}
         />
+        )}
       </DialogContent>
     </Dialog>
   );

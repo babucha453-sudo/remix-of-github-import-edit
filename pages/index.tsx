@@ -36,7 +36,7 @@ export default function Home({ totals, cities, treatments, states, searches, pos
     <Frame>
       <SEOHead
         title="Find a Dentist Near You in CA, MA, CT & NJ | AppointPanda"
-        description={`Search ${n(totals.practices)} dentists by city, treatment or dental insurance. See opening hours, weekend and evening times, then call or request an appointment.`}
+        description={`Search ${n(totals.practices)} dentists by city, treatment or dental insurance. See opening hours, weekend and evening times, then call to book.`}
         canonical="/"
       />
       <JsonLd id="org" data={{ '@context': 'https://schema.org', '@type': 'WebSite', name: 'AppointPanda USA', alternateName: 'AppointPanda', url: `${SITE}/` }} />
@@ -44,7 +44,7 @@ export default function Home({ totals, cities, treatments, states, searches, pos
       <div className="x-wrap">
         <div className="x-hero x-home">
           <h1 className="x-h1">Find a dentist near you <em>in CA, MA, CT and NJ</em></h1>
-          <p className="x-lead">Search California, Massachusetts, Connecticut and New Jersey by city, treatment or insurance. Compare addresses and opening hours, then call the office or ask for an appointment.</p>
+          <p className="x-lead">Search California, Massachusetts, Connecticut and New Jersey by city, treatment or insurance. Compare addresses and opening hours, then call the office to book.</p>
           <SearchBar cities={cities} treatments={treatments} plans={plans.filter((p) => CITY_PLANS.includes(p.slug))} />
           <div className="x-chips" style={{ marginTop: 16 }}>
             <A className="x-chip solid" href="/find-a-dentist">Search by name or ZIP</A>
@@ -116,7 +116,7 @@ export default function Home({ totals, cities, treatments, states, searches, pos
           <div className="x-tiles">
             <div className="x-tile"><div className="x-num">1</div><h3>Pick a city and a need</h3><p>Search near home or work, with or without a treatment or plan.</p></div>
             <div className="x-tile"><div className="x-num">2</div><h3>Compare real details</h3><p>Address, phone, opening hours and whether the practice manages its own listing.</p></div>
-            <div className="x-tile"><div className="x-num">3</div><h3>Call or send a request</h3><p>A request is not a confirmed time until the practice replies.</p></div>
+            <div className="x-tile"><div className="x-num">3</div><h3>Call the office</h3><p>Agree a time with the practice, and mention anything urgent.</p></div>
             <div className="x-tile"><div className="x-num">4</div><h3>Confirm your cover</h3><p>Ask the office and your insurer about your plan before the appointment.</p></div>
           </div>
         </section>
@@ -136,7 +136,7 @@ export default function Home({ totals, cities, treatments, states, searches, pos
         <section className="x-section x-band">
           <div>
             <h2>Run a dental practice?</h2>
-            <p>Claim your listing to correct your details, set your hours and receive appointment requests.</p>
+            <p>Claim your listing to correct your details, and set your opening hours.</p>
           </div>
           <A className="x-btn" href="/claim-profile">Claim your listing</A>
         </section>

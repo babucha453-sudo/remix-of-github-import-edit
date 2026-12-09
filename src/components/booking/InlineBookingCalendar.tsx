@@ -1,3 +1,5 @@
+import { ONLINE_REQUESTS } from '@/dir/flags';
+import { CallToBook } from '@/components/booking/CallToBook';
 import { useState, useMemo } from "react";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
@@ -82,6 +84,7 @@ interface InlineBookingCalendarProps {
   clinicLatitude?: number;
   clinicLongitude?: number;
   clinicAddress?: string;
+  clinicPhone?: string;
   onSuccess?: () => void;
   className?: string;
 }
@@ -131,7 +134,11 @@ const defaultTimeSlots = Array.from({ length: 9 }, (_, i) => {
   return { value: time, label: formatTimeRange(hour) };
 });
 
-export function InlineBookingCalendar({
+export function InlineBookingCalendar(props: InlineBookingCalendarProps) {
+  return ONLINE_REQUESTS ? <BookingCalendar {...props} /> : <CallToBook name={props.profileName} phone={props.clinicPhone} className={props.className} />;
+}
+
+function BookingCalendar({
   profileId,
   profileName,
   profileType,

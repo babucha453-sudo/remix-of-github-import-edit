@@ -1,3 +1,4 @@
+import { ONLINE_REQUESTS } from '@/dir/flags';
 import type { GetStaticPaths, GetStaticProps } from 'next';
 import { Frame } from '@/dir/chrome';
 import { BookDays } from '@/dir/BookDays';
@@ -39,6 +40,7 @@ export default function ClinicPage({ clinic, about, week, place, nearby, dentist
 
   const hoursOn = (d: number) => (week?.[d] ? `${clock(week[d]![0])} to ${clock(week[d]![1])}` : null);
   const openList = week ? [1, 2, 3, 4, 5, 6, 0].filter((d) => week[d]).map((d) => `${DAYS[d]} ${hoursOn(d)}`) : [];
+  const canRequest = ONLINE_REQUESTS && !clinic.record;
   const faqs = [
     week && { q: `What are the opening hours of ${clinic.name}?`, a: `As listed: ${openList.join('; ')}.${openList.length < 7 ? ' Closed on the other days.' : ''}` },
     week && { q: `Is ${clinic.name} open on Saturday?`, a: week[6] ? `Yes, the listing shows ${hoursOn(6)} on Saturday. Call to confirm.` : `No Saturday hours are listed.` },
@@ -47,6 +49,8 @@ export default function ClinicPage({ clinic, about, week, place, nearby, dentist
       q: `How do I get an appointment at ${clinic.name}?`,
       a: clinic.record
         ? clinic.phone ? `Call ${clinic.phone}. This page was built from public records, so online requests are not offered.` : 'Use the practice’s website. This page was built from public records.'
+        : !ONLINE_REQUESTS
+        ? clinic.phone ? `Call ${clinic.phone}. Online requests are paused for now.` : 'Check the practice’s website for how to book.'
         : clinic.claimed
         ? `Send a request from this page${clinic.phone ? ` or call ${clinic.phone}` : ''}. The practice confirms the time.`
         : clinic.phone ? `Call ${clinic.phone}. The practice has not joined AppointPanda, so online requests are not delivered to it automatically.` : 'The listing has no phone number. Check the practice’s website.',
@@ -63,8 +67,8 @@ export default function ClinicPage({ clinic, about, week, place, nearby, dentist
         openingHoursSpecification: week?.flatMap((d, i) => (d ? [{ '@type': 'OpeningHoursSpecification', dayOfWeek: DAYS[i], opens: d[0], closes: d[1] }] : [])),
       }} />
       <div className="x-callbar">
-        {clinic.phone && <a className="x-btn ghost" href={telHref(clinic.phone)}>Call</a>}
-        {!clinic.record && <A className="x-btn" href={`/book/${clinic.id}`} rel="nofollow">Request appointment</A>}
+        {clinic.phone && <a className={canRequest ? 'x-btn ghost' : 'x-btn'} href={telHref(clinic.phone)}>Call</a>}
+        {canRequest && <A className="x-btn" href={`/book/${clinic.id}`} rel="nofollow">Request appointment</A>}
       </div>
       <div className="x-wrap">
         <div className="x-hero">
@@ -76,12 +80,12 @@ export default function ClinicPage({ clinic, about, week, place, nearby, dentist
             {clinic.tags?.map((t) => <span key={t} className="x-chip">{t}</span>)}
           </div>
           <div className="x-chips" style={{ marginTop: 16 }}>
-            {!clinic.record && <A className="x-btn" href={`/book/${clinic.id}`} rel="nofollow">Request an appointment</A>}
-            {clinic.phone && <a className="x-btn ghost" href={telHref(clinic.phone)}>Call {clinic.phone}</a>}
+            {canRequest && <A className="x-btn" href={`/book/${clinic.id}`} rel="nofollow">Request an appointment</A>}
+            {clinic.phone && <a className={canRequest ? 'x-btn ghost' : 'x-btn'} href={telHref(clinic.phone)}>Call {clinic.phone}</a>}
             {clinic.website && <a className="x-btn ghost" href={clinic.website} target="_blank" rel="nofollow noopener">Website</a>}
             <a className="x-btn ghost" href={maps} target="_blank" rel="nofollow noopener">Directions</a>
           </div>
-          {week && !clinic.record && <BookDays id={clinic.id} week={week} />}
+          {week && canRequest && <BookDays id={clinic.id} week={week} />}
           {clinic.record && (
             <p className="x-source">
               Name, address and phone come from the US National Provider registry{week || clinic.website ? ' and OpenStreetMap (© OpenStreetMap contributors)' : ' or OpenStreetMap'}.

@@ -15,11 +15,9 @@ const GROUPS: { heading: string; items: { q: string; a: string }[] }[] = [
   {
     heading: 'Appointments',
     items: [
-      { q: 'Is my time confirmed as soon as I send a request?', a: 'No. It is a request. The practice has to agree the time.' },
-      { q: 'Will the practice definitely receive it?', a: 'Only practices that have joined AppointPanda can see requests. For others, the request page tells you to call.' },
-      { q: 'Do I need an account?', a: 'No. We ask for a name, phone number and email so you can be contacted.' },
-      { q: 'How do I cancel or change a time?', a: 'Contact the practice, or use the link in the confirmation email if you received one.' },
-      { q: 'What should I write in the note?', a: 'A short reason for the visit is enough. Leave out detailed medical history; tell the dental team in person.' },
+      { q: 'Can I book online?', a: 'Not at the moment. Online appointment requests are paused, so please phone the office. The number is on its page.' },
+      { q: 'Do I need an account?', a: 'No. You can search and read every page without one.' },
+      { q: 'How do I cancel or change a time?', a: 'Contact the practice directly.' },
     ],
   },
   {
@@ -43,7 +41,7 @@ const GROUPS: { heading: string; items: { q: string; a: string }[] }[] = [
 export default function FaqPage() {
   return (
     <Frame>
-      <SEOHead title="Questions About Searching, Requests and Listings" description="Answers on how the dental directory works: coverage, appointment requests, insurance, and claiming or removing a practice listing." canonical="/faq" />
+      <SEOHead title="Questions About Searching, Booking and Listings" description="Answers on how the dental directory works: coverage, booking, insurance, and claiming or removing a practice listing." canonical="/faq" />
       <div className="x-wrap">
         <div className="x-hero">
           <Crumbs items={[{ name: 'Home', href: '/' }, { name: 'FAQ', href: '/faq' }]} />

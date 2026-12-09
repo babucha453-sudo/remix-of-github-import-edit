@@ -29,7 +29,7 @@ export default function About({ practices, towns, claimed }: Props) {
           <h2>Where the details come from</h2>
           <p>Most listings were compiled from public business information: the practice’s name, address, phone number, website and opening hours. Offices move, change hours and close, so any of these can be out of date. Call before you travel.</p>
           <p>Listings marked “From public records” come from the US National Plan and Provider Enumeration System (the NPI registry) or from OpenStreetMap, © OpenStreetMap contributors. We have not checked them with the practice, and they take no online requests: use the phone number.</p>
-          <p>When a practice claims its listing it can correct the details itself and receive appointment requests. Until then the page says “Not yet claimed”.</p>
+          <p>When a practice claims its listing it can correct the details itself. Until then the page says “Not yet claimed”.</p>
           <h2>How practices are ordered</h2>
           <p>On a city page, claimed practices come first and everything else follows in alphabetical order. We do not rank practices by quality and we do not sell positions in those lists.</p>
           <h2>What we leave out, and why</h2>
