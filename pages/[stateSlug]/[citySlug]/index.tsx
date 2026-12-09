@@ -173,7 +173,7 @@ export const getStaticProps: GetStaticProps<Props> = async ({ params }) => {
         stateData,
         cityData,
       },
-      revalidate: 60, // ISR: Revalidate every 60 seconds
+      revalidate: 3600, // ISR: Revalidate every 60 seconds
     };
   } catch (error) {
     console.error('[ISR] Error fetching city:', error);
@@ -188,7 +188,7 @@ export const getStaticProps: GetStaticProps<Props> = async ({ params }) => {
           stateData: null,
           cityData: null,
         },
-        revalidate: 60,
+        revalidate: 3600,
       };
     }
     return { notFound: true };
