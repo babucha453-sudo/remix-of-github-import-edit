@@ -118,8 +118,8 @@ export default function EmergencyDentistFinder() {
   return (
     <PageLayout>
       <SEOHead
-        title={seoContent?.meta_title || "Emergency Dentist Near Me | 24/7 Dental Care | AppointPanda"}
-        description={seoContent?.meta_description || "Find emergency dentists open now near you. Get immediate dental care for toothaches, broken teeth, and dental emergencies."}
+        title={seoContent?.meta_title || "Emergency Dentist Near Me | AppointPanda"}
+        description={seoContent?.meta_description || "Find dental offices for toothaches, broken teeth, and other dental emergencies. Call ahead to confirm hours and availability."}
         canonical="/emergency-dentist/"
       />
 
@@ -131,7 +131,7 @@ export default function EmergencyDentistFinder() {
           </div>
           <h1 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-4">Emergency Dentist Finder</h1>
           <p className="text-base md:text-lg lg:text-xl text-muted-foreground max-w-2xl mx-auto">
-            Find dentists open now for urgent dental care. Select your state and city to see available offices.
+            Find dental offices for urgent care. Select your state and city, then call to confirm hours and availability.
           </p>
           <div className="flex items-center justify-center gap-4 mt-4">
             <Badge variant="outline" className="text-sm">
@@ -184,7 +184,7 @@ export default function EmergencyDentistFinder() {
                 <Label className="invisible">Search</Label>
                 <Button className="w-full h-11" onClick={handleSearch} disabled={!stateId}>
                   <Search className="h-5 w-5 mr-2" />
-                  Find Emergency Dentists
+                  Find Dentists
                 </Button>
               </div>
             </div>
@@ -221,7 +221,7 @@ export default function EmergencyDentistFinder() {
               <div>
                 <h2 className="text-xl font-bold mb-4 flex items-center gap-2">
                   <Clock className="h-5 w-5 text-muted-foreground" />
-                  Available Tomorrow ({closedClinics.length})
+                  Other Listings ({closedClinics.length})
                 </h2>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   {closedClinics.slice(0, 8).map((clinic: any) => (
@@ -290,7 +290,7 @@ export default function EmergencyDentistFinder() {
             <div>
               <h3 className="font-semibold mb-2">How much does an emergency dental visit cost?</h3>
               <p className="text-muted-foreground">
-                Emergency visits typically cost $150-$300 for exam and X-rays. Use our Cost Calculator for specific procedure estimates.
+                Fees vary by office and treatment. Ask about the exam and X-ray fee when you call.
               </p>
             </div>
             <div>
@@ -319,7 +319,7 @@ function ClinicCard({ clinic, isOpen }: { clinic: any; isOpen: boolean }) {
           {isOpen ? (
             <Badge className="bg-green-500/20 text-green-600">Open Now</Badge>
           ) : (
-            <Badge variant="outline">Closed</Badge>
+            <Badge variant="outline">Call for hours</Badge>
           )}
         </div>
 

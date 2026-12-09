@@ -31,8 +31,6 @@ export interface LocalBusinessSchemaData {
   email?: string;
   url: string;
   image?: string;
-  rating?: number;
-  reviewCount?: number;
   priceRange?: string;
   openingHours?: { day: string; open: string; close: string }[];
   geo?: { lat: number; lng: number };
@@ -52,8 +50,6 @@ export interface DentistSchemaData {
   city?: string;
   state?: string;
   phone?: string;
-  rating?: number;
-  reviewCount?: number;
 }
 
 export interface PhysicianSchemaData {
@@ -65,8 +61,6 @@ export interface PhysicianSchemaData {
   url: string;
   phone?: string;
   geo?: { lat: number; lng: number };
-  rating?: number;
-  reviewCount?: number;
   specialties?: string[];
   acceptsNewPatients?: boolean;
 }
@@ -153,7 +147,7 @@ const generateOrganizationSchema = (settings?: any) => {
     name: 'AppointPanda',
     url: BASE_URL,
     logo: `${BASE_URL}/logo.png`,
-    description: 'Find and book appointments with top-rated dental professionals across the United States.',
+    description: 'Dental directory for finding dentists and requesting appointments across the United States.',
   };
 
   return {
@@ -182,7 +176,7 @@ const generateLocalBusinessSchema = (data: LocalBusinessSchemaData) => ({
   image: data.image,
   telephone: data.phone,
   email: data.email,
-  priceRange: data.priceRange || '$$',
+  ...(data.priceRange && { priceRange: data.priceRange }),
   ...(data.address && {
     address: {
       '@type': 'PostalAddress',
@@ -197,15 +191,6 @@ const generateLocalBusinessSchema = (data: LocalBusinessSchemaData) => ({
       '@type': 'GeoCoordinates',
       latitude: data.geo.lat,
       longitude: data.geo.lng,
-    },
-  }),
-  ...(data.rating && data.reviewCount && data.reviewCount > 0 && {
-    aggregateRating: {
-      '@type': 'AggregateRating',
-      ratingValue: data.rating,
-      reviewCount: data.reviewCount,
-      bestRating: 5,
-      worstRating: 1,
     },
   }),
   ...(data.openingHours?.length && {
@@ -247,15 +232,6 @@ const generatePhysicianSchema = (data: PhysicianSchemaData) => ({
       longitude: data.geo.lng,
     },
   }),
-  ...(data.rating && {
-    aggregateRating: {
-      '@type': 'AggregateRating',
-      ratingValue: data.rating,
-      bestRating: 5,
-      worstRating: 1,
-      ...(data.reviewCount && { ratingCount: data.reviewCount }),
-    },
-  }),
   ...(data.specialties?.length && {
     medicalSpecialty: data.specialties.map((s) => ({ '@type': 'MedicalSpecialty', name: s })),
   }),
@@ -295,15 +271,6 @@ const generateDentistSchema = (data: DentistSchemaData) => ({
     },
   }),
   ...(data.phone && { telephone: data.phone }),
-  ...(data.rating && data.reviewCount && data.reviewCount > 0 && {
-    aggregateRating: {
-      '@type': 'AggregateRating',
-      ratingValue: data.rating,
-      reviewCount: data.reviewCount,
-      bestRating: 5,
-      worstRating: 1,
-    },
-  }),
 });
 
 const generateArticleSchema = (data: ArticleSchemaData) => ({

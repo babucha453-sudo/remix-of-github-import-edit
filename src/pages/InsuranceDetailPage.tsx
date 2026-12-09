@@ -19,12 +19,8 @@ import { buildInsuranceUrl } from "@/lib/url/buildProfileUrl";
 import { 
   Shield, 
   Building2, 
-  BadgeCheck,
   Phone,
   ArrowLeft,
-  FileCheck,
-  Sparkles,
-  HeadphonesIcon,
   MapPin,
   ChevronRight,
   ArrowRight
@@ -188,17 +184,11 @@ const InsuranceDetailPage = ({ insuranceSlug: insuranceSlugProp }: InsuranceDeta
     );
   }
 
-  const benefits = [
-    { icon: FileCheck, title: "Direct Billing", desc: "No upfront payment required" },
-    { icon: Sparkles, title: "Pre-Approval", desc: "Clinics handle paperwork" },
-    { icon: HeadphonesIcon, title: "Claims Help", desc: "Assistance with claims" },
-  ];
-
   return (
     <PageLayout>
       <SEOHead
-        title={`${insurance.name} Dentists - Find Providers Accepting ${insurance.name}`}
-        description={`Find ${totalCount}+ dental clinics that accept ${insurance.name} insurance. Direct billing available. Book your appointment today.`}
+        title={`${insurance.name} Dental Insurance | AppointPanda`}
+        description={`Browse dental clinics and confirm that they accept ${insurance.name}. View profiles and request an appointment online.`}
         canonical={buildInsuranceUrl(insurance.slug)}
         keywords={[`${insurance.name} dental`, `${insurance.name} dentist`, "dental insurance"]}
       />
@@ -235,37 +225,9 @@ const InsuranceDetailPage = ({ insuranceSlug: insuranceSlugProp }: InsuranceDeta
                 {insurance.name}
               </h1>
               <p className="text-muted-foreground mb-3">
-                Find dental clinics that accept {insurance.name} insurance with direct billing.
+                Confirm with the clinic that it accepts your {insurance.name} plan before you book.
               </p>
-              <div className="flex flex-wrap gap-4">
-                <div className="flex items-center gap-2 text-sm">
-                  <Building2 className="h-4 w-4 text-primary" />
-                  <span className="font-bold">{totalCount}</span>
-                  <span className="text-muted-foreground">Clinics</span>
-                </div>
-                <div className="flex items-center gap-2 text-sm">
-                  <BadgeCheck className="h-4 w-4 text-primary" />
-                  <span className="text-muted-foreground">Verified Providers</span>
-                </div>
-              </div>
             </div>
-          </div>
-
-          {/* Benefits Pills - Compact */}
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 mt-4">
-            {benefits.map((b, i) => (
-              <div
-                key={i}
-                className="flex items-center gap-2 p-2.5 rounded-lg bg-card border border-border"
-              >
-                <div className="h-8 w-8 rounded-lg bg-primary/10 flex items-center justify-center shrink-0">
-                  <b.icon className="h-3.5 w-3.5 text-primary" />
-                </div>
-                <div className="min-w-0">
-                  <p className="font-semibold text-xs truncate">{b.title}</p>
-                </div>
-              </div>
-            ))}
           </div>
         </div>
       </div>

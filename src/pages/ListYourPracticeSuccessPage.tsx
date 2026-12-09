@@ -102,7 +102,7 @@ const ListYourPracticeSuccessPage = () => {
                 </div>
                 <div className="text-left">
                   <p className="font-bold">Go Live</p>
-                  <p className="text-sm text-muted-foreground">Your profile will be visible to thousands of patients</p>
+                  <p className="text-sm text-muted-foreground">Your profile will be visible to patients</p>
                 </div>
               </div>
             </div>

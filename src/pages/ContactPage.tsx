@@ -468,7 +468,7 @@ const ContactPage = () => {
             Looking for a Dentist?
           </h2>
           <p className="text-dark-section-foreground/70 mb-8 max-w-xl mx-auto">
-            Browse our directory of verified dental professionals across the United States.
+            Browse dental practices across the United States.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <Button asChild size="lg" className="rounded-2xl font-bold shadow-glow">

@@ -116,14 +116,16 @@ export function BudgetFilterSidebar({
         </div>
         
         {/* Results summary */}
-        <div className="mt-3 flex items-center gap-2 text-xs text-muted-foreground">
-          <Sparkles className="h-3 w-3 text-primary" />
-          <span>
-            <strong className="text-foreground">{totalResults}</strong> clinics
-            {locationName && <> in <strong className="text-foreground">{locationName}</strong></>}
-            {treatmentName && <> for <strong className="text-primary">{treatmentName}</strong></>}
-          </span>
-        </div>
+        {totalResults > 0 && (
+          <div className="mt-3 flex items-center gap-2 text-xs text-muted-foreground">
+            <Sparkles className="h-3 w-3 text-primary" />
+            <span>
+              <strong className="text-foreground">{totalResults}</strong> clinics
+              {locationName && <> in <strong className="text-foreground">{locationName}</strong></>}
+              {treatmentName && <> for <strong className="text-primary">{treatmentName}</strong></>}
+            </span>
+          </div>
+        )}
       </div>
 
       <div className="p-5 space-y-6">

@@ -3,6 +3,7 @@ import type { DehydratedState } from "@tanstack/react-query";
 import { dehydrate, HydrationBoundary, QueryClient } from "@tanstack/react-query";
 import StatePage from "@/pages/StatePage";
 import { createClient } from '@supabase/supabase-js';
+import { fetchSeoPageContent } from '@/hooks/useSeoPageContent';
 
 type Props = {
   dehydratedState: DehydratedState;
@@ -135,6 +136,12 @@ export const getStaticProps: GetStaticProps<Props> = async ({ params }) => {
     await queryClient.prefetchQuery({
       queryKey: ['clinics-by-state', stateData.id],
       queryFn: () => clinics,
+    });
+
+    const seoSlug = `${stateSlug}`;
+    await queryClient.prefetchQuery({
+      queryKey: ['seo-page-content', seoSlug],
+      queryFn: () => fetchSeoPageContent(seoSlug, supabase),
     });
 
     return {

@@ -626,8 +626,8 @@ const BlogPostPage = ({ initialPost, initialRelatedPosts }: BlogPostPageProps) =
             {/* Email Capture */}
             <div className="mt-10">
               <EmailCapture
-                headline="Get More Dental Tips"
-                subtext="Subscribe to get weekly articles delivered to your inbox"
+                headline="Get AppointPanda Updates"
+                subtext="Leave your email to hear about AppointPanda updates"
                 className="rounded-xl"
               />
             </div>
@@ -647,7 +647,7 @@ const BlogPostPage = ({ initialPost, initialRelatedPosts }: BlogPostPageProps) =
                 </div>
               </div>
               <p className="text-sm text-muted-foreground mb-4">
-                Ready to book an appointment? Find verified dental professionals in your city.
+                Ready to book an appointment? Find dental practices in your city.
               </p>
               <Button asChild className="w-full rounded-xl font-bold">
                 <Link to="/search">
@@ -707,25 +707,25 @@ const BlogPostPage = ({ initialPost, initialRelatedPosts }: BlogPostPageProps) =
                   <div className="h-5 w-5 rounded-full bg-emerald-500/20 flex items-center justify-center flex-shrink-0 mt-0.5">
                     <span className="text-emerald-500 text-xs">✓</span>
                   </div>
-                  <span>6,600+ verified dental clinics</span>
+                  <span>Search dentists by city and treatment</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <div className="h-5 w-5 rounded-full bg-emerald-500/20 flex items-center justify-center flex-shrink-0 mt-0.5">
                     <span className="text-emerald-500 text-xs">✓</span>
                   </div>
-                  <span>Book appointments in 60 seconds</span>
+                  <span>Request appointments online</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <div className="h-5 w-5 rounded-full bg-emerald-500/20 flex items-center justify-center flex-shrink-0 mt-0.5">
                     <span className="text-emerald-500 text-xs">✓</span>
                   </div>
-                  <span>Read real patient reviews</span>
+                  <span>See listing ratings where available</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <div className="h-5 w-5 rounded-full bg-emerald-500/20 flex items-center justify-center flex-shrink-0 mt-0.5">
                     <span className="text-emerald-500 text-xs">✓</span>
                   </div>
-                  <span>Compare prices & insurance</span>
+                  <span>Check insurance with each practice</span>
                 </li>
               </ul>
             </div>
@@ -802,7 +802,7 @@ const BlogPostPage = ({ initialPost, initialRelatedPosts }: BlogPostPageProps) =
             Ready to Find Your Perfect Dentist?
           </h2>
           <p className="text-primary-foreground/80 mb-8 max-w-xl mx-auto">
-            Browse our directory of 6,600+ verified dental professionals across the United States.
+            Browse dental practices across the United States.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <Button asChild size="lg" variant="secondary" className="rounded-2xl font-bold">

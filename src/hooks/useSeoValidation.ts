@@ -233,8 +233,6 @@ export function generateLocalBusinessSchema(clinic: {
   name: string;
   address?: string;
   phone?: string;
-  rating?: number;
-  reviewCount?: number;
   city?: string;
   state?: string;
 }) {
@@ -250,10 +248,5 @@ export function generateLocalBusinessSchema(clinic: {
       addressCountry: 'US',
     } : undefined,
     telephone: clinic.phone,
-    aggregateRating: clinic.rating ? {
-      '@type': 'AggregateRating',
-      ratingValue: clinic.rating,
-      reviewCount: clinic.reviewCount || 0,
-    } : undefined,
   };
 }

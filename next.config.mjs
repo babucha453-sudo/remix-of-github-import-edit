@@ -34,6 +34,28 @@ const nextConfig = {
     ],
   },
   
+  async rewrites() {
+    return [{ source: "/sitemap.xml", destination: "/api/sitemap.xml?type=index" }];
+  },
+
+  // Private and one-off screens stay out of search results
+  async headers() {
+    const noindex = [{ key: "X-Robots-Tag", value: "noindex, nofollow" }];
+    return [
+      "admin", "auth", "dashboard", "dashboard-v2", "gmb-select", "onboarding", "unsubscribe",
+      "claim-profile", "list-your-practice/success", "appointment", "book", "form", "review", "rq",
+    ].map((path) => ({ source: `/${path}/:rest*`, headers: noindex }));
+  },
+
+  // Removed pages keep working links
+  async redirects() {
+    return [
+      { source: "/home-old", destination: "/", permanent: true },
+      { source: "/garments", destination: "/", permanent: true },
+      { source: "/cookie-policy", destination: "/privacy", permanent: true },
+    ];
+  },
+
   // Enable compression
   compress: true,
   

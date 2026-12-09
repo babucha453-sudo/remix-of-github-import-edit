@@ -128,7 +128,7 @@ const ClinicPage = () => {
       return (data || []).map((r: any) => ({
         id: r.id,
         patient_name: r.visitor_id || 'Anonymous',
-        rating: r.rating || 5,
+        rating: r.rating || 0,
         content: r.comment || '',
         created_at: r.created_at,
         source: 'internal' as const,
@@ -265,10 +265,8 @@ const ClinicPage = () => {
   return (
     <PageLayout>
       <SEOHead
-        title={seoContent?.meta_title || (
-          `${Number(clinic.rating) > 0 ? `★${Number(clinic.rating).toFixed(1)} ` : ''}${clinic.name}, ${clinic.city?.name || 'United States'}${clinic.review_count ? ` — ${clinic.review_count} Reviews` : ''} | Book Online | AppointPanda`
-        )}
-        description={seoContent?.meta_description || clinic.description || `Book an appointment at ${clinic.name}. ${isVerified ? 'Verified ' : ''}dental clinic in ${clinic.city?.name || 'United States'} with ${dentists?.length || 0} specialists. Read ${clinic.review_count || 0} patient reviews.`}
+        title={seoContent?.meta_title || `${clinic.name}, ${clinic.city?.name || 'United States'} | AppointPanda`}
+        description={seoContent?.meta_description || clinic.description || `${clinic.name} is a dental clinic in ${clinic.city?.name || 'the United States'}. View services and contact details, and request an appointment online.`}
         canonical={`/clinic/${clinic.slug}/`}
         keywords={[clinic.name, `dental clinic ${clinic.city?.name}`, `dentist ${clinic.city?.state?.abbreviation || 'US'}`]}
       />
@@ -296,9 +294,6 @@ const ClinicPage = () => {
             url: `/clinic/${clinic.slug}/`,
             image: clinic.cover_image_url || undefined,
             geo: clinic.latitude && clinic.longitude ? { lat: Number(clinic.latitude), lng: Number(clinic.longitude) } : undefined,
-            rating: clinic.rating ? Number(clinic.rating) : undefined,
-            reviewCount: clinic.review_count || undefined,
-            priceRange: '$75 - $6,000',
             services: (treatments || []).slice(0, 10).map(t => t.treatment?.name).filter(Boolean) as string[],
             openingHours: (hours || []).map((h: any) => {
               const dayNames = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
@@ -314,15 +309,12 @@ const ClinicPage = () => {
             type: 'physician' as const,
             name: `Dr. ${dentist.name || 'Professional Dentist'}`,
             jobTitle: dentist.specialty || 'Dentist',
-            description: dentist.bio || `Experienced ${dentist.specialty || 'dentist'} at ${clinic.name}`,
+            description: dentist.bio || `${dentist.specialty || 'Dentist'} at ${clinic.name}`,
             image: dentist.avatar_url || undefined,
             url: `/clinic/${clinic.slug}/`,
             phone: clinic.phone || '',
             geo: clinic.latitude && clinic.longitude ? { lat: Number(clinic.latitude), lng: Number(clinic.longitude) } : undefined,
-            rating: dentist.rating ? Number(dentist.rating) : undefined,
-            reviewCount: dentist.review_count || undefined,
             specialties: [dentist.specialty || 'General Dentistry'],
-            acceptsNewPatients: true,
           })),
         ]}
         id="clinic-schema"
@@ -524,12 +516,9 @@ const ClinicPage = () => {
                     <h3 className="font-display font-bold text-lg">
                       🎉 50% OFF All Plans
                     </h3>
-                    <Badge className="bg-red-500 text-white border-0 animate-pulse">
-                      Limited Time
-                    </Badge>
                   </div>
                   <p className="text-muted-foreground text-sm">
-                    Claim this profile & get 50% off your first month. Verified badge + instant bookings.
+                    Claim this profile & get 50% off the monthly price. Includes a verified badge and appointment requests.
                   </p>
                 </div>
               </div>
@@ -613,7 +602,7 @@ const ClinicPage = () => {
                     </div>
                   ) : (
                     <p className="text-muted-foreground leading-relaxed text-sm md:text-base break-words">
-                      {clinic.description || `${clinic.name} is a dental clinic in ${clinic.area?.name || clinic.city?.name || 'Dubai'}${isClaimed ? ', offering comprehensive dental services with a focus on patient comfort and quality care.' : '. More details will be available once the clinic claims their profile.'}`}
+                      {clinic.description || `${clinic.name} is a dental clinic in ${clinic.area?.name || clinic.city?.name || 'the United States'}.${isClaimed ? '' : ' More details will be available once the clinic claims their profile.'}`}
                     </p>
                   )}
 

@@ -159,7 +159,7 @@ export default function MarketingTab({ onNavigate }: MarketingTabProps) {
     {
       icon: Photo,
       title: 'Add more photos',
-      description: 'Listings with 10+ photos get 2x more clicks',
+      description: 'Photos help patients get to know your practice',
       completed: (clinic.clinic_images?.length || 0) > 5,
     },
     {
@@ -423,7 +423,7 @@ export default function MarketingTab({ onNavigate }: MarketingTabProps) {
             <div>
               <p className="font-medium text-gray-900">Respond to reviews</p>
               <p className="text-sm text-gray-500">
-                Practices that respond get 1.5x more reviews
+                Responding shows patients you value feedback
               </p>
             </div>
           </div>

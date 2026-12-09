@@ -253,7 +253,7 @@ export function SEOContentSection({
         <ul className="space-y-3 text-muted-foreground">
           <li className="flex items-start gap-2">
             <span className="text-primary font-bold">•</span>
-            <span>Access to top-rated {serviceName?.toLowerCase()} specialists in your local community</span>
+            <span>Local {serviceName?.toLowerCase()} providers in your community</span>
           </li>
           <li className="flex items-start gap-2">
             <span className="text-primary font-bold">•</span>

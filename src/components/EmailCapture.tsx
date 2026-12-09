@@ -34,7 +34,7 @@ export const EmailCapture = ({ headline, subtext, className }: EmailCaptureProps
 
       if (error) {
         if (error.code === "23505") {
-          setErrorMessage("You're already subscribed!");
+          setErrorMessage("That email is already on our list.");
           setStatus("error");
         } else {
           setErrorMessage("Something went wrong. Please try again.");
@@ -57,8 +57,8 @@ export const EmailCapture = ({ headline, subtext, className }: EmailCaptureProps
         <div className="w-16 h-16 rounded-full bg-emerald-500 flex items-center justify-center mx-auto mb-4">
           <Check className="h-8 w-8 text-white" />
         </div>
-        <h3 className="font-bold text-xl text-gray-900 mb-2">You're In!</h3>
-        <p className="text-gray-600">Thanks for subscribing. Check your inbox for confirmation.</p>
+        <h3 className="font-bold text-xl text-gray-900 mb-2">Thank You</h3>
+        <p className="text-gray-600">Your email has been saved.</p>
       </div>
     );
   }

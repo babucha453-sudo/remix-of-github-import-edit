@@ -13,7 +13,7 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion";
-import { MessageSquare, ArrowRight, Sparkles, Search, Building2, HelpCircle, Users, Shield, Phone } from "lucide-react";
+import { MessageSquare, ArrowRight, Sparkles, Search, Building2, HelpCircle, Users, Phone } from "lucide-react";
 
 const FAQPage = () => {
   const { data: siteSettings } = useSiteSettings();
@@ -34,11 +34,11 @@ const FAQPage = () => {
         },
         {
           q: "Are the dentists on AppointPanda verified?",
-          a: "All dentists listed on AppointPanda are licensed professionals. Clinics and dentists with the 'Verified' badge have completed our additional verification process, which includes license verification and quality checks."
+          a: "Not every listing is verified. Listings that have completed our verification process show a 'Verified' badge. Please confirm a dentist's license with your state dental board."
         },
         {
           q: "How do I book an appointment?",
-          a: "You can request an appointment directly through a clinic or dentist's profile page. Fill out the booking form with your preferred date and time, and the clinic will contact you to confirm. Some clinics also offer instant booking."
+          a: "You can request an appointment directly through a clinic or dentist's profile page. Fill out the booking form with your preferred date and time, and the clinic will contact you to confirm."
         },
         {
           q: "Is it free to use AppointPanda?",
@@ -50,15 +50,15 @@ const FAQPage = () => {
         },
         {
           q: "How much does a dental cleaning cost?",
-          a: "The average dental cleaning costs between $75-$200 depending on your location and the complexity of the cleaning. Regular cleanings are typically covered by insurance, and many clinics on AppointPanda offer affordable pricing for uninsured patients."
+          a: "Prices vary by practice, location, and insurance coverage. Ask the office for its current fee before booking."
         },
         {
           q: "Does insurance cover braces?",
-          a: "Many dental insurance plans offer partial coverage for orthodontic treatment, especially for patients under 18. Coverage typically ranges from 25-50% with a lifetime maximum. Contact your insurance provider to understand your specific benefits."
+          a: "Some dental plans include orthodontic coverage, often with age limits or a lifetime maximum. Contact your insurance provider to understand your specific benefits."
         },
         {
           q: "What's the average cost of dental implants?",
-          a: "Dental implants typically cost $1,500-$6,000 per tooth, depending on the location, materials used, and complexity of the procedure. Many clinics offer payment plans, and some insurance plans provide partial coverage for implants."
+          a: "Implant costs vary by practice, materials, and complexity. Ask for a written estimate; some insurance plans provide partial coverage."
         },
         {
           q: "How do I know if my insurance is accepted?",
@@ -150,7 +150,7 @@ const FAQPage = () => {
         },
         {
           q: "How much do braces cost?",
-          a: "Traditional braces range from $3,000-$7,000, while clear aligners like Invisalign cost $3,500-$8,000. Costs vary based on treatment complexity and location. Many clinics offer payment plans, and insurance may cover a portion of orthodontic treatment."
+          a: "Costs for braces and clear aligners such as Invisalign vary with treatment complexity and location. Ask each practice for a written estimate. Many clinics offer payment plans, and insurance may cover a portion of orthodontic treatment."
         },
         {
           q: "What is the best way to whiten my teeth?",
@@ -170,7 +170,7 @@ const FAQPage = () => {
         },
         {
           q: "How much does a cavity filling cost?",
-          a: "Fillings cost $100-$400 depending on the material used (amalgam vs. composite) and the size of the cavity. Insurance typically covers a portion of the cost. Many clinics offer affordable options for uninsured patients."
+          a: "Filling costs depend on the material used (amalgam vs. composite) and the size of the cavity. Insurance typically covers a portion of the cost. Many clinics offer affordable options for uninsured patients."
         },
         {
           q: "What is periodontal treatment?",
@@ -197,7 +197,7 @@ const FAQPage = () => {
         },
         {
           q: "What are the benefits of verification?",
-          a: "Verified profiles receive a verification badge, higher search ranking, priority placement in search results, access to analytics dashboard, and the ability to respond to reviews. Verified clinics attract more patient inquiries."
+          a: "Verified profiles receive a verification badge. Features such as analytics, review replies, and priority placement depend on your plan; see the Pricing page."
         },
         {
           q: "How do I claim an existing profile?",
@@ -205,7 +205,7 @@ const FAQPage = () => {
         },
         {
           q: "How much does it cost to be listed?",
-          a: "Basic listings are free. Verified listings start at $199/month and include premium features like priority ranking, analytics, and the verified badge. Contact our team for custom plans."
+          a: "Basic listings are free. See the Pricing page for current paid plans."
         },
         {
           q: "Can I manage multiple clinic locations?",
@@ -237,7 +237,7 @@ const FAQPage = () => {
         },
         {
           q: "How can I get more patient leads?",
-          a: "Verified profiles rank higher in search results and attract more inquiries. Optimize your profile with complete information, photos, and positive reviews. Respond quickly to patient inquiries and use our marketing tools to increase visibility."
+          a: "Complete your profile with accurate information and photos, and respond promptly to patient inquiries."
         },
         {
           q: "What marketing tools are available?",
@@ -277,7 +277,7 @@ const FAQPage = () => {
         },
         {
           q: "How can I improve my profile visibility?",
-          a: "Complete all profile fields, add photos, maintain positive reviews, and use relevant keywords in your description. Responding quickly to patient inquiries also improves your ranking in our search algorithm."
+          a: "Complete all profile fields, add photos, maintain positive reviews, and use relevant keywords in your description."
         },
         {
           q: "Do you offer custom branding options?",
@@ -289,7 +289,7 @@ const FAQPage = () => {
         },
         {
           q: "What support is available for clinics?",
-          a: "We provide dedicated support via email, phone, and live chat. Verified clinics also get access to a dedicated account manager who can help optimize your profile and marketing strategy."
+          a: "You can contact our support team by email or phone. Some paid plans include additional support; see the Pricing page."
         }
       ]
     },
@@ -316,27 +316,19 @@ const FAQPage = () => {
         },
         {
           q: "Is AppointPanda free for patients?",
-          a: "Yes, AppointPanda is completely free for patients. You can search for dentists, read reviews, book appointments, and use all features at no cost. We make money through verified clinic subscriptions, not from patients."
-        },
-        {
-          q: "How do you verify dentists?",
-          a: "Our verification process checks dental licenses through state databases, verifies clinic credentials, and confirms business addresses. We also review certifications and quality standards before granting the verified badge."
+          a: "Yes, AppointPanda is completely free for patients. You can search for dentists, read reviews, book appointments, and use all features at no cost. We make money through paid clinic subscriptions, not from patients."
         },
         {
           q: "Is AppointPanda available in [my city]?",
-          a: "We currently cover major metropolitan areas and are rapidly expanding to more locations. Search for your city on our platform to see available dentists. If there are none yet, we encourage you to suggest clinics to add."
+          a: "Search for your city to see the practices currently listed. If there are none yet, you can suggest clinics to add."
         },
         {
           q: "What areas do you cover?",
-          a: "We cover dental practices across the United States, with strong presence in major cities. Our network includes over 6,600+ dental practices. Check our search to see clinics in your specific area."
+          a: "We list dental practices in the United States. Use search to see clinics in your area."
         },
         {
           q: "Is my data secure?",
           a: "Yes, we use industry-standard encryption to protect your data. All information is stored securely and we comply with data protection regulations. We never sell or share your personal data with third parties."
-        },
-        {
-          q: "Is your platform HIPAA compliant?",
-          a: "Yes, AppointPanda is designed to comply with HIPAA requirements for healthcare data. We implement appropriate administrative, physical, and technical safeguards to protect patient information."
         },
         {
           q: "How can I contact customer support?",
@@ -344,7 +336,7 @@ const FAQPage = () => {
         },
         {
           q: "What makes AppointPanda different from other dental directories?",
-          a: "We offer verified dentist profiles, transparent reviews, and a free platform for patients. Our focus on quality assurance and responsive support makes us different. We also provide marketing tools specifically for dental practices."
+          a: "AppointPanda is free for patients, lets you search by location and treatment, and gives dental practices tools to manage their listings."
         },
         {
           q: "Do you have a mobile app?",
@@ -410,14 +402,12 @@ const FAQPage = () => {
             </p>
 
             <div className="flex flex-wrap justify-center gap-4 text-sm">
-              <div className="flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/10">
-                <Building2 className="h-4 w-4 text-primary" />
-                <span>{counts?.clinics?.toLocaleString() || "6,600+"}+ Practices</span>
-              </div>
-              <div className="flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/10">
-                <Shield className="h-4 w-4 text-gold" />
-                <span>Verified Professionals</span>
-              </div>
+              {!!counts?.clinics && (
+                <div className="flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/10">
+                  <Building2 className="h-4 w-4 text-primary" />
+                  <span>{counts.clinics.toLocaleString()} Practices</span>
+                </div>
+              )}
               <div className="flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/10">
                 <Users className="h-4 w-4 text-coral" />
                 <span>Free for Patients</span>
@@ -492,7 +482,7 @@ const FAQPage = () => {
             Ready to find your dentist?
           </h2>
           <p className="text-dark-section-foreground/70 mb-8 max-w-xl mx-auto">
-            Join thousands of patients who've found their perfect dental care provider through AppointPanda.
+            Search by city or treatment and request an appointment online.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <Button asChild size="lg" className="rounded-2xl font-bold shadow-glow">

@@ -11,9 +11,6 @@ import {
   Users, 
   MapPin,
   X,
-  Star,
-  Award,
-  CheckCircle,
   ArrowRight,
   Stethoscope
 } from "lucide-react";
@@ -63,7 +60,7 @@ export const DentistListFrame = ({
               </div>
               <div>
                 <h3 className="font-bold text-xl text-slate-800" itemProp="name">
-                  Top Dentists in {locationName}
+                  Dentists in {locationName}
                 </h3>
                 <p className="text-sm text-slate-500">Loading results...</p>
               </div>
@@ -139,30 +136,11 @@ export const DentistListFrame = ({
             </div>
             <div>
               <h3 className="font-bold text-xl text-slate-800">
-                Top Dentists in {locationName}
+                Dentists in {locationName}
               </h3>
-              <div className="flex items-center gap-3 mt-1">
-                <span className="text-sm text-slate-500">
-                  {profiles.length} verified {profiles.length === 1 ? 'clinic' : 'clinics'}
-                </span>
-                <span className="flex items-center gap-1 text-sm text-amber-600">
-                  <Star className="h-4 w-4 fill-amber-500" />
-                  <span className="font-semibold">4.9</span>
-                  <span className="text-slate-400">avg rating</span>
-                </span>
-              </div>
-            </div>
-          </div>
-          
-          {/* Trust Badges */}
-          <div className="flex items-center gap-2">
-            <div className="flex items-center gap-1.5 px-3 py-1.5 bg-emerald-50 border border-emerald-100 rounded-lg">
-              <CheckCircle className="h-4 w-4 text-emerald-500" />
-              <span className="text-xs font-semibold text-emerald-700">Verified</span>
-            </div>
-            <div className="flex items-center gap-1.5 px-3 py-1.5 bg-blue-50 border border-blue-100 rounded-lg">
-              <Award className="h-4 w-4 text-blue-500" />
-              <span className="text-xs font-semibold text-blue-700">Top Rated</span>
+              <p className="text-sm text-slate-500 mt-1">
+                {profiles.length} {profiles.length === 1 ? 'listing' : 'listings'}
+              </p>
             </div>
           </div>
         </div>
@@ -179,9 +157,6 @@ export const DentistListFrame = ({
               <h4 itemProp="name">{profile.name}</h4>
               {profile.location && <p itemProp="address">{profile.location}</p>}
               {profile.specialty && <p itemProp="medicalSpecialty">{profile.specialty}</p>}
-              {profile.rating && <span itemProp="aggregateRating" itemScope itemType="https://schema.org/AggregateRating">
-                <meta itemProp="ratingValue" content={String(profile.rating)} />
-              </span>}
               {profile.slug && <a itemProp="url" href={`https://www.appointpanda.com/clinic/${profile.slug}/`}>View Profile</a>}
             </div>
           ))}

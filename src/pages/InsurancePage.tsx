@@ -14,10 +14,7 @@ import {
   Building2, 
   Users, 
   Phone, 
-  Search,
-  FileCheck,
-  Sparkles,
-  HeadphonesIcon
+  Search
 } from "lucide-react";
 
 const InsurancePage = () => {
@@ -49,24 +46,6 @@ const InsurancePage = () => {
     },
   });
 
-  const benefits = [
-    {
-      icon: FileCheck,
-      title: "Direct Billing",
-      description: "No upfront payment. We bill your insurance directly."
-    },
-    {
-      icon: Sparkles,
-      title: "Pre-Approval",
-      description: "Partner clinics handle insurance pre-approvals."
-    },
-    {
-      icon: HeadphonesIcon,
-      title: "Claims Help",
-      description: "Get help with claims and reimbursement."
-    }
-  ];
-
   const popularProviders = [
     "Delta Dental", "Cigna", "Aetna", "MetLife", 
     "UnitedHealthcare", "Humana", "Guardian", "Anthem", 
@@ -77,7 +56,7 @@ const InsurancePage = () => {
     <PageLayout>
       <SEOHead
         title={seoContent?.meta_title || "Dental Insurance Accepted - Find Dentists by Insurance Provider"}
-        description={seoContent?.meta_description || "Find dental clinics and dentists that accept your insurance. We work with major providers including Delta Dental, Cigna, Aetna, MetLife, and more."}
+        description={seoContent?.meta_description || "Find dentists by insurance provider, including Delta Dental, Cigna, Aetna, and MetLife. Confirm coverage with the practice before booking."}
         canonical="/insurance/"
         keywords={['dental insurance', 'dentist accepts insurance', 'Delta Dental', 'Cigna dental', 'Aetna dental']}
       />
@@ -100,23 +79,8 @@ const InsurancePage = () => {
               </span>
             </h1>
             <p className="text-lg text-muted-foreground mb-6">
-              Find dentists that accept your insurance provider. Direct billing available with major insurance companies.
+              Search by insurance provider, then confirm coverage with the practice before you book.
             </p>
-            
-            {/* Benefits Row */}
-            <div className="grid grid-cols-3 gap-3">
-              {benefits.map((benefit, i) => (
-                <div key={i} className="flex items-center gap-3 p-3 rounded-xl bg-card border border-border">
-                  <div className="h-9 w-9 rounded-lg bg-primary/10 flex items-center justify-center shrink-0">
-                    <benefit.icon className="h-4 w-4 text-primary" />
-                  </div>
-                  <div className="min-w-0">
-                    <p className="font-bold text-sm truncate">{benefit.title}</p>
-                    <p className="text-sm text-muted-foreground truncate">{benefit.description}</p>
-                  </div>
-                </div>
-              ))}
-            </div>
           </div>
         </div>
       </div>
@@ -124,7 +88,7 @@ const InsurancePage = () => {
       {/* Insurance Providers Grid */}
       <Section size="md">
         <div className="mb-6">
-          <p className="text-xs font-bold text-primary uppercase tracking-wider mb-2">Insurance Partners</p>
+          <p className="text-xs font-bold text-primary uppercase tracking-wider mb-2">Insurance Providers</p>
           <h2 className="text-2xl md:text-3xl font-display font-bold">Choose Your Provider</h2>
         </div>
 
@@ -165,7 +129,7 @@ const InsurancePage = () => {
                 </h3>
                 <div className="flex items-center gap-1 text-xs text-muted-foreground mt-1">
                   <Building2 className="h-3 w-3" />
-                  <span>{clinicCounts?.[insurance.id] || 0} clinics</span>
+                  <span>{clinicCounts?.[insurance.id] ? `${clinicCounts[insurance.id]} clinics` : 'View clinics'}</span>
                 </div>
               </Link>
             ))}

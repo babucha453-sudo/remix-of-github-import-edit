@@ -26,13 +26,10 @@ import { DentistFinderMap, DentistFinderCard, DentistFinderProfile } from "@/com
 import NotFound from "./NotFound";
 import {
   Star,
-  Users,
-  Clock,
   Stethoscope,
   SlidersHorizontal,
   MapPin,
   Search,
-  Shield,
   ChevronRight,
   Phone,
   CheckCircle2,
@@ -105,14 +102,14 @@ const CityPage = ({ initialState, initialCity }: CityPageProps) => {
   });
 
   // Fetch profiles for this city (limited for display)
-  const { data: rawProfiles, isLoading: profilesLoading } = useQuery({
+  const { data: rawProfiles, isLoading: profilesLoading, isError: profilesError } = useQuery({
     queryKey: ['city-profiles', citySlug, pinnedProfiles?.map(p => p.id).join(',')],
     queryFn: async () => {
       if (!city) return [];
 
       const pinnedIds = (pinnedProfiles || []).map(p => p.id);
 
-      const { data: clinics } = await supabase
+      const { data: clinics, error } = await supabase
         .from('clinics')
         .select(`
           id, name, slug, description, cover_image_url, rating, review_count,
@@ -123,6 +120,8 @@ const CityPage = ({ initialState, initialCity }: CityPageProps) => {
         .eq('is_active', true)
         .order('rating', { ascending: false })
         .limit(50);
+
+      if (error) throw error;
 
       const resultIds = new Set((clinics || []).map(c => c.id));
       const missingPinnedIds = pinnedIds.filter(id => !resultIds.has(id));
@@ -273,69 +272,68 @@ const CityPage = ({ initialState, initialCity }: CityPageProps) => {
     ? seoContent.faqs
     : seoContent?.content ? parseFaqFromContent(seoContent.content) : [];
 
-  const clinicCountDisplay = totalClinicCount || profiles?.length || 0;
-  const pageTitle = seoContent?.meta_title || `Top ${clinicCountDisplay}+ Dentists in ${cityName}, ${stateAbbr} — Book Online Today | AppointPanda`;
-  const pageDescription = seoContent?.meta_description || `Compare ${clinicCountDisplay}+ verified dental clinics in ${cityName}, ${stateName}. Read patient reviews, check insurance, and book appointments online today.`;
-  const pageH1 = seoContent?.h1 || `Best Dentists in ${locationDisplay}`;
+  const clinicCount = totalClinicCount || profiles.length;
+  const pageTitle = seoContent?.meta_title || `Dentists in ${cityName}, ${stateAbbr} | AppointPanda`;
+  const pageDescription = seoContent?.meta_description || `Browse dentists and dental clinics in ${cityName}, ${stateName}. View practice profiles and request an appointment online.`;
+  const pageH1 = seoContent?.h1 || `Dentists in ${locationDisplay}`;
 
   const cityFaqSets = [
     [
-      { q: `How do I find a good dentist in ${cityName}?`, a: `Browse our verified list of dentists in ${cityName}. Look for verified badges, patient reviews, and specializations that match your needs.` },
-      { q: `Are the dentists in ${cityName} verified?`, a: `All dentists on our platform are licensed professionals. Profiles with the "Verified" badge have claimed and completed our verification process.` },
-      { q: `How much does dental treatment cost in ${cityName}?`, a: `Dental costs vary by treatment. A basic checkup typically ranges from $75-200, while specialized treatments can range from $3,000-6,000.` },
-      { q: `Can I book emergency dental appointments in ${cityName}?`, a: `Yes, many clinics in ${cityName} offer same-day emergency appointments. Use our search to find clinics with emergency availability.` },
+      { q: `How do I find a good dentist in ${cityName}?`, a: `Browse the dentists listed for ${cityName}. Compare services, ratings where shown, and specializations that match your needs.` },
+      { q: `How can I check a dentist's license in ${cityName}?`, a: `Dental licenses are issued by state dental boards. You can look up a dentist on the ${stateName} dental board website.` },
+      { q: `How much does dental treatment cost in ${cityName}?`, a: `Costs depend on the treatment, the practice, and your insurance. Ask the office for a written estimate before treatment.` },
+      { q: `Can I book emergency dental appointments in ${cityName}?`, a: `Some offices accept same-day emergencies. Call the practice to ask about current availability.` },
     ],
     [
-      { q: `What dental services are available in ${cityName}?`, a: `${cityName} dental clinics offer comprehensive services including preventive care, cosmetic dentistry, orthodontics, and emergency treatments.` },
-      { q: `Does dental insurance cover treatments in ${cityName}?`, a: `Most major dental insurance plans are accepted by clinics in ${cityName}. We recommend checking with your provider for specific coverage details.` },
-      { q: `What is the average cost of a dental cleaning in ${cityName}?`, a: `Professional teeth cleaning in ${cityName} typically costs between $75-150, depending on the clinic and your insurance coverage.` },
-      { q: `How do I choose the right dentist in ${cityName}?`, a: `Consider factors like verified credentials, patient reviews, services offered, and convenient booking. Our platform makes it easy to compare dentists in ${cityName}.` },
+      { q: `What dental services are available in ${cityName}?`, a: `Services vary by practice and can include preventive care, cosmetic dentistry, orthodontics, and emergency treatment.` },
+      { q: `Does dental insurance cover treatments in ${cityName}?`, a: `Coverage depends on your plan and the practice. Check with your insurer and the office before booking.` },
+      { q: `What is the average cost of a dental cleaning in ${cityName}?`, a: `Prices vary by practice and insurance coverage. Ask the office for its current fee before booking.` },
+      { q: `How do I choose the right dentist in ${cityName}?`, a: `Consider license status, services offered, insurance accepted, location, and appointment availability.` },
     ],
     [
-      { q: `What should I expect during my first dental visit in ${cityName}?`, a: `Your first visit typically includes an examination, X-rays if needed, and a discussion of your oral health goals with a qualified dentist in ${cityName}.` },
-      { q: `Are there affordable dental options in ${cityName}?`, a: `Yes, many ${cityName} clinics offer payment plans, accept various insurance plans, and provide options for patients without insurance.` },
-      { q: `How often should I visit a dentist in ${cityName}?`, a: `The American Dental Association recommends visiting your dentist at least twice a year for preventive care and cleanings.` },
-      { q: `What makes ${cityName} dentists unique?`, a: `${cityName} dental professionals are known for their commitment to patient care and use of modern dental technology and techniques.` },
+      { q: `What should I expect during my first dental visit in ${cityName}?`, a: `Your first visit typically includes an examination, X-rays if needed, and a discussion of your oral health goals with the dentist.` },
+      { q: `Are there affordable dental options in ${cityName}?`, a: `Some practices offer payment plans or membership plans. Ask the office what is available, with or without insurance.` },
+      { q: `How often should I visit a dentist in ${cityName}?`, a: `Many people visit twice a year for checkups and cleanings. Your dentist can recommend the right interval for you.` },
     ],
     [
-      { q: `What's the best way to compare dentists in ${cityName}?`, a: `Use our platform to compare ratings, reviews, services, pricing, and availability. The verified badge ensures the dentist's credentials are confirmed.` },
-      { q: `Do dentists in ${cityName} offer Saturday appointments?`, a: `Some dental offices in ${cityName} offer weekend hours. Search for "available weekends" or call clinics directly to check their hours.` },
-      { q: `How do I find a dentist who accepts my insurance in ${cityName}?`, a: `Use our insurance filter to see in-network dentists, or contact your insurance provider for a list of participating dental offices in ${cityName}.` },
+      { q: `What's the best way to compare dentists in ${cityName}?`, a: `Compare listings by services, location, and ratings where shown, then contact the practice with your questions.` },
+      { q: `Do dentists in ${cityName} offer Saturday appointments?`, a: `Some dental offices offer weekend hours. Call the practice to check.` },
+      { q: `How do I find a dentist who accepts my insurance in ${cityName}?`, a: `Ask your insurer for its list of participating dental offices, and confirm with the practice before booking.` },
       { q: `What are the most popular dental treatments in ${cityName}?`, a: `Common treatments in ${cityName} include teeth cleaning, whitening, fillings, crowns, braces, and dental implants.` },
     ],
     [
       { q: `Can I get a second opinion from another dentist in ${cityName}?`, a: `Absolutely. Browse multiple dentist profiles and schedule consultations to compare diagnoses and treatment recommendations in ${cityName}.` },
-      { q: `What's the average wait time for dental appointments in ${cityName}?`, a: `Wait times vary by clinic and procedure. Routine checkups may be available within a few days, while specialists may have 2-4 week waits.` },
+      { q: `What's the average wait time for dental appointments in ${cityName}?`, a: `Wait times vary by practice and procedure. Call the office to ask about its next opening.` },
       { q: `Are there dental schools in ${cityName} that offer affordable care?`, a: `${cityName} may have dental schools that provide treatment at reduced costs by supervised students. Contact local dental schools for options.` },
       { q: `How do I find a pediatric dentist for my child in ${cityName}?`, a: `Search for dentists with pediatric specialization or family dentistry. Look for those who create a comfortable environment for children.` },
     ],
     [
-      { q: `Do dental offices in ${cityName} offer payment plans?`, a: `Many ${cityName} dental offices offer flexible payment plans or partner with financing companies like CareCredit.` },
-      { q: `What's the process for booking a dental appointment in ${cityName}?`, a: `Simply browse dentist profiles, read reviews, select a time slot that works for you, and confirm your booking - all online.` },
-      { q: `Are there emergency dental clinics in ${cityName}?`, a: `Yes, ${cityName} has emergency dental clinics and many regular dental offices that accept emergency cases.` },
+      { q: `Do dental offices in ${cityName} offer payment plans?`, a: `Some offices offer payment plans or third-party financing. Ask the practice what is available.` },
+      { q: `What's the process for booking a dental appointment in ${cityName}?`, a: `Choose a practice and send an appointment request from its profile, or call the office. The practice confirms the time.` },
+      { q: `Are there emergency dental clinics in ${cityName}?`, a: `Some dental offices accept emergency cases. Call ahead to confirm they can see you.` },
       { q: `How do I know if a dentist in ${cityName} is experienced?`, a: `Check their years of practice, patient reviews, before/after photos for cosmetic procedures, and any specialized certifications.` },
     ],
     [
-      { q: `Can I find cosmetic dentists in ${cityName}?`, a: `Yes, many ${cityName} dental offices specialize in cosmetic procedures like veneers, whitening, and smile makeovers.` },
-      { q: `What's the cost of dental implants in ${cityName}?`, a: `Dental implants in ${cityName} typically cost $3,000-6,000 per implant, depending on the clinic and specific requirements.` },
-      { q: `Do orthodontists in ${cityName} offer Invisalign?`, a: `Many orthodontists and dentists in ${cityName} provide Invisalign and other clear aligner treatments.` },
+      { q: `Can I find cosmetic dentists in ${cityName}?`, a: `Some dental offices offer cosmetic procedures like veneers, whitening, and smile makeovers. Check each practice\'s services.` },
+      { q: `What's the cost of dental implants in ${cityName}?`, a: `Implant prices depend on the practice, materials, and your needs. Ask for a written estimate after an exam.` },
+      { q: `Do orthodontists in ${cityName} offer Invisalign?`, a: `Some orthodontists and dentists provide Invisalign and other clear aligners. Ask the office.` },
       { q: `How do I find a dentist who specializes in sedation dentistry in ${cityName}?`, a: `Search for "sedation dentist" or call dental offices to ask about their anxiety management options.` },
     ],
     [
       { q: `What should I look for in reviews of dentists in ${cityName}?`, a: `Focus on comments about staff friendliness, wait times, treatment outcomes, pricing transparency, and overall experience.` },
       { q: `Are there multilingual dentists in ${cityName}?`, a: `Some ${cityName} dental offices have multilingual staff. Use our search or call clinics to check language capabilities.` },
-      { q: `How do I schedule a consultation in ${cityName}?`, a: `Most dentists in ${cityName} offer free initial consultations. Use our platform to book one online or call the office directly.` },
+      { q: `How do I schedule a consultation in ${cityName}?`, a: `Send an appointment request from a listing or call the office, and ask whether there is a consultation fee.` },
       { q: `What questions should I ask during my dental consultation in ${cityName}?`, a: `Ask about their experience with your specific needs, treatment options, costs, payment plans, and expected outcomes.` },
     ],
     [
-      { q: `Can I get my teeth whitened at any dental office in ${cityName}?`, a: `Most ${cityName} dental offices offer professional whitening services. In-office treatment provides faster results than at-home kits.` },
+      { q: `Can I get my teeth whitened at any dental office in ${cityName}?`, a: `Not every office offers whitening. Check the listing or call ahead.` },
       { q: `How do I find an oral surgeon in ${cityName}?`, a: `Search for oral surgeons or use our filter to find dental specialists. Your general dentist can also provide a referral.` },
       { q: `What's the difference between a dentist and orthodontist in ${cityName}?`, a: `Dentists handle general and cosmetic care. Orthodontists specialize in teeth alignment and bite correction, including braces and aligners.` },
-      { q: `Do dental offices in ${cityName} use modern technology?`, a: `Many ${cityName} dental offices use digital X-rays, 3D imaging, laser dentistry, and same-day crown technology.` },
+      { q: `Do dental offices in ${cityName} use modern technology?`, a: `Equipment varies by practice. Ask the office about the technology it uses.` },
     ],
     [
       { q: `How do I handle dental anxiety when visiting a dentist in ${cityName}?`, a: `Look for dentists who offer sedation options, bring music or a friend, schedule morning appointments, and communicate your fears upfront.` },
-      { q: `Can I get a dental cleaning without insurance in ${cityName}?`, a: `Yes, many ${cityName} dental offices offer affordable cleaning for uninsured patients, with some offering membership plans.` },
+      { q: `Can I get a dental cleaning without insurance in ${cityName}?`, a: `Yes, you can pay out of pocket. Ask the office about its fee and any membership plan.` },
       { q: `What's the best way to maintain my dental health between visits to ${cityName}?`, a: `Brush twice daily, floss daily, limit sugary foods, avoid tobacco, and follow any specific care instructions from your ${cityName} dentist.` },
       { q: `How do I know if I need to see a dentist urgently in ${cityName}?`, a: `Seek immediate care for severe pain, bleeding, swelling, knocked-out teeth, or signs of infection. Otherwise, schedule a regular visit.` },
     ],
@@ -343,7 +341,8 @@ const CityPage = ({ initialState, initialCity }: CityPageProps) => {
   const faqSetIndex = Math.abs((citySlug?.length || 0) * 13 + (normalizedStateSlug?.length || 0) * 7) % cityFaqSets.length;
   const faqs = seoFaqs.length > 0 ? seoFaqs.map(f => ({ q: f.question, a: f.answer })) : cityFaqSets[faqSetIndex];
 
-  const shouldNoIndex = !profilesLoading && (!profiles || profiles.length < MIN_DENTIST_COUNT);
+  // Only noindex once listings have actually loaded (never during server render)
+  const shouldNoIndex = rawProfiles !== undefined && rawProfiles.length < MIN_DENTIST_COUNT;
 
   const popularTreatments = (treatments || []).map(t => ({ name: t.name, slug: t.slug }));
   const nearbyLocations = (nearbyCities || [])
@@ -359,7 +358,7 @@ const CityPage = ({ initialState, initialCity }: CityPageProps) => {
         title={pageTitle}
         description={pageDescription}
         canonical={`/${stateSlug}/${citySlug}/`}
-        keywords={[`dentists ${cityName}`, `dental clinics ${cityName} ${stateAbbr}`, `best dentist ${cityName}`]}
+        keywords={[`dentists ${cityName}`, `dental clinics ${cityName} ${stateAbbr}`, `dentist ${cityName}`]}
         noindex={shouldNoIndex}
       />
       {/* Synchronous JSON-LD structured data for SEO */}
@@ -380,7 +379,7 @@ const CityPage = ({ initialState, initialCity }: CityPageProps) => {
           {
             type: 'itemList',
             name: `Dentists in ${cityName}, ${stateAbbr}`,
-            description: `Top-rated dental clinics and dentists in ${cityName}`,
+            description: `Dental clinics and dentists in ${cityName}`,
             items: (profiles || []).slice(0, 10).map((p, i) => ({
               name: p.name,
               url: `/clinic/${p.slug}/`,
@@ -392,11 +391,9 @@ const CityPage = ({ initialState, initialCity }: CityPageProps) => {
             '@context': 'https://schema.org',
             '@type': 'Place',
             name: `${cityName}, ${stateAbbr}`,
-            geo: {
-              '@type': 'GeoCoordinates',
-              latitude: city?.latitude || 34.0522,
-              longitude: city?.longitude || -118.2437,
-            },
+            ...(city.latitude && city.longitude
+              ? { geo: { '@type': 'GeoCoordinates', latitude: city.latitude, longitude: city.longitude } }
+              : {}),
             address: {
               '@type': 'PostalAddress',
               addressLocality: cityName,
@@ -440,7 +437,7 @@ const CityPage = ({ initialState, initialCity }: CityPageProps) => {
             >
               <div className="inline-flex items-center gap-2 bg-emerald-500/20 border border-emerald-500/30 rounded-full px-5 py-2">
                 <Stethoscope className="h-4 w-4 text-emerald-400" />
-                <span className="text-sm font-semibold text-emerald-100">Licensed Dental Specialists</span>
+                <span className="text-sm font-semibold text-emerald-100">Dental Directory</span>
               </div>
             </motion.div>
 
@@ -450,7 +447,7 @@ const CityPage = ({ initialState, initialCity }: CityPageProps) => {
               transition={{ delay: 0.1 }}
               className="text-4xl sm:text-5xl md:text-6xl font-bold text-white mb-4 tracking-tight"
             >
-              Find the Best Dentists in <br className="sm:hidden" />
+              Find Dentists in <br className="sm:hidden" />
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 via-teal-300 to-emerald-400">{cityName}</span>, {stateAbbr}
             </motion.h1>
 
@@ -460,7 +457,7 @@ const CityPage = ({ initialState, initialCity }: CityPageProps) => {
               transition={{ delay: 0.2 }}
               className="text-lg md:text-xl text-slate-300 mb-8 max-w-2xl mx-auto"
             >
-              Find and book appointments with top-rated dental professionals in {cityName}. Compare verified clinics and read patient reviews.
+              Browse dental practices in {cityName}, view their profiles, and request an appointment online.
             </motion.p>
 
             {/* Search Bar - Matching HomeV2 */}
@@ -519,30 +516,6 @@ const CityPage = ({ initialState, initialCity }: CityPageProps) => {
               </div>
             </motion.div>
 
-            {/* Stats - Matching HomeV2 */}
-            <motion.div 
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.4 }}
-              className="flex flex-wrap justify-center gap-4"
-            >
-              <div className="flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/20 rounded-xl px-4 py-3">
-                <Users className="h-5 w-5 text-emerald-400" />
-                <span className="font-bold text-white text-lg">{profiles?.length || 0}+</span>
-                <span className="text-slate-300 text-sm">Specialists</span>
-              </div>
-              <div className="flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/20 rounded-xl px-4 py-3">
-                <Star className="h-5 w-5 text-amber-400 fill-amber-400" />
-                <span className="font-bold text-white text-lg">4.9</span>
-                <span className="text-slate-300 text-sm">Avg Rating</span>
-              </div>
-              <div className="flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/20 rounded-xl px-4 py-3">
-                <Clock className="h-5 w-5 text-emerald-400" />
-                <span className="font-bold text-white text-lg">60s</span>
-                <span className="text-slate-300 text-sm">to Book</span>
-              </div>
-            </motion.div>
-
             {/* Quick Links */}
             <motion.div 
               initial={{ opacity: 0 }}
@@ -563,50 +536,6 @@ const CityPage = ({ initialState, initialCity }: CityPageProps) => {
         </div>
       </section>
 
-      {/* Trust Signals - Redesigned */}
-      <section className="py-8 bg-white border-b border-slate-100">
-        <div className="container px-4">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto">
-            <div className="flex items-center gap-3 p-4 bg-emerald-50 rounded-2xl border border-emerald-100">
-              <div className="w-12 h-12 bg-emerald-500 rounded-xl flex items-center justify-center shrink-0">
-                <Shield className="h-6 w-6 text-white" />
-              </div>
-              <div>
-                <p className="font-bold text-slate-800 text-lg">HIPAA</p>
-                <p className="text-xs text-slate-500">Compliant</p>
-              </div>
-            </div>
-            <div className="flex items-center gap-3 p-4 bg-amber-50 rounded-2xl border border-amber-100">
-              <div className="w-12 h-12 bg-amber-500 rounded-xl flex items-center justify-center shrink-0">
-                <Star className="h-6 w-6 text-white fill-white" />
-              </div>
-              <div>
-                <p className="font-bold text-slate-800 text-lg">4.9★</p>
-                <p className="text-xs text-slate-500">Avg Rating</p>
-              </div>
-            </div>
-            <div className="flex items-center gap-3 p-4 bg-emerald-50 rounded-2xl border border-emerald-100">
-              <div className="w-12 h-12 bg-emerald-500 rounded-xl flex items-center justify-center shrink-0">
-                <CheckCircle2 className="h-6 w-6 text-white" />
-              </div>
-              <div>
-                <p className="font-bold text-slate-800 text-lg">Verified</p>
-                <p className="text-xs text-slate-500">Dentists</p>
-              </div>
-            </div>
-            <div className="flex items-center gap-3 p-4 bg-blue-50 rounded-2xl border border-blue-100">
-              <div className="w-12 h-12 bg-blue-500 rounded-xl flex items-center justify-center shrink-0">
-                <Clock className="h-6 w-6 text-white" />
-              </div>
-              <div>
-                <p className="font-bold text-slate-800 text-lg">Instant</p>
-                <p className="text-xs text-slate-500">Booking</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* Page Intro Section - CMS Content */}
       <section className="py-12 bg-slate-50">
         <div className="container px-4">
@@ -620,12 +549,12 @@ const CityPage = ({ initialState, initialCity }: CityPageProps) => {
                   <h2 className="text-2xl font-bold text-slate-800">
                     About Dental Care in {cityName}
                   </h2>
-                  <p className="text-slate-500 text-sm">Your guide to finding the best dentists</p>
+                  <p className="text-slate-500 text-sm">Your guide to finding a dentist</p>
                 </div>
               </div>
               <div className="prose prose-slate max-w-none">
                 <p className="text-lg text-slate-600 leading-relaxed">
-                  {parsedContent?.sections?.[0]?.content || `Discover top-rated dental professionals in ${cityName}. Our verified network includes specialists in general dentistry, cosmetic procedures, orthodontics, and more.`}
+                  {parsedContent?.sections?.[0]?.content || `Browse dental practices in ${cityName}, covering general dentistry, cosmetic procedures, orthodontics, and more. Services vary by practice.`}
                 </p>
               </div>
               <div className="mt-6 flex flex-wrap gap-2">
@@ -641,43 +570,10 @@ const CityPage = ({ initialState, initialCity }: CityPageProps) => {
               </div>
 
               {/* Quick Answer for Featured Snippets */}
-              <div className="mb-6 p-5 bg-emerald-50 border border-emerald-200 rounded-xl">
+              <div className="mt-6 p-5 bg-emerald-50 border border-emerald-200 rounded-xl">
                 <h3 className="font-bold text-slate-800 mb-2">Quick Answer</h3>
                 <p className="text-slate-600 text-sm leading-relaxed">
-                  Finding quality dental care in {cityName} is simple with our verified dentist directory. Browse verified providers by specialty, compare ratings and reviews, check accepted insurance, and book appointments directly online — all from trusted, vetted dental professionals serving the {cityName} area.
-                </p>
-              </div>
-              
-              {/* TRANSFORMATION: Price Decision Content - SEO Gold */}
-              <div className="mt-8 pt-6 border-t border-slate-200">
-                <h3 className="text-lg font-bold text-slate-800 mb-3">
-                  💰 Understanding Dental Costs in {cityName}
-                </h3>
-                <div className="grid md:grid-cols-3 gap-4 text-sm">
-                  <div className="bg-slate-50 p-4 rounded-xl">
-                    <p className="font-semibold text-slate-700 mb-1">Budget-Friendly</p>
-                    <p className="text-slate-500">Cleanings: $75-150<br/>Checkups: $50-125</p>
-                    <a href={`/${stateSlug}/${citySlug}?budget=under-200`} className="text-emerald-600 text-xs mt-2 block hover:underline">
-                      Find affordable options →
-                    </a>
-                  </div>
-                  <div className="bg-slate-50 p-4 rounded-xl">
-                    <p className="font-semibold text-slate-700 mb-1">Mid-Range</p>
-                    <p className="text-slate-500">Fillings: $150-300<br/>Crowns: $800-1500</p>
-                    <a href={`/${stateSlug}/${citySlug}?budget=200-500`} className="text-emerald-600 text-xs mt-2 block hover:underline">
-                      Browse mid-range →
-                    </a>
-                  </div>
-                  <div className="bg-slate-50 p-4 rounded-xl">
-                    <p className="font-semibold text-slate-700 mb-1">Premium</p>
-                    <p className="text-slate-500">Implants: $3000-6000<br/>Veneers: $1500-3000</p>
-                    <a href={`/${stateSlug}/${citySlug}?budget=over-1000`} className="text-emerald-600 text-xs mt-2 block hover:underline">
-                      View specialists →
-                    </a>
-                  </div>
-                </div>
-                <p className="text-sm text-slate-400 mt-3">
-                  💡 Prices are estimates. Use our dental cost calculator for personalized quotes.
+                  To find a dentist in {cityName}, browse the listings, compare services and ratings where shown, confirm your insurance with the office, and request an appointment online or by phone.
                 </p>
               </div>
             </div>
@@ -723,7 +619,7 @@ const CityPage = ({ initialState, initialCity }: CityPageProps) => {
                       <SlidersHorizontal className="h-5 w-5" />
                       <h3 className="font-bold text-lg">Filters</h3>
                     </div>
-                    <p className="text-emerald-100 text-sm">{profiles?.length || 0} dentists found</p>
+                    <p className="text-emerald-100 text-sm">{rawProfiles === undefined ? "Refine your results" : `${profiles.length} dentists found`}</p>
                   </div>
                   <BudgetFilterSidebar
                     filters={filters}
@@ -739,11 +635,13 @@ const CityPage = ({ initialState, initialCity }: CityPageProps) => {
                 <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
                   <div>
                     <h2 className="text-2xl font-bold text-slate-800">
-                      Top Dentists in {cityName}
+                      Dentists in {cityName}
                     </h2>
-                    <p className="text-slate-500 mt-1">
-                      {totalClinicCount || profiles?.length || 0} verified dental clinics available
-                    </p>
+                    {clinicCount > 0 && (
+                      <p className="text-slate-500 mt-1">
+                        {clinicCount} dental {clinicCount === 1 ? "clinic" : "clinics"} listed
+                      </p>
+                    )}
                   </div>
                   <div className="flex items-center gap-2">
                     <span className="text-sm text-slate-500">Sort by:</span>
@@ -757,7 +655,7 @@ const CityPage = ({ initialState, initialCity }: CityPageProps) => {
 
                 <DentistListFrame
                   profiles={profiles}
-                  isLoading={profilesLoading}
+                  isLoading={profilesLoading || (rawProfiles === undefined && !profilesError)}
                   locationName={cityName}
                   hasActiveFilters={hasActiveFilters}
                   onClearFilters={() => setFilters({ maxBudget: null, minRating: 0, verifiedOnly: false, selectedServices: [] })}
@@ -775,10 +673,12 @@ const CityPage = ({ initialState, initialCity }: CityPageProps) => {
                           ({profiles.filter((p: any) => p.latitude && p.longitude).length} dentists)
                         </span>
                       </div>
-                      <div className="flex items-center gap-2 text-sm text-slate-500">
-                        <CheckCircle2 className="h-4 w-4 text-emerald-500" />
-                        <span>Verified clinics</span>
-                      </div>
+                      {profiles.some((p: any) => p.isVerified) && (
+                        <div className="flex items-center gap-2 text-sm text-slate-500">
+                          <CheckCircle2 className="h-4 w-4 text-emerald-500" />
+                          <span>Verified listing</span>
+                        </div>
+                      )}
                     </div>
                     <div className="flex flex-col lg:flex-row">
                       <div className="lg:flex-[2]">
@@ -915,7 +815,7 @@ const CityPage = ({ initialState, initialCity }: CityPageProps) => {
           <div className="mb-6 p-4 bg-emerald-50 border border-emerald-200 rounded-xl">
             <h3 className="font-bold text-slate-800 mb-2">Quick Answer</h3>
             <p className="text-slate-600 text-sm leading-relaxed">
-              Finding quality dental care in {cityName} is simple with our verified dentist directory. Browse verified providers, compare treatments and pricing, read patient reviews, and book appointments online.
+              Browse dentists in {cityName}, compare their services, and request an appointment online or by phone.
             </p>
           </div>
 

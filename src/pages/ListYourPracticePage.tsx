@@ -313,7 +313,7 @@ const ListYourPracticePage = () => {
   };
 
   const benefits = [
-    { icon: Shield, title: "Free Listing", description: "List your practice for free and reach thousands of patients" },
+    { icon: Shield, title: "Free Listing", description: "List your practice for free so patients can find it" },
     { icon: BadgeCheck, title: "Get Verified", description: "Verify your profile to stand out and build trust" },
     { icon: TrendingUp, title: "Grow Your Practice", description: "Attract new patients actively searching for dental care" },
     { icon: Star, title: "Build Reputation", description: "Collect reviews and showcase your expertise" },
@@ -323,7 +323,7 @@ const ListYourPracticePage = () => {
     <PageLayout>
       <SEOHead
         title="List Your Dental Practice | Join AppointPanda Directory"
-        description="List your dental practice for free on AppointPanda. Reach thousands of patients, get verified, collect reviews, and grow your practice with our dental directory."
+        description="List your dental practice for free on AppointPanda. Manage your profile, collect reviews, and receive appointment requests."
         canonical="/list-your-practice/"
         keywords={['list dental practice', 'dental directory listing', 'dentist marketing', 'dental practice growth']}
       />
@@ -344,7 +344,7 @@ const ListYourPracticePage = () => {
               List Your <span className="text-primary">Practice</span>
             </h1>
             <p className="text-lg text-muted-foreground">
-              Join America's leading dental directory. Connect with patients actively searching for dental care in your area.
+              Add your practice to the AppointPanda directory so patients can find and contact you.
             </p>
           </div>
         </div>

@@ -9,9 +9,6 @@ export default class MyDocument extends Document {
           <meta name="viewport" content="width=device-width, initial-scale=1.0" />
           <meta name="author" content="AppointPanda" />
 
-          {/* SEO AUDIT FIX: Default robots tag as failsafe */}
-          <meta name="robots" content="index, follow" />
-
           {/* DNS Prefetch for external domains */}
           <link rel="dns-prefetch" href="https://fonts.googleapis.com" />
           <link rel="dns-prefetch" href="https://fonts.gstatic.com" />
@@ -47,7 +44,7 @@ export default class MyDocument extends Document {
                 name: "AppointPanda",
                 url: "https://www.appointpanda.com",
                 logo: "https://www.appointpanda.com/logo.png",
-                description: "Find and book appointments with top-rated dental professionals",
+                description: "Find dentists in California, Massachusetts, Connecticut and New Jersey and request an appointment",
               }),
             }}
           />

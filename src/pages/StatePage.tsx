@@ -26,11 +26,8 @@ import {
   MapPin,
   Star,
   Shield,
-  Clock,
-  Building2,
   ArrowRight,
   Search,
-  Users,
   ChevronRight,
   Phone,
   CheckCircle2,
@@ -266,81 +263,75 @@ const StatePage = ({ initialState, initialCities }: StatePageProps) => {
   const totalClinicCount = Object.values(cityClinicCounts || {}).reduce((a, b) => a + b, 0) || profiles?.length || 0;
 
   // Use SEO content if optimized, otherwise use defaults
-  const pageTitle = seoContent?.meta_title || `Top ${totalClinicCount}+ Dentists in ${stateName} (${stateAbbr}) — Book Online Today | AppointPanda`;
-  const pageDescription = seoContent?.meta_description || `Compare ${totalClinicCount}+ verified dental clinics across ${cities?.length || 0}+ cities in ${stateName}. Read reviews and book appointments online today.`;
+  const pageTitle = seoContent?.meta_title || `Dentists in ${stateName} (${stateAbbr}) | AppointPanda`;
+  const pageDescription = seoContent?.meta_description || `Browse dentists and dental clinics in ${stateName} by city. View practice profiles and request an appointment online.`;
   const pageH1 = seoContent?.h1 || `Find Dentists in ${stateName}`;
 
   // Use SEO FAQs if available, otherwise use unique defaults (10+ variants)
   const faqVariants = [
     [
-      { q: `What should I look for when choosing a dentist in ${stateName}?`, a: `Look for verified credentials, patient reviews, years of experience, and services that match your needs. Our directory lets you compare all these factors side-by-side.` },
-      { q: `Are the dentists in ${stateName} really verified?`, a: `Yes. Every dentist on AppointPanda passes license verification. Look for the blue checkmark - it means we've confirmed their credentials.` },
-      { q: `What's the average cost of dental work in ${stateName}?`, a: `Costs vary by procedure and location within ${stateName}. Cleanings typically run $75-150, while complex procedures like implants can be $3000-6000. Get quotes from multiple dentists.` },
-      { q: `How do I book an appointment in ${stateName}?`, a: `Simply browse dentists, read reviews, and click "Book" - no phone calls needed. Many clinics offer same-week appointments.` },
-      { q: `Does dental insurance work in ${stateName}?`, a: `Most PPO and HMO plans are accepted. Filter by your insurance on the search results to find in-network dentists.` },
+      { q: `What should I look for when choosing a dentist in ${stateName}?`, a: `Check the dentist\'s license with the state dental board, and consider experience, services, accepted insurance, and location.` },
+      { q: `What's the average cost of dental work in ${stateName}?`, a: `Costs vary by procedure, practice, and insurance. Ask for a written estimate and consider getting quotes from more than one dentist.` },
+      { q: `How do I book an appointment in ${stateName}?`, a: `Choose a practice and send an appointment request from its profile, or call the office. The practice confirms the time.` },
+      { q: `Does dental insurance work in ${stateName}?`, a: `Accepted plans vary by practice. Check with your insurer and confirm with the office before booking.` },
     ],
     [
-      { q: `Emergency dentist in ${stateName} - what are my options?`, a: `Several clinics in ${stateName} offer emergency dental services. Search for same-day availability or call your nearest dental office directly.` },
-      { q: `Best neighborhoods for dentists in ${stateName}?`, a: `Dental care quality varies by clinic, not neighborhood. Use our ratings and reviews to find the best dentists regardless of location.` },
+      { q: `Emergency dentist in ${stateName} - what are my options?`, a: `Some dental offices accept emergency cases. Call a nearby office to ask about same-day care.` },
       { q: `How often should I visit a dentist in ${stateName}?`, a: `Most dentists recommend checkups every 6 months. If you have gum disease or cavities, more frequent visits may be needed.` },
-      { q: `Can I get braces or Invisalign in ${stateName}?`, a: `Yes! Many orthodontists in ${stateName} offer traditional braces and clear aligners like Invisalign. Search for orthodontic specialists.` },
-      { q: `What if I don't have dental insurance in ${stateName}?`, a: `Many clinics offer payment plans or in-house membership programs. Some also provide discounts for cash payments.` },
+      { q: `Can I get braces or Invisalign in ${stateName}?`, a: `Orthodontists and some general dentists offer braces and clear aligners like Invisalign. Check each practice\'s services.` },
+      { q: `What if I don't have dental insurance in ${stateName}?`, a: `Some practices offer payment plans or in-house membership programs. Ask the office what is available.` },
     ],
     [
       { q: `Finding a pediatric dentist in ${stateName}?`, a: `Look for dentists who specialize in pediatric care or family dentistry. They have extra training for children's unique needs.` },
-      { q: `Cosmetic dentistry options in ${stateName}?`, a: `Most major cities in ${stateName} have cosmetic dentists offering veneers, whitening, and smile makeovers. Compare prices and before/after photos.` },
+      { q: `Cosmetic dentistry options in ${stateName}?`, a: `Cosmetic services such as veneers, whitening, and smile makeovers vary by practice. Ask to see before and after photos and request an estimate.` },
       { q: `How long does it take to get a dental implant in ${stateName}?`, a: `The process typically takes 3-6 months over multiple visits. This includes consultation, surgery, healing, and placing the crown.` },
-      { q: `Sedation dentistry in ${stateName} - is it available?`, a: `Many dental offices offer sedation options for anxious patients - from nitrous oxide to IV sedation. Ask during booking.` },
+      { q: `Sedation dentistry in ${stateName} - is it available?`, a: `Some dental offices offer sedation, from nitrous oxide to IV sedation. Ask before booking.` },
       { q: `What dental issues need immediate attention in ${stateName}?`, a: `Severe pain, bleeding, swelling, or knocked-out teeth are dental emergencies. Don't wait - call a dentist or visit an ER.` },
     ],
     [
-      { q: `What dental services are available across ${stateName}?`, a: `Dental clinics throughout ${stateName} offer general dentistry, cosmetic procedures, orthodontics, oral surgery, and emergency care.` },
-      { q: `How do I find affordable dental care in ${stateName}?`, a: `Compare prices on our platform, look for clinics offering payment plans, or search for dental schools that provide discounted services.` },
+      { q: `What dental services are available across ${stateName}?`, a: `Services vary by practice and can include general dentistry, cosmetic procedures, orthodontics, oral surgery, and emergency care.` },
+      { q: `How do I find affordable dental care in ${stateName}?`, a: `Ask practices for written estimates and payment plan options, or contact dental schools, which may offer reduced-cost care.` },
       { q: `Can I get second opinions from dentists in ${stateName}?`, a: `Absolutely. Browse multiple dentist profiles, read reviews, and schedule consultations to get different perspectives on your treatment options.` },
-      { q: `What are the dental licensing requirements in ${stateName}?`, a: `All dentists in ${stateName} must be licensed by the state dental board. We verify each dentist's license before listing them.` },
-      { q: `Are there dental walk-in clinics in ${stateName}?`, a: `Many clinics accept walk-in patients, though appointments are recommended. Search for clinics with same-day availability.` },
+      { q: `What are the dental licensing requirements in ${stateName}?`, a: `All dentists in ${stateName} must be licensed by the state dental board. You can look up a license on the board\'s website.` },
+      { q: `Are there dental walk-in clinics in ${stateName}?`, a: `Some practices accept walk-ins, but calling ahead is recommended.` },
     ],
     [
-      { q: `What's the tooth fairy tradition in ${stateName}?`, a: `Tooth fairy rates vary by region, but average $3-5 per tooth in ${stateName}. Some families use the occasion to teach about dental health!` },
-      { q: `Do dental offices in ${stateName} offer weekend appointments?`, a: `Some dental offices in ${stateName} offer weekend hours. Filter by "available weekends" in your search to find convenient options.` },
-      { q: `How do I know if a dentist in ${stateName} is good?`, a: `Check their rating, review count, verification status, years of experience, and any specialized certifications. Our platform aggregates all this information.` },
-      { q: `What政府部门 dental programs exist in ${stateName}?`, a: `${stateName} offers various dental assistance programs for seniors, children, and low-income residents. Contact local health departments for eligibility.` },
-      { q: `Can I find specialists like oral surgeons in ${stateName}?`, a: `Yes, ${stateName} has oral surgeons, periodontists, endodontists, and other dental specialists. Use our filter to find specific specialist types.` },
+      { q: `Do dental offices in ${stateName} offer weekend appointments?`, a: `Some dental offices offer weekend hours. Call the practice to check.` },
+      { q: `How do I know if a dentist in ${stateName} is good?`, a: `Check the license with the state dental board, ask about experience and certifications, and read patient feedback.` },
+      { q: `What public dental programs exist in ${stateName}?`, a: `Public programs such as Medicaid and CHIP can include dental benefits. Contact your state or local health department about eligibility.` },
+      { q: `Can I find specialists like oral surgeons in ${stateName}?`, a: `Dental specialists include oral surgeons, periodontists, and endodontists. Search by service or ask your dentist for a referral.` },
     ],
     [
       { q: `What should I expect at my first dental visit in ${stateName}?`, a: `Your first visit typically includes X-rays, examination, cleaning discussion, and treatment recommendations. Expect to be there 45-60 minutes.` },
       { q: `How do I prepare for a dental procedure in ${stateName}?`, a: `Follow pre-procedure instructions provided by your dentist, which may include fasting or arranging transportation. Ask about sedation options if you're anxious.` },
       { q: `What's the best way to whiten teeth in ${stateName}?`, a: `Professional in-office whitening offers fastest results. At-home kits from your dentist are more affordable. Over-the-counter options are least expensive but take longer.` },
-      { q: `Are dental lasers common in ${stateName} clinics?`, a: `Many modern dental offices in ${stateName} use lasers for procedures like gum reshaping, cavity treatment, and teeth whitening. Ask about technology during booking.` },
+      { q: `Are dental lasers common in ${stateName} clinics?`, a: `Some dental offices use lasers for procedures such as gum reshaping. Ask the practice about its technology.` },
       { q: `How do I handle dental anxiety in ${stateName}?`, a: `Look for dentists specializing in sedation dentistry, ask about calming techniques, bring headphones for music, and schedule morning appointments when you're fresh.` },
     ],
     [
-      { q: `What's the average wait time for dentist appointments in ${stateName}?`, a: `Wait times vary by location and procedure. Routine checkups may be available within a few days, while specialists can take 2-4 weeks.` },
-      { q: `Do ${stateName} dentists treat patients without insurance?`, a: `Yes, many dentists offer membership plans or payment plans for uninsured patients. Some also provide discounts for cash payments.` },
+      { q: `What's the average wait time for dentist appointments in ${stateName}?`, a: `Wait times vary by practice and procedure. Call the office to ask about its next opening.` },
+      { q: `Do ${stateName} dentists treat patients without insurance?`, a: `Yes, you can pay out of pocket. Some practices also offer membership or payment plans.` },
       { q: `Can I get emergency dental care at hospitals in ${stateName}?`, a: `Hospital ERs can provide emergency dental care, but dental schools and urgent dental clinics are often better equipped for dental emergencies.` },
-      { q: `What dental technologies are available in ${stateName}?`, a: `Many ${stateName} dental offices offer digital X-rays, 3D imaging, laser dentistry, same-day crowns, and teledentistry consultations.` },
+      { q: `What dental technologies are available in ${stateName}?`, a: `Equipment varies by practice. Ask whether an office uses digital X-rays, 3D imaging, lasers, same-day crowns, or teledentistry.` },
       { q: `How do I find a dentist who specializes in my specific need in ${stateName}?`, a: `Use our search filters to find dentists by specialty - cosmetic, orthodontic, pediatric, periodontics, oral surgery, etc.` },
     ],
     [
-      { q: `What's the dental health ranking of ${stateName}?`, a: `${stateName} has numerous top-rated dental providers. Use our ratings and reviews to find the best care regardless of state rankings.` },
       { q: `Are there dental clinical trials in ${stateName}?`, a: `Dental schools and research institutions in ${stateName} sometimes conduct clinical trials. Contact local dental schools for information.` },
       { q: `How do I report a problem with a dentist in ${stateName}?`, a: `Contact the state dental board to file complaints. You can also leave reviews on our platform to warn other patients.` },
       { q: `Can I get dental care while visiting ${stateName}?`, a: `Yes, tourists and visitors can access dental care in ${stateName}. Search for clinics that accept new patients and offer flexible scheduling.` },
-      { q: `What's the best season to book dental appointments in ${stateName}?`, a: `Fall and winter typically have more availability. Summer and around holidays are busier. Plan ahead for major procedures.` },
     ],
     [
       { q: `Do dental insurance premiums vary in ${stateName}?`, a: `Yes, dental insurance costs in ${stateName} depend on coverage level, provider, and whether you choose PPO or HMO plans.` },
       { q: `Are there affordable dental clinics in rural areas of ${stateName}?`, a: `Rural areas may have fewer options, but community health centers and dental schools often provide affordable care. Teledentistry is also expanding access.` },
-      { q: `What dental research is happening in ${stateName}?`, a: `Major universities in ${stateName} conduct ongoing dental research on topics like implant technology, cavity prevention, and minimally invasive procedures.` },
-      { q: `How do I find a dentist who speaks my language in ${stateName}?`, a: `Search for dentists with language filters or call clinics directly to ask about multilingual staff. Many offices have bilingual team members.` },
-      { q: `What's the best way to compare dental prices in ${stateName}?`, a: `Use our platform to compare prices, ask for itemized quotes, and check if clinics offer price matching or bundled service packages.` },
+      { q: `How do I find a dentist who speaks my language in ${stateName}?`, a: `Call practices directly to ask which languages their staff speak.` },
+      { q: `What's the best way to compare dental prices in ${stateName}?`, a: `Ask each practice for an itemized estimate for the same treatment and check what it includes.` },
     ],
     [
       { q: `Are there holistic or biological dentists in ${stateName}?`, a: `Some ${stateName} dentists offer holistic approaches. Search for "biological dentist" or "mercury-free dentist" to find practitioners.` },
-      { q: `Do dental offices in ${stateName} offer payment plans?`, a: `Many ${stateName} dental offices partner with financing companies like CareCredit or offer in-house payment plans. Ask about options during consultation.` },
+      { q: `Do dental offices in ${stateName} offer payment plans?`, a: `Some dental offices offer financing or in-house payment plans. Ask about options during your consultation.` },
       { q: `What's the connection between oral health and overall health in ${stateName}?`, a: `Research shows links between gum disease and heart disease, diabetes, and pregnancy complications. Regular dental visits in ${stateName} help maintain overall health.` },
       { q: `Can I get dental treatment for special needs patients in ${stateName}?`, a: `Some ${stateName} dentists specialize in treating patients with special needs. Look for dentists with specific training or ask for referrals.` },
-      { q: `How do I find a dentist who accepts my specific insurance in ${stateName}?`, a: `Use our insurance filter to find in-network dentists, or call your insurance provider for a list of participating dentists in ${stateName}.` },
+      { q: `How do I find a dentist who accepts my specific insurance in ${stateName}?`, a: `Ask your insurer for a list of participating dentists in ${stateName}, and confirm with the office before booking.` },
     ],
   ];
   
@@ -407,7 +398,7 @@ const StatePage = ({ initialState, initialCities }: StatePageProps) => {
             >
               <div className="inline-flex items-center gap-2 bg-emerald-500/20 border border-emerald-500/30 rounded-full px-5 py-2">
                 <Shield className="h-4 w-4 text-emerald-400" />
-                <span className="text-sm font-semibold text-emerald-100">Licensed Dental Professionals</span>
+                <span className="text-sm font-semibold text-emerald-100">Dental Directory</span>
               </div>
             </motion.div>
 
@@ -417,7 +408,7 @@ const StatePage = ({ initialState, initialCities }: StatePageProps) => {
               transition={{ delay: 0.1 }}
               className="text-4xl sm:text-5xl md:text-6xl font-bold text-white mb-4 tracking-tight"
             >
-              Find the Best Dentists in <br className="sm:hidden" />
+              Find Dentists in <br className="sm:hidden" />
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 via-teal-300 to-emerald-400">{stateName}</span>
             </motion.h1>
 
@@ -427,7 +418,7 @@ const StatePage = ({ initialState, initialCities }: StatePageProps) => {
               transition={{ delay: 0.2 }}
               className="text-lg md:text-xl text-slate-300 mb-8 max-w-2xl mx-auto"
             >
-              Browse {cities?.length || 0} cities across {stateName}. Compare top-rated dentists, read real reviews, and book your appointment instantly.
+              Browse cities across {stateName}, compare dental practices, and request an appointment online.
             </motion.p>
 
             {/* Search Bar - Matching HomeV2 style */}
@@ -486,69 +477,6 @@ const StatePage = ({ initialState, initialCities }: StatePageProps) => {
               </div>
             </motion.div>
 
-            {/* Stats - Matching HomeV2 style */}
-            <motion.div 
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.4 }}
-              className="flex flex-wrap justify-center gap-4"
-            >
-              {[
-                { icon: Building2, value: cities?.length || 0, label: "Cities" },
-                { icon: Star, value: "4.9", label: "Avg Rating" },
-                { icon: Clock, value: "60s", label: "Book Time" },
-              ].map((stat, i) => (
-                <div key={i} className="flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/20 rounded-xl px-4 py-3">
-                  <stat.icon className="h-5 w-5 text-emerald-400" />
-                  <span className="font-bold text-white text-lg">{stat.value}</span>
-                  <span className="text-slate-300 text-sm">{stat.label}</span>
-                </div>
-              ))}
-            </motion.div>
-          </div>
-        </div>
-      </section>
-
-      {/* Trust Signals - Redesigned */}
-      <section className="py-8 bg-white border-b border-slate-100">
-        <div className="container px-4">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto">
-            <div className="flex items-center gap-3 p-4 bg-emerald-50 rounded-2xl border border-emerald-100">
-              <div className="w-12 h-12 bg-emerald-500 rounded-xl flex items-center justify-center shrink-0">
-                <Shield className="h-6 w-6 text-white" />
-              </div>
-              <div>
-                <p className="font-bold text-slate-800 text-lg">HIPAA</p>
-                <p className="text-xs text-slate-500">Compliant</p>
-              </div>
-            </div>
-            <div className="flex items-center gap-3 p-4 bg-amber-50 rounded-2xl border border-amber-100">
-              <div className="w-12 h-12 bg-amber-500 rounded-xl flex items-center justify-center shrink-0">
-                <Star className="h-6 w-6 text-white fill-white" />
-              </div>
-              <div>
-                <p className="font-bold text-slate-800 text-lg">4.9★</p>
-                <p className="text-xs text-slate-500">Avg Rating</p>
-              </div>
-            </div>
-            <div className="flex items-center gap-3 p-4 bg-emerald-50 rounded-2xl border border-emerald-100">
-              <div className="w-12 h-12 bg-emerald-500 rounded-xl flex items-center justify-center shrink-0">
-                <CheckCircle2 className="h-6 w-6 text-white" />
-              </div>
-              <div>
-                <p className="font-bold text-slate-800 text-lg">Verified</p>
-                <p className="text-xs text-slate-500">Dentists</p>
-              </div>
-            </div>
-            <div className="flex items-center gap-3 p-4 bg-blue-50 rounded-2xl border border-blue-100">
-              <div className="w-12 h-12 bg-blue-500 rounded-xl flex items-center justify-center shrink-0">
-                <Clock className="h-6 w-6 text-white" />
-              </div>
-              <div>
-                <p className="font-bold text-slate-800 text-lg">Instant</p>
-                <p className="text-xs text-slate-500">Booking</p>
-              </div>
-            </div>
           </div>
         </div>
       </section>
@@ -566,12 +494,12 @@ const StatePage = ({ initialState, initialCities }: StatePageProps) => {
                   <h2 className="text-2xl font-bold text-slate-800">
                     About Dental Care in {stateName}
                   </h2>
-                  <p className="text-slate-500 text-sm">Your guide to finding the best dentists</p>
+                  <p className="text-slate-500 text-sm">Your guide to finding a dentist</p>
                 </div>
               </div>
               <div className="prose prose-slate max-w-none">
                 <p className="text-lg text-slate-600 leading-relaxed">
-                  {parsedContent?.sections?.[0]?.content || `Discover top-rated dental professionals across ${stateName}. Browse by city, compare reviews, and book your appointment online.`}
+                  {parsedContent?.sections?.[0]?.content || `Browse dental practices across ${stateName} by city and request an appointment online.`}
                 </p>
               </div>
               <div className="mt-6 flex flex-wrap gap-2">
@@ -601,7 +529,7 @@ const StatePage = ({ initialState, initialCities }: StatePageProps) => {
                   Featured Dentists in {stateName}
                 </h2>
                 <p className="text-slate-500 mt-1">
-                  {totalClinicCount} verified dental clinics across {cities?.length || 0} cities
+                  Dental clinics listed across {stateName}
                 </p>
               </div>
               <div className="flex items-center gap-2">
@@ -617,7 +545,7 @@ const StatePage = ({ initialState, initialCities }: StatePageProps) => {
             {/* Dentist List Frame */}
             <DentistListFrame
               profiles={profiles}
-              isLoading={profilesLoading}
+              isLoading={profilesLoading || rawProfiles === undefined}
               locationName={stateName}
               emptyMessage={`We're adding dentists in ${stateName}. Check back soon!`}
               maxHeight={600}
@@ -635,10 +563,12 @@ const StatePage = ({ initialState, initialCities }: StatePageProps) => {
                       ({profiles.filter((p: any) => p.latitude && p.longitude).length} dentists)
                     </span>
                   </div>
-                  <div className="flex items-center gap-2 text-sm text-slate-500">
-                    <CheckCircle2 className="h-4 w-4 text-emerald-500" />
-                    <span>Verified clinics</span>
-                  </div>
+                  {profiles.some((p: any) => p.isVerified) && (
+                    <div className="flex items-center gap-2 text-sm text-slate-500">
+                      <CheckCircle2 className="h-4 w-4 text-emerald-500" />
+                      <span>Verified listing</span>
+                    </div>
+                  )}
                 </div>
                 
                 {/* Full Map with Sidebar - Google Maps Style */}
@@ -761,7 +691,7 @@ const StatePage = ({ initialState, initialCities }: StatePageProps) => {
                       </div>
                       <div className="mt-auto flex items-center justify-between">
                         <span className="text-xs text-white/60">
-                          {dentistCount > 0 ? `${dentistCount}+` : '0'}
+                          {dentistCount > 0 ? `${dentistCount}+` : ''}
                         </span>
                         <ArrowRight className="h-3 w-3 text-emerald-400 opacity-0 group-hover:opacity-100 transition-opacity" />
                       </div>
@@ -831,7 +761,7 @@ const StatePage = ({ initialState, initialCities }: StatePageProps) => {
           <div className="mb-6 p-4 bg-emerald-50 border border-emerald-200 rounded-xl">
             <h3 className="font-bold text-slate-800 mb-2">Quick Answer</h3>
             <p className="text-slate-600 text-sm leading-relaxed">
-              Finding a quality dentist in {stateName} is easy with our verified directory. Browse by city, compare ratings, read reviews, and book appointments directly online. Our network includes general dentists and specialists for all your dental care needs.
+              To find a dentist in {stateName}, choose a city, compare practice profiles and services, confirm your insurance with the office, and request an appointment.
             </p>
           </div>
 

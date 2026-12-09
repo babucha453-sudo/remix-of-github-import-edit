@@ -5,9 +5,7 @@ import {
   BadgeCheck, 
   Building2, 
   ArrowRight,
-  Shield 
 } from "lucide-react";
-import { Badge } from "@/components/ui/badge";
 import { buildClinicProfileUrl } from "@/lib/url/buildProfileUrl";
 
 interface ClinicData {
@@ -35,7 +33,7 @@ interface InsuranceClinicRowProps {
   insuranceName: string;
 }
 
-export function InsuranceClinicRow({ clinic, insuranceName }: InsuranceClinicRowProps) {
+export function InsuranceClinicRow({ clinic }: InsuranceClinicRowProps) {
   const rating = Number(clinic.rating) || 0;
   const reviewCount = clinic.review_count || 0;
   const location = clinic.area?.name || clinic.city?.name || "";
@@ -91,12 +89,8 @@ export function InsuranceClinicRow({ clinic, insuranceName }: InsuranceClinicRow
         </div>
       </div>
 
-      {/* Insurance Badge + Arrow */}
+      {/* Arrow */}
       <div className="shrink-0 flex items-center gap-3">
-        <Badge variant="secondary" className="hidden sm:flex rounded-full text-xs">
-          <Shield className="h-3 w-3 mr-1" />
-          {insuranceName}
-        </Badge>
         <ArrowRight className="h-4 w-4 text-muted-foreground group-hover:text-primary transition-colors" />
       </div>
     </Link>

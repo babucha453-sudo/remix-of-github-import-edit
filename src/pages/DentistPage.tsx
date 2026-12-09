@@ -92,7 +92,7 @@ const DentistPage = () => {
       return (data || []).map((r: any) => ({
         id: r.id,
         patient_name: r.visitor_id || 'Anonymous',
-        rating: r.rating || 5,
+        rating: r.rating || 0,
         content: r.comment || '',
         created_at: r.created_at,
       }));
@@ -209,11 +209,11 @@ const DentistPage = () => {
     );
   }
 
-  const cityName = dentist.clinic?.city?.name || 'Unknown';
+  const cityName = dentist.clinic?.city?.name || '';
   const stateAbbr = dentist.clinic?.city?.state?.abbreviation || '';
   const stateSlug = dentist.clinic?.city?.state?.slug || '';
   const citySlug = dentist.clinic?.city?.slug || '';
-  const locationDisplay = stateAbbr ? `${cityName}, ${stateAbbr}` : cityName;
+  const locationDisplay = cityName && stateAbbr ? `${cityName}, ${stateAbbr}` : cityName;
   const isClaimed = dentist.clinic?.claim_status === "claimed";
 
   const breadcrumbs = [
@@ -226,8 +226,8 @@ const DentistPage = () => {
   return (
     <PageLayout>
       <SEOHead
-        title={seoContent?.meta_title || `${dentist.name}${dentist.title ? `, ${dentist.title}` : ''} - Dentist in ${locationDisplay}`}
-        description={seoContent?.meta_description || dentist.bio || `Book an appointment with ${dentist.name}. ${dentist.years_experience ? `${dentist.years_experience}+ years of experience.` : ''} Verified dental professional in ${locationDisplay}.`}
+        title={seoContent?.meta_title || `${dentist.name}${dentist.title ? `, ${dentist.title}` : ''} - Dentist${locationDisplay ? ` in ${locationDisplay}` : ''}`}
+        description={seoContent?.meta_description || dentist.bio || `${dentist.name} is a dental professional${locationDisplay ? ` in ${locationDisplay}` : ''}. View the profile and request an appointment on AppointPanda.`}
         canonical={`/dentist/${dentist.slug}/`}
         keywords={[dentist.name, `dentist ${cityName}`, dentist.title || 'dental specialist']}
         ogType="profile"
@@ -248,7 +248,7 @@ const DentistPage = () => {
             '@type': 'physician',
             name: `Dr. ${dentist.name}`,
             jobTitle: dentist.title || 'Dentist',
-            description: dentist.bio || `${dentist.name} is a dental professional listed on AppointPanda. Find reviews, contact information, and book appointments.`,
+            description: dentist.bio || `${dentist.name} is a dental professional listed on AppointPanda.`,
             image: dentist.image_url || undefined,
             url: `https://www.appointpanda.com/dentist/${dentist.slug}/`,
             worksFor: dentist.clinic ? {
@@ -270,11 +270,6 @@ const DentistPage = () => {
               longitude: dentist.clinic.longitude,
             } : undefined,
             telephone: dentist.clinic?.phone,
-            aggregateRating: dentist.rating ? {
-              '@type': 'AggregateRating',
-              ratingValue: Number(dentist.rating),
-              reviewCount: dentist.review_count || 0,
-            } : undefined,
             medicalSpecialty: dentist.specializations || [dentist.title || 'General Dentistry'],
             availableService: dentist.specializations?.map(spec => ({
               '@type': 'MedicalProcedure',
@@ -410,7 +405,7 @@ const DentistPage = () => {
             <div className="card-modern p-6">
               <h2 className="font-display text-xl font-bold mb-4">About</h2>
               <p className="text-muted-foreground leading-relaxed">
-                {dentist.bio || `${dentist.name} is a dedicated dental professional committed to providing exceptional patient care. With expertise in various dental procedures and a patient-centered approach, they ensure comfortable and effective treatments.`}
+                {dentist.bio || `${dentist.name} is a dental professional listed on AppointPanda.`}
               </p>
             </div>
 
@@ -480,7 +475,7 @@ const DentistPage = () => {
                         <div>
                           <p className="font-bold">{review.patient_name}</p>
                           <div className="flex items-center gap-1 text-gold text-sm">
-                            {[...Array(review.rating || 5)].map((_, i) => (
+                            {[...Array(review.rating || 0)].map((_, i) => (
                               <Star key={i} className="h-3 w-3 fill-current" />
                             ))}
                           </div>

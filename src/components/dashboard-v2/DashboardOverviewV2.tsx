@@ -199,7 +199,7 @@ export default function DashboardOverviewV2({ onNavigate }: DashboardOverviewV2P
       icon: CheckCircle,
       type: 'action' as const,
       title: 'Get verified',
-      action: 'Verified clinics get 3x more bookings',
+      action: 'Add a verified badge to your profile',
       onClick: () => onNavigate('my-profile'),
     },
   ].filter(Boolean).slice(0, 3);

@@ -55,7 +55,7 @@ export const PageIntroSection = ({
   if (!title && !content) {
     // Always show default content for SEO - don't return null
     const defaultTitle = "About Dental Care";
-    const defaultContent = `Discover top-rated dental professionals in this area. Our directory includes verified dentists specializing in general dentistry, cosmetic procedures, orthodontics, and emergency dental care. Browse clinics, compare patient reviews, and book your appointment online today.`;
+    const defaultContent = `Browse dental practices in this area, covering general dentistry, cosmetic procedures, orthodontics, and emergency care. Services vary by practice.`;
     return (
       <section className="py-8 md:py-10 bg-slate-50 border-b border-slate-200">
         <div className="container px-4">

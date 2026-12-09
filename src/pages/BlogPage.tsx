@@ -11,12 +11,10 @@ import { Skeleton } from "@/components/ui/skeleton";
 import { SEOHead } from "@/components/seo/SEOHead";
 import { EmailCapture } from "@/components/EmailCapture";
 import { StructuredData } from "@/components/seo/StructuredData";
-import { useRealCounts } from "@/hooks/useRealCounts";
 import { Calendar, User, ArrowRight, Clock, Tag, MapPin, Search, Star, Sparkles, BookOpen, TrendingUp } from "lucide-react";
 import { format } from "date-fns";
 
 const BlogPage = () => {
-  const { data: counts } = useRealCounts();
 
   const { data: posts, isLoading } = useQuery({
     queryKey: ["blog-posts"],
@@ -81,7 +79,7 @@ const BlogPage = () => {
     <PageLayout>
       <SEOHead
         title="Dental Health Blog - Tips, Advice & News"
-        description="Expert dental health advice, tips, and the latest news from top dental professionals. Learn about oral hygiene, treatments, cosmetic dentistry, and more."
+        description="Dental health articles from AppointPanda covering oral hygiene, treatments, cosmetic dentistry, and more."
         canonical="/blog/"
         keywords={['dental health blog', 'oral hygiene tips', 'dental advice', 'dentist blog', 'dental care tips']}
       />
@@ -313,7 +311,7 @@ const BlogPage = () => {
                 </div>
               </div>
               <p className="text-sm text-muted-foreground mb-4">
-                Browse {counts?.clinics?.toLocaleString() || "6,600+"}+ verified dental professionals and book your appointment today.
+                Browse dental practices by city and request an appointment online.
               </p>
               <Button asChild className="w-full rounded-xl font-bold">
                 <Link to="/search">
@@ -370,8 +368,8 @@ const BlogPage = () => {
 
             {/* Newsletter CTA */}
             <EmailCapture
-              headline="Never Miss a Dental Tip"
-              subtext="Get weekly dental tips and exclusive offers delivered to your inbox"
+              headline="Get AppointPanda Updates"
+              subtext="Leave your email to hear about AppointPanda updates"
               className="rounded-xl"
             />
           </aside>
@@ -385,7 +383,7 @@ const BlogPage = () => {
             Ready to Find Your Dentist?
           </h2>
           <p className="text-primary-foreground/80 mb-8 max-w-xl mx-auto">
-            Browse our directory of verified dental professionals across the United States.
+            Browse dental practices across the United States.
           </p>
           <Button asChild size="lg" variant="secondary" className="rounded-2xl font-bold">
             <Link to="/search">

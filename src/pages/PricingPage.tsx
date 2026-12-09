@@ -63,8 +63,8 @@ const PLANS = [
     color: 'slate',
     leadQuota: 2,
     whoIsItFor: 'New practices, clinics wanting to establish trust online, dentists tired of unclaimed profiles.',
-    painRemoved: 'Stop losing patients to competitors with verified badges. Control your online reputation.',
-    withoutIt: 'Your profile shows "Unclaimed" — patients see you as less trustworthy than verified competitors.',
+    painRemoved: 'Take control of your online profile and reputation.',
+    withoutIt: 'Your profile shows "Unclaimed" and you cannot manage it.',
     successLooks: 'Verified badge, full profile control, patients finding accurate info about your practice.',
     features: [
       { name: 'Verified Practice Badge', included: true },
@@ -91,9 +91,9 @@ const PLANS = [
     popular: true,
     leadQuota: 6,
     whoIsItFor: 'Established practices ready to grow, clinics wanting more patient inquiries, dentists serious about reputation.',
-    painRemoved: 'Stop guessing if marketing works. Get real patient demand with lead tracking and SEO visibility.',
-    withoutIt: 'Your competitors rank higher, get more reviews, and capture the patients searching for a dentist.',
-    successLooks: 'First page visibility, steady lead flow, reputation score improving month-over-month.',
+    painRemoved: 'Stop guessing if marketing works, with lead tracking and SEO tools.',
+    withoutIt: 'Your listing keeps the standard placement and features.',
+    successLooks: 'A fuller profile, tracked inquiries, and a managed reputation.',
     features: [
       { name: 'Everything in Verified Presence', included: true },
       { name: 'Priority Search Ranking', included: true },
@@ -120,7 +120,7 @@ const PLANS = [
     whoIsItFor: 'Multi-location practices, busy dentists who want growth without the work, clinics ready to dominate their market.',
     painRemoved: 'Stop spending hours on marketing. Get a dedicated manager and AI-powered growth on autopilot.',
     withoutIt: 'You spend weekends managing reviews and SEO while competitors with teams outpace you.',
-    successLooks: 'Hands-off growth, consistent lead flow, top local rankings, and time back in your schedule.',
+    successLooks: 'Less time spent on marketing, with help from a dedicated manager.',
     features: [
       { name: 'Everything in Growth Engine', included: true },
       { name: 'Premium Verified Badge', included: true },
@@ -207,10 +207,6 @@ const FAQS = [
   {
     question: 'Do you guarantee new patients?',
     answer: 'We track verified patient inquiries (calls, form submissions, chat contacts), not treatments. We provide the visibility and lead flow — you decide which patients to accept. No guarantees, just transparent tracking.'
-  },
-  {
-    question: 'Is this HIPAA compliant?',
-    answer: 'Yes. We never store protected health information. We track contact intent only (name, phone, email, inquiry type). All patient treatment data stays in your practice management system.'
   },
   {
     question: 'Do I need new software?',
@@ -300,7 +296,7 @@ export default function PricingPage() {
     <>
       <SEOHead
         title="Pricing | Dental Growth Platform | AppointPanda"
-        description="Monthly dental practice growth plans. Verified listings, reputation management, lead tracking, SEO. No contracts, cancel anytime. Starting at $99/month."
+        description="Monthly plans for dental practices: profile tools, reputation management, lead tracking, and SEO. Cancel anytime. From $99/month."
       />
       <div className="min-h-screen flex flex-col bg-background">
         <Navbar />
@@ -316,12 +312,12 @@ export default function PricingPage() {
 
               <Badge className="mb-4 bg-teal/10 text-teal border-0">Monthly Plans • Cancel Anytime</Badge>
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-display font-bold text-foreground mb-6 leading-tight">
-                Stop Losing Patients to<br />
-                <span className="text-primary">Unverified Competitors</span>
+                Manage Your Practice's<br />
+                <span className="text-primary">Online Presence</span>
               </h1>
               <p className="text-xl text-muted-foreground max-w-3xl mx-auto mb-8">
-                Your patients are searching online. They choose dentists with verified badges, 
-                strong reviews, and professional profiles. Don't let an unclaimed listing cost you cases.
+                Your patients are searching online. Keep your profile accurate, respond to reviews,
+                and track the inquiries you receive.
               </p>
               
               {/* Trust indicators */}
@@ -337,10 +333,6 @@ export default function PricingPage() {
                 <span className="flex items-center gap-2">
                   <Check className="h-4 w-4 text-teal" />
                   No patient guarantees
-                </span>
-                <span className="flex items-center gap-2">
-                  <Check className="h-4 w-4 text-teal" />
-                  HIPAA-aware
                 </span>
               </div>
 
@@ -363,7 +355,7 @@ export default function PricingPage() {
                 <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-gradient-to-r from-red-500/10 to-orange-500/10 border border-red-500/30 mb-4">
                   <Percent className="h-4 w-4 text-red-500" />
                   <span className="text-sm font-bold text-red-600">
-                    50% OFF All Plans - Limited Time Offer!
+                    50% OFF All Plans
                   </span>
                 </div>
                 <h2 className="text-3xl font-display font-bold mb-3">Choose Your Growth Path</h2>
@@ -633,10 +625,6 @@ export default function PricingPage() {
                   Actual results depend on your profile quality, response time, reviews, and local market conditions.
                 </p>
                 <p>
-                  <strong>HIPAA Compliance:</strong> AppointPanda tracks contact intent only. We do not store protected health information (PHI).
-                  All patient treatment data remains in your practice management system.
-                </p>
-                <p>
                   <strong>Google Business Profile:</strong> We assist and optimize — we do not impersonate or auto-post on your behalf.
                   All GMB actions require your explicit approval.
                 </p>
@@ -651,7 +639,7 @@ export default function PricingPage() {
                 Ready to Take Control of Your Online Presence?
               </h2>
               <p className="text-primary-foreground/80 text-lg mb-8 max-w-2xl mx-auto">
-                Join dental practices across California, Massachusetts, and Connecticut who trust AppointPanda for verified visibility and reputation growth.
+                Claim or list your practice and manage how it appears to patients.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Button 

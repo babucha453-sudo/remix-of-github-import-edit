@@ -349,7 +349,6 @@ export default function SEOTab({ onNavigate }: SEOTabProps) {
             {[
               { label: 'LocalBusiness', status: schemaStatus.localBusiness },
               { label: 'Dentist', status: schemaStatus.dentist },
-              { label: 'AggregateRating', status: schemaStatus.reviews },
               { label: 'OpeningHours', status: schemaStatus.openingHours },
             ].map((item, idx) => (
               <div key={idx} className="flex items-center justify-between p-3 bg-gray-50 rounded-lg">

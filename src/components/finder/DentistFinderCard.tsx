@@ -178,12 +178,6 @@ export function DentistFinderCard({
                     )}
                   </div>
                 )}
-                {/* UX FIX: Add price estimate for transparency */}
-                {(profile as any).hasBookNow && (
-                  <span className="ml-auto text-emerald-600 font-medium text-xs">
-                    From $75
-                  </span>
-                )}
               </div>
 
               {/* Badges Row */}

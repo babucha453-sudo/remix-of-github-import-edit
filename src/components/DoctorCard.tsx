@@ -204,7 +204,7 @@ export const DoctorCard = forwardRef<HTMLDivElement, DoctorCardProps>(({
                 <Star className="h-3.5 w-3.5 fill-current" />
                 <span className="text-data">{rating}</span>
                 {reviewCount > 0 && (
-                  <span className="font-medium">({reviewCount} verified reviews)</span>
+                  <span className="font-medium">({reviewCount} reviews)</span>
                 )}
               </div>
             </div>

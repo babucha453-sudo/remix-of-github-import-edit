@@ -21,9 +21,6 @@ import { normalizeStateSlug } from "@/lib/slug/normalizeStateSlug";
 import { DentistFinderMap } from "@/components/finder";
 import NotFound from "./NotFound";
 import {
-  Star,
-  Users,
-  Clock,
   Stethoscope,
   SlidersHorizontal,
   MapPin,
@@ -31,7 +28,6 @@ import {
   Shield,
   ChevronRight,
   Phone,
-  CheckCircle2,
   ArrowRight,
   Award,
   Building2
@@ -216,7 +212,7 @@ const InsuranceLocationPage = ({ initialState, initialCity }: InsuranceLocationP
     console.log(`[InsuranceLocationPage] No DB data for ${stateSlug}/${citySlug} - using URL params for display`);
   }
 
-  const cityName = activeCityData?.name || citySlug?.replace(/-/g, ' ') || 'Unknown City';
+  const cityName = activeCityData?.name || citySlug?.replace(/-/g, ' ').replace(/\b\w/g, l => l.toUpperCase()) || 'Unknown City';
   const stateName = activeStateData?.name || normalizedStateSlug || 'Unknown State';
   const stateAbbr = activeStateData?.abbreviation || normalizedStateSlug?.toUpperCase() || 'XX';
   const locationDisplay = `${cityName}, ${stateAbbr}`;
@@ -228,30 +224,25 @@ const InsuranceLocationPage = ({ initialState, initialCity }: InsuranceLocationP
     { label: insuranceName, href: `/${stateSlug}/${citySlug}/${extractedInsuranceSlug}-dentists` },
   ];
 
-  const clinicCountDisplay = profiles?.length || 0;
-  const pageTitle = insurance 
-    ? `${insuranceName} Dentists in ${cityName}, ${stateAbbr} — Book Online | AppointPanda`
-    : `Find Dentists in ${cityName}, ${stateAbbr} | AppointPanda`;
-  const pageDescription = insurance
-    ? `Compare ${clinicCountDisplay}+ dental clinics in ${cityName} that accept ${insuranceName}. Read patient reviews and book appointments online.`
-    : `Find and book appointments with dental professionals in ${cityName}, ${stateName}.`;
+  const pageTitle = `${insuranceName} Dental Insurance in ${cityName}, ${stateAbbr}`;
+  const pageDescription = `Using ${insuranceName} for dental care in ${cityName}, ${stateAbbr}. Confirm coverage with your insurer and the practice before you book.`;
 
   const faqs = [
     {
       q: `Does ${insuranceName} cover dental in ${cityName}?`,
-      a: `Yes, ${insuranceName} provides dental coverage that is accepted by many dentists in ${cityName}. Coverage varies by plan - preventive care is typically covered at 100%.`,
+      a: `Coverage depends on your specific ${insuranceName} plan and on whether the practice participates. Check with your insurer before booking.`,
     },
     {
       q: `How do I find a dentist that accepts ${insuranceName} in ${cityName}?`,
-      a: `All dentists listed on this page accept ${insuranceName}. You can filter by rating, services, and other criteria to find the right provider.`,
+      a: `Use the ${insuranceName} provider directory, then call the practice to confirm that it participates in your plan.`,
     },
     {
       q: `What dental services are covered by ${insuranceName}?`,
-      a: `${insuranceName} typically covers preventive care (cleanings, x-rays), basic procedures (fillings, extractions), and major procedures (crowns, bridges) based on your plan.`,
+      a: `Dental plans often cover preventive, basic, and major services at different levels. Your plan documents list what ${insuranceName} covers for you.`,
     },
     {
       q: `How much does a dental cleaning cost with ${insuranceName}?`,
-      a: `With ${insuranceName}, preventive care like cleanings and checkups are usually covered at 100%. Any out-of-pocket costs depend on your specific plan details.`,
+      a: `Your cost depends on your plan and the practice. Ask your insurer and the office before your visit.`,
     },
   ];
 
@@ -269,15 +260,13 @@ const InsuranceLocationPage = ({ initialState, initialCity }: InsuranceLocationP
     })),
   };
 
-  const showAcceptsInsurance = insuranceClinicIds && insuranceClinicIds.length > 0;
-
   return (
     <PageLayout>
       <SEOHead
         title={pageTitle}
         description={pageDescription}
         canonical={`/${stateSlug}/${citySlug}/${extractedInsuranceSlug}-dentists/`}
-        keywords={[`${insuranceName} dentists ${cityName}`, `${insuranceName} dental ${cityName} ${stateAbbr}`, `best dentist ${insuranceName} ${cityName}`]}
+        keywords={[`${insuranceName} dentists ${cityName}`, `${insuranceName} dental ${cityName} ${stateAbbr}`, `${insuranceName} dental coverage ${cityName}`]}
       />
       
       <SyncStructuredData
@@ -293,17 +282,6 @@ const InsuranceLocationPage = ({ initialState, initialCity }: InsuranceLocationP
           {
             type: 'faq',
             questions: faqs.map(f => ({ question: f.q, answer: f.a })),
-          },
-          {
-            type: 'itemList',
-            name: `${insuranceName} Dentists in ${cityName}, ${stateAbbr}`,
-            description: `Dental clinics in ${cityName} accepting ${insuranceName}`,
-            items: (profiles || []).slice(0, 10).map((p, i) => ({
-              name: p.name,
-              url: `/clinic/${p.slug}/`,
-              position: i + 1,
-              image: p.image,
-            })),
           },
         ]}
         id="insurance-city-schema"
@@ -342,7 +320,7 @@ const InsuranceLocationPage = ({ initialState, initialCity }: InsuranceLocationP
             >
               <div className="inline-flex items-center gap-2 bg-emerald-500/20 border border-emerald-500/30 rounded-full px-5 py-2">
                 <Shield className="h-4 w-4 text-emerald-400" />
-                <span className="text-sm font-semibold text-emerald-100">{insuranceName} Accepted</span>
+                <span className="text-sm font-semibold text-emerald-100">{insuranceName} Insurance Guide</span>
               </div>
             </motion.div>
 
@@ -352,7 +330,7 @@ const InsuranceLocationPage = ({ initialState, initialCity }: InsuranceLocationP
               transition={{ delay: 0.1 }}
               className="text-4xl sm:text-5xl md:text-6xl font-bold text-white mb-4 tracking-tight"
             >
-              {insuranceName} Dentists in <br className="sm:hidden" />
+              {insuranceName} Dental Insurance in <br className="sm:hidden" />
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 via-teal-300 to-emerald-400">{cityName}</span>, {stateAbbr}
             </motion.h1>
 
@@ -362,83 +340,12 @@ const InsuranceLocationPage = ({ initialState, initialCity }: InsuranceLocationP
               transition={{ delay: 0.2 }}
               className="text-lg md:text-xl text-slate-300 mb-8 max-w-2xl mx-auto"
             >
-              {showAcceptsInsurance 
-                ? `Find and book appointments with ${clinicCountDisplay} dental professionals in ${cityName} that accept ${insuranceName}.`
-                : `Browse all dentists in ${cityName}. Use your ${insuranceName} insurance or explore other payment options.`}
+              Confirm with any practice that it accepts your {insuranceName} plan before you book.
             </motion.p>
 
-            {/* Stats */}
-            <motion.div 
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              transition={{ delay: 0.4 }}
-              className="flex flex-wrap justify-center gap-4"
-            >
-              <div className="flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/20 rounded-xl px-4 py-3">
-                <Users className="h-5 w-5 text-emerald-400" />
-                <span className="font-bold text-white text-lg">{profiles?.length || 0}+</span>
-                <span className="text-slate-300 text-sm">Dentists</span>
-              </div>
-              <div className="flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/20 rounded-xl px-4 py-3">
-                <Star className="h-5 w-5 text-amber-400 fill-amber-400" />
-                <span className="font-bold text-white text-lg">4.9</span>
-                <span className="text-slate-300 text-sm">Avg Rating</span>
-              </div>
-              <div className="flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/20 rounded-xl px-4 py-3">
-                <Shield className="h-5 w-5 text-emerald-400" />
-                <span className="font-bold text-white text-lg">{insuranceName}</span>
-                <span className="text-slate-300 text-sm">Accepted</span>
-              </div>
-            </motion.div>
           </div>
         </div>
       </section>
-
-      {/* Trust Badges - Same as CityPage */}
-      <div className="bg-white border-b border-slate-100">
-        <div className="container px-4 py-6">
-          <div className="max-w-4xl mx-auto">
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-              <div className="flex items-center gap-3 p-4 bg-emerald-50 rounded-2xl border border-emerald-100">
-                <div className="w-12 h-12 bg-emerald-500 rounded-xl flex items-center justify-center shrink-0">
-                  <Shield className="h-6 w-6 text-white" />
-                </div>
-                <div>
-                  <p className="font-bold text-slate-800 text-lg">Insurance</p>
-                  <p className="text-xs text-slate-500">Accepted</p>
-                </div>
-              </div>
-              <div className="flex items-center gap-3 p-4 bg-amber-50 rounded-2xl border border-amber-100">
-                <div className="w-12 h-12 bg-amber-500 rounded-xl flex items-center justify-center shrink-0">
-                  <Star className="h-6 w-6 text-white fill-white" />
-                </div>
-                <div>
-                  <p className="font-bold text-slate-800 text-lg">4.9★</p>
-                  <p className="text-xs text-slate-500">Avg Rating</p>
-                </div>
-              </div>
-              <div className="flex items-center gap-3 p-4 bg-blue-50 rounded-2xl border border-blue-100">
-                <div className="w-12 h-12 bg-blue-500 rounded-xl flex items-center justify-center shrink-0">
-                  <CheckCircle2 className="h-6 w-6 text-white" />
-                </div>
-                <div>
-                  <p className="font-bold text-slate-800 text-lg">Verified</p>
-                  <p className="text-xs text-slate-500">Clinics</p>
-                </div>
-              </div>
-              <div className="flex items-center gap-3 p-4 bg-purple-50 rounded-2xl border border-purple-100">
-                <div className="w-12 h-12 bg-purple-500 rounded-xl flex items-center justify-center shrink-0">
-                  <Clock className="h-6 w-6 text-white" />
-                </div>
-                <div>
-                  <p className="font-bold text-slate-800 text-lg">60s</p>
-                  <p className="text-xs text-slate-500">To Book</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
 
       {/* Main Content */}
       <div className="py-16 md:py-20">
@@ -452,13 +359,12 @@ const InsuranceLocationPage = ({ initialState, initialCity }: InsuranceLocationP
                       <Shield className="h-5 w-5" />
                       <h3 className="font-bold text-lg">Filters</h3>
                     </div>
-                    <p className="text-emerald-100 text-sm">{profiles?.length || 0} dentists found</p>
+                    <p className="text-emerald-100 text-sm">{profiles.length > 0 ? `${profiles.length} listings` : "Refine your results"}</p>
                   </div>
                   <BudgetFilterSidebar
                     filters={filters}
                     onFiltersChange={setFilters}
                     availableServices={treatments?.map(t => ({ id: t.id, name: t.name, slug: t.slug })) || []}
-                    locationName={cityName}
                     totalResults={profiles?.length || 0}
                   />
                 </div>
@@ -468,10 +374,10 @@ const InsuranceLocationPage = ({ initialState, initialCity }: InsuranceLocationP
                 <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
                   <div>
                     <h2 className="text-2xl font-bold text-slate-800">
-                      {insuranceName} Dentists in {cityName}
+                      Dental Practices
                     </h2>
                     <p className="text-slate-500 mt-1">
-                      {clinicCountDisplay} verified dental clinics accepting {insuranceName}
+                      Not filtered by insurance plan. Confirm {insuranceName} acceptance with the office.
                     </p>
                   </div>
                   <div className="flex items-center gap-2">
@@ -486,8 +392,8 @@ const InsuranceLocationPage = ({ initialState, initialCity }: InsuranceLocationP
 
                 <DentistListFrame
                   profiles={profiles}
-                  isLoading={profilesLoading}
-                  locationName={cityName}
+                  isLoading={profilesLoading || rawProfiles === undefined}
+                  locationName="the AppointPanda directory"
                   hasActiveFilters={false}
                   onClearFilters={() => {}}
                   maxHeight={700}
@@ -582,34 +488,10 @@ const InsuranceLocationPage = ({ initialState, initialCity }: InsuranceLocationP
               </div>
               <div className="prose prose-slate max-w-none">
                 <p className="text-lg text-slate-600 leading-relaxed">
-                  {insuranceName} provides comprehensive dental coverage accepted by many dental professionals in {cityName}. 
-                  Most plans cover preventive care at 100%, including regular checkups, cleanings, and x-rays. 
-                  Basic procedures like fillings typically have lower copays, while major procedures may require a waiting period.
+                  Coverage depends on your plan. Check your benefits, deductible, annual maximum, and any waiting periods with {insuranceName},
+                  and confirm that the practice participates before you book.
                 </p>
               </div>
-              
-              {/* Insurance Cost Guide */}
-              <div className="mt-8 pt-6 border-t border-emerald-200">
-                <h3 className="text-lg font-bold text-slate-800 mb-3">
-                  💰 Estimated Costs with {insuranceName} in {cityName}
-                </h3>
-                <div className="grid md:grid-cols-3 gap-4 text-sm">
-                  <div className="bg-white p-4 rounded-xl border border-emerald-100">
-                    <p className="font-semibold text-emerald-700 mb-1">Preventive (100% Covered)</p>
-                    <p className="text-slate-500">Cleanings: $0<br/>Checkups: $0<br/>X-Rays: $0</p>
-                  </div>
-                  <div className="bg-white p-4 rounded-xl border border-amber-100">
-                    <p className="font-semibold text-amber-700 mb-1">Basic Procedures</p>
-                    <p className="text-slate-500">Fillings: $50-150<br/>Extractions: $100-250</p>
-                  </div>
-                  <div className="bg-white p-4 rounded-xl border border-purple-100">
-                    <p className="font-semibold text-purple-700 mb-1">Major Procedures</p>
-                    <p className="text-slate-500">Crowns: $500-1000<br/>Implants: $1500-3000</p>
-                  </div>
-                </div>
-                <p className="text-xs text-slate-500 mt-3">*Costs are estimates and vary by plan. Contact {insuranceName} for exact coverage details.</p>
-              </div>
-
               <div className="mt-6 flex flex-wrap gap-2">
                 <Link
                   to={`/${stateSlug}/${citySlug}/`}

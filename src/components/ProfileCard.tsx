@@ -64,7 +64,7 @@ export function ProfileCard({ profile, variant = "list" }: ProfileCardProps) {
                 {profile.isTopDentist && (
                   <Badge variant="outline" className="text-[10px] py-0 px-1.5 bg-amber-100 text-amber-700 border-amber-300">
                     <Award className="h-2.5 w-2.5 mr-0.5" />
-                    Top Dentist
+                    Featured
                   </Badge>
                 )}
                 {profile.isPinned && !profile.isTopDentist && (

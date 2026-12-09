@@ -124,8 +124,8 @@ export default function InsuranceChecker() {
   return (
     <PageLayout>
       <SEOHead
-        title={seoContent?.meta_title || "Insurance Coverage Checker | Find In-Network Dentists | AppointPanda"}
-        description={seoContent?.meta_description || "Check which dentists accept your insurance. Find in-network dental offices near you with real-time coverage data."}
+        title={seoContent?.meta_title || "Dental Insurance Checker | AppointPanda"}
+        description={seoContent?.meta_description || "Find dental offices listed as accepting your insurance. Confirm network status and coverage with your insurer before booking."}
         canonical="/tools/insurance-checker/"
       />
 
@@ -137,7 +137,7 @@ export default function InsuranceChecker() {
           </div>
           <h1 className="text-4xl font-bold mb-4">Insurance Coverage Checker</h1>
           <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-            Find dentists who accept your insurance. See real in-network dental offices near you.
+            Find dentists who accept your insurance. Confirm network status with your insurer before booking.
           </p>
         </div>
 
@@ -327,7 +327,7 @@ export default function InsuranceChecker() {
             <div>
               <h3 className="font-semibold mb-2">How do I know if a dentist accepts my insurance?</h3>
               <p className="text-muted-foreground">
-                Dentists on our platform specify which insurance plans they accept. Select your provider above to see verified in-network offices.
+                Select your provider above to see offices listed as accepting it. Always confirm with your insurer and the office.
               </p>
             </div>
             <div>

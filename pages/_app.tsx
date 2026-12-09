@@ -1,6 +1,7 @@
 import type { AppProps } from "next/app";
 import React, { useState, useEffect } from "react";
 import { useRouter } from "next/router";
+import Head from "next/head";
 import { ThemeProvider, useTheme } from "next-themes";
 import { HelmetProvider } from "react-helmet-async";
 import {
@@ -122,6 +123,10 @@ export default function App({ Component, pageProps }: AppProps) {
 
   return (
     <div className={nunito.variable}>
+      {/* Fallback title; pages with SEOHead replace it */}
+      <Head>
+        <title key="title">AppointPanda</title>
+      </Head>
       <HelmetProvider>
         <ThemeProvider attribute="class" defaultTheme="light" disableTransitionOnChange>
           <ForceLightTheme />

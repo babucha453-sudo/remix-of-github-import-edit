@@ -7,7 +7,7 @@ interface InsuranceFAQProps {
 const faqs = [
   {
     q: "How do I verify my {insurance} coverage?",
-    a: "Contact your insurance provider directly or ask the clinic's front desk to verify your coverage before your appointment. Most clinics can check your benefits in real-time.",
+    a: "Contact your insurance provider directly or ask the clinic's front desk to verify your coverage before your appointment. Many offices can check your benefits for you.",
   },
   {
     q: "What is direct billing?",
@@ -23,7 +23,7 @@ const faqs = [
   },
   {
     q: "How often can I get preventive care?",
-    a: "Most {insurance} plans cover two cleanings and exams per year at 100%. Some plans also cover fluoride treatments and sealants for children.",
+    a: "Many dental plans cover two cleanings and exams per year. Check your {insurance} plan for what it covers.",
   },
 ];
 

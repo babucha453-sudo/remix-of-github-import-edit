@@ -100,7 +100,6 @@ export function DentistFinderLayout({
       image: clinic.cover_image_url || undefined,
       isVerified: clinic.verification_status === 'verified',
       isClaimed: clinic.claim_status === 'claimed',
-      acceptsNewPatients: clinic.claim_status === 'claimed',
       hasBookNow: clinic.claim_status === 'claimed',
     }));
   }, [rawClinics]);

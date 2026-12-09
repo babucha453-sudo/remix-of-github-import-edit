@@ -38,7 +38,7 @@ const defaultOrganization: OrganizationSettings = {
   name: 'AppointPanda',
   url: 'https://www.appointpanda.com',
   logo: 'https://www.appointpanda.com/logo.png',
-  description: 'Find and book appointments with top-rated dental professionals across the United States.',
+  description: 'Find dentists in California, Massachusetts, Connecticut and New Jersey and request an appointment.',
   email: '',
   phone: '',
   address: {

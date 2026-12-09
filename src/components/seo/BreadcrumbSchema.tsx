@@ -10,7 +10,7 @@
  * CANONICAL: All URLs use trailing slash format (except root /).
  */
 
-import { Helmet } from "react-helmet-async";
+import Head from 'next/head';
 
 interface BreadcrumbItem {
   name: string;
@@ -23,10 +23,6 @@ interface BreadcrumbSchemaProps {
 }
 
 // Helper to ensure trailing slash (except root)
-const ensureTrailingSlash = (url: string): string => {
-  if (url === '/' || url === '') return '/';
-  return url.endsWith('/') ? url : `${url}/`;
-};
 
 export const BreadcrumbSchema = ({ 
   items, 
@@ -35,7 +31,7 @@ export const BreadcrumbSchema = ({
   const schemaItems = items.map((item, index) => {
     const url = item.url.startsWith("http") 
       ? item.url 
-      : `${baseUrl}${ensureTrailingSlash(item.url)}`;
+      : `${baseUrl}${item.url.replace(/\/+$/, '') || '/'}`;
     return {
       "@type": "ListItem",
       position: index + 1,
@@ -51,11 +47,12 @@ export const BreadcrumbSchema = ({
   };
 
   return (
-    <Helmet>
-      <script type="application/ld+json">
-        {JSON.stringify(schema)}
-      </script>
-    </Helmet>
+    <Head>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, '\\u003c') }}
+      />
+    </Head>
   );
 };
 

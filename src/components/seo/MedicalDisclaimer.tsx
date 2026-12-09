@@ -13,7 +13,7 @@ export const MedicalDisclaimer = ({
 }: MedicalDisclaimerProps) => {
   const content = {
     title: "Medical Disclaimer",
-    text: "The information provided on this website is for general informational purposes only and does not constitute medical advice. Always consult with a qualified healthcare professional before making any decisions about your dental health. Treatment outcomes may vary based on individual circumstances. All dental professionals listed are independently licensed and regulated by the Dubai Health Authority (DHA)."
+    text: "The information provided on this website is for general informational purposes only and does not constitute medical advice. Always consult with a qualified healthcare professional before making any decisions about your dental health. Treatment outcomes may vary based on individual circumstances. Check a dentist's license with the relevant state dental board."
   };
 
   if (variant === "banner") {

@@ -12,14 +12,10 @@ import {
   Heart,
   ChevronRight,
   Shield,
-  Award,
   Clock,
   Search,
   Stethoscope,
-  Calendar,
-  CheckCircle,
   ArrowRight,
-  Send,
 } from "lucide-react";
 import { useQuery } from "@tanstack/react-query";
 import { supabase } from "@/integrations/supabase/client";
@@ -41,7 +37,7 @@ const TOP_SERVICES = [
 
 const company = [
   { name: "About Us", path: "/about/", description: "Learn about our mission" },
-  { name: "How It Works", path: "/how-it-works/", description: "Book in minutes" },
+  { name: "How It Works", path: "/how-it-works/", description: "Search and request visits" },
   { name: "Pricing", path: "/pricing/", description: "Transparent pricing" },
   { name: "Contact Us", path: "/contact/", description: "We're here to help" },
   { name: "FAQs", path: "/faq/", description: "Common questions" },
@@ -49,7 +45,7 @@ const company = [
 ];
 
 const resources = [
-  { name: "Find a Dentist", path: "/search/", description: "Browse 11,000+ dentists" },
+  { name: "Find a Dentist", path: "/search/", description: "Browse the directory" },
   { name: "Insurance", path: "/insurance/", description: "Accepted plans" },
   { name: "List Your Practice", path: "/list-your-practice/", description: "For dentists" },
   { name: "Claim Profile", path: "/claim-profile/", description: "Manage your listing" },
@@ -117,7 +113,7 @@ export const Footer = forwardRef<HTMLElement, React.HTMLAttributes<HTMLElement>>
           "@type": "Organization",
           "name": "AppointPanda",
           "url": "https://appointpanda.com",
-          "description": "America's premier patient-first dental directory. Find trusted dentists with transparent pricing and real reviews.",
+          "description": "Dental directory for finding dentists and requesting appointments online.",
           "sameAs": Object.values(socialLinks).filter(Boolean),
           "contactPoint": {
             "@type": "ContactPoint",
@@ -129,35 +125,6 @@ export const Footer = forwardRef<HTMLElement, React.HTMLAttributes<HTMLElement>>
 
         {/* Top emerald gradient bar */}
         <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-emerald-500 via-teal-400 to-emerald-500" />
-
-        {/* Newsletter CTA Section */}
-        <div className="border-b border-white/10 bg-gradient-to-r from-emerald-900/50 to-slate-900">
-          <div className="container py-8 px-4">
-            <div className="flex flex-col md:flex-row items-center justify-between gap-6">
-              <div className="flex items-center gap-4">
-                <div className="w-14 h-14 bg-emerald-500 rounded-2xl flex items-center justify-center shrink-0">
-                  <Send className="h-7 w-7 text-white" />
-                </div>
-                <div>
-                  <h3 className="text-xl font-bold text-white">Stay Updated</h3>
-                  <p className="text-slate-400 text-sm">Get dental tips and practice updates</p>
-                </div>
-              </div>
-              <form className="flex w-full md:w-auto gap-2" onSubmit={(e) => e.preventDefault()}>
-                <label htmlFor="newsletter-email" className="sr-only">Email for newsletter</label>
-                <input
-                  id="newsletter-email"
-                  type="email"
-                  placeholder="Enter your email"
-                  className="w-full md:w-64 px-4 py-3 bg-white/10 border border-white/20 rounded-xl text-white placeholder:text-slate-400 focus:outline-none focus:border-emerald-500"
-                />
-                <button type="submit" className="px-6 py-3 bg-emerald-500 hover:bg-emerald-600 text-white font-bold rounded-xl transition-colors">
-                  Subscribe
-                </button>
-              </form>
-            </div>
-          </div>
-        </div>
 
         {/* Main Footer Content */}
         <div className="container py-12 px-4">
@@ -174,24 +141,8 @@ export const Footer = forwardRef<HTMLElement, React.HTMLAttributes<HTMLElement>>
                 </span>
               </Link>
               <p className="text-slate-400 text-sm leading-relaxed mb-6">
-                America's #1 dental directory. Find verified dentists, read real reviews, and book appointments in under 60 seconds.
+                A dental directory. Search by city or treatment and request appointments online.
               </p>
-
-              {/* Trust Badges */}
-              <div className="space-y-3 mb-6">
-                <div className="flex items-center gap-3">
-                  <CheckCircle className="h-5 w-5 text-emerald-400" />
-                  <span className="text-sm text-slate-300">11,000+ Verified Dentists</span>
-                </div>
-                <div className="flex items-center gap-3">
-                  <Award className="h-5 w-5 text-amber-400" />
-                  <span className="text-sm text-slate-300">4.9 Average Rating</span>
-                </div>
-                <div className="flex items-center gap-3">
-                  <Calendar className="h-5 w-5 text-emerald-400" />
-                  <span className="text-sm text-slate-300">Instant Online Booking</span>
-                </div>
-              </div>
 
               {/* Contact Info */}
               <div className="space-y-2">

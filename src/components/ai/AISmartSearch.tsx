@@ -321,7 +321,7 @@ export function AISmartSearch({
                         </div>
                         {result.is_paid && (
                           <Badge variant="default" className="shrink-0 bg-primary/10 text-primary border-primary/20">
-                            Verified
+                            Sponsored
                           </Badge>
                         )}
                       </div>

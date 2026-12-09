@@ -135,7 +135,6 @@ Email: ${supportEmail}`
 
   const keyPoints = [
     "Free for patients to use",
-    "Verified dental professionals only",
     "Your data is protected",
     "Right to remove content"
   ];

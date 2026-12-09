@@ -7,7 +7,7 @@ import { Textarea } from '@/components/ui/textarea';
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { LazyImage } from "@/components/common/LazyImage";
-import { Star, CheckCircle, Building2, Sparkles, Heart, Shield } from 'lucide-react';
+import { Star, CheckCircle, Building2, Sparkles, Heart } from 'lucide-react';
 import { toast } from 'sonner';
 
 export default function ReviewFunnelPage() {
@@ -293,9 +293,6 @@ export default function ReviewFunnelPage() {
           )}
           <div>
             <h1 className="text-sm font-bold text-foreground leading-tight">{clinic.name}</h1>
-            <p className="text-[10px] text-muted-foreground flex items-center gap-1">
-              <Shield className="h-3 w-3" /> Verified Practice
-            </p>
           </div>
         </div>
       </header>

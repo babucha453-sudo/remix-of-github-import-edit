@@ -47,14 +47,14 @@ interface BookingData {
 }
 
 const SERVICES = [
-  { id: "checkup", name: "Dental Checkup", price: "$0-50", icon: Stethoscope, color: "bg-emerald-100 text-emerald-600" },
-  { id: "cleaning", name: "Teeth Cleaning", price: "$75-150", icon: Sparkles, color: "bg-teal-100 text-teal-600" },
-  { id: "whitening", name: "Teeth Whitening", price: "$200-500", icon: Star, color: "bg-amber-100 text-amber-600" },
-  { id: "filling", name: "Tooth Filling", price: "$100-300", icon: Stethoscope, color: "bg-blue-100 text-blue-600" },
-  { id: "crown", name: "Crown Treatment", price: "$500-1500", icon: Stethoscope, color: "bg-purple-100 text-purple-600" },
-  { id: "implant", name: "Dental Implant", price: "$1000-4000", icon: Stethoscope, color: "bg-rose-100 text-rose-600" },
-  { id: "root-canal", name: "Root Canal", price: "$500-1200", icon: Stethoscope, color: "bg-orange-100 text-orange-600" },
-  { id: "emergency", name: "Emergency Visit", price: "$100-300", icon: Calendar, color: "bg-red-100 text-red-600" },
+  { id: "checkup", name: "Dental Checkup", icon: Stethoscope, color: "bg-emerald-100 text-emerald-600" },
+  { id: "cleaning", name: "Teeth Cleaning", icon: Sparkles, color: "bg-teal-100 text-teal-600" },
+  { id: "whitening", name: "Teeth Whitening", icon: Star, color: "bg-amber-100 text-amber-600" },
+  { id: "filling", name: "Tooth Filling", icon: Stethoscope, color: "bg-blue-100 text-blue-600" },
+  { id: "crown", name: "Crown Treatment", icon: Stethoscope, color: "bg-purple-100 text-purple-600" },
+  { id: "implant", name: "Dental Implant", icon: Stethoscope, color: "bg-rose-100 text-rose-600" },
+  { id: "root-canal", name: "Root Canal", icon: Stethoscope, color: "bg-orange-100 text-orange-600" },
+  { id: "emergency", name: "Emergency Visit", icon: Calendar, color: "bg-red-100 text-red-600" },
 ];
 
 const TIME_SLOTS = [
@@ -242,9 +242,6 @@ export function SmartBookingModal({
                           <div className={cn("w-10 h-10 rounded-lg flex items-center justify-center", service.color.split(' ')[0])}>
                             <Icon className={cn("h-5 w-5", service.color.split(' ')[1])} />
                           </div>
-                          <span className="text-xs font-medium text-gray-500 bg-gray-100 px-2 py-0.5 rounded-full">
-                            {service.price}
-                          </span>
                         </div>
                         <div className="font-semibold text-gray-900 text-sm">{service.name}</div>
                       </button>
@@ -305,7 +302,7 @@ export function SmartBookingModal({
                 {date && (
                   <div className="mt-4">
                     <p className="text-sm font-medium text-gray-700 mb-3 flex items-center gap-2">
-                      <Clock className="h-4 w-4 text-emerald-500" /> Available times
+                      <Clock className="h-4 w-4 text-emerald-500" /> Preferred time
                     </p>
                     <div className="grid grid-cols-4 gap-2">
                       {TIME_SLOTS.map((time) => (
@@ -408,7 +405,7 @@ export function SmartBookingModal({
                 className="space-y-4"
               >
                 <div className="text-center mb-4">
-                  <h2 className="text-xl font-bold text-gray-900">Review your booking</h2>
+                  <h2 className="text-xl font-bold text-gray-900">Review your request</h2>
                 </div>
                 
                 <div className="p-4 rounded-xl bg-gray-50 border border-gray-100 space-y-3">
@@ -450,12 +447,12 @@ export function SmartBookingModal({
                   {isSubmitting ? (
                     <>
                       <Loader2 className="h-4 w-4 mr-2 animate-spin" />
-                      Booking...
+                      Sending...
                     </>
                   ) : (
                     <>
                       <CheckCircle className="h-4 w-4 mr-2" />
-                      Confirm Booking
+                      Send Request
                     </>
                   )}
                 </Button>
@@ -478,9 +475,9 @@ export function SmartBookingModal({
                 >
                   <CheckCircle className="h-10 w-10 text-emerald-600" />
                 </motion.div>
-                <h2 className="text-2xl font-bold text-gray-900 mb-2">Booking Confirmed!</h2>
+                <h2 className="text-2xl font-bold text-gray-900 mb-2">Request Sent</h2>
                 <p className="text-gray-500 mb-6">
-                  You'll receive a confirmation at {data.patientPhone}
+                  This is not yet a confirmed appointment. The clinic will contact you to confirm.
                 </p>
                 
                 <div className="p-4 rounded-xl bg-gray-50 border border-gray-100 text-left mb-6">

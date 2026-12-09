@@ -97,7 +97,7 @@ const FEATURE_NAMES: Record<string, string> = {
   dedicated_manager: 'Dedicated Account Manager',
   api_access: 'API Access',
   custom_branding: 'Custom Branding',
-  phone_support: '24/7 Phone Support',
+  phone_support: 'Phone Support',
 };
 
 export function PlanSelectionModal({
@@ -184,7 +184,7 @@ export function PlanSelectionModal({
           <div className="mt-4 inline-flex items-center gap-2 px-4 py-2 rounded-full bg-gradient-to-r from-red-500/10 to-orange-500/10 border border-red-500/30 mx-auto">
             <Percent className="h-4 w-4 text-red-500" />
             <span className="text-sm font-bold text-red-600">
-              🎉 50% OFF All Plans - Limited Time!
+              🎉 50% OFF All Plans
             </span>
           </div>
         </DialogHeader>

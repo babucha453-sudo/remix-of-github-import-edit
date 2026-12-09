@@ -233,7 +233,7 @@ export default function Auth() {
             Appoint Panda
           </CardTitle>
           <CardDescription>
-            Sign in to manage your dental practice or find the best dentists
+            Sign in to manage your dental practice or find a dentist
           </CardDescription>
         </CardHeader>
         <CardContent>

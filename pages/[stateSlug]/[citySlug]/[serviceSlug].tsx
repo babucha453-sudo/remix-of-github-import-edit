@@ -4,6 +4,7 @@ import { dehydrate, HydrationBoundary, QueryClient } from "@tanstack/react-query
 import ServiceLocationPage from "@/pages/ServiceLocationPage";
 import InsuranceLocationPage from "@/pages/InsuranceLocationPage";
 import { createClient } from '@supabase/supabase-js';
+import { fetchSeoPageContent } from '@/hooks/useSeoPageContent';
 
 type Props = {
   dehydratedState: DehydratedState;
@@ -41,81 +42,8 @@ const HARDCODED_STATES: Record<string, any> = {
   'nj': { id: 'nj', name: 'New Jersey', slug: 'nj', abbreviation: 'NJ' },
 };
 
-// Hardcoded insurance providers
-const HARDCODED_INSURANCES = [
-  'aetna', 'delta-dental', 'cigna', 'metlife', 'unitedhealthcare', 
-  'humana', 'guardian', 'anthem', 'blue-cross-blue-shield', 'principal',
-  'sunlife', 'metlife-dental', 'united-concordia', 'delta-dental-premium',
-  'aetna-dental', 'cigna-dental', 'guardian-dental', 'humana-dental'
-];
-
-export const getStaticPaths: GetStaticPaths = async () => {
-  const supabase = createClient(supabaseUrl, supabaseKey);
-  
-  try {
-    // Get services
-    const { data: services } = await supabase
-      .from('treatments')
-      .select('slug')
-      .eq('is_active', true)
-      .limit(100);
-    
-    const serviceSlugs = (services || []).map((s: any) => s.slug);
-    
-    // Get insurances  
-    const { data: insurances } = await supabase
-      .from('insurances')
-      .select('slug')
-      .eq('is_active', true)
-      .limit(50);
-    const insuranceSlugs = (insurances || []).map((i: any) => `${i.slug}-dentists`);
-    
-    // Generate paths for all state/city/service combinations
-    const paths: { params: { stateSlug: string; citySlug: string; serviceSlug: string } }[] = [];
-    
-    for (const [state, cities] of Object.entries(HARDCODED_CITIES)) {
-      // Service pages
-      for (const city of cities) {
-        for (const service of (serviceSlugs.length > 0 ? serviceSlugs : HARDCODED_SERVICES).slice(0, 15)) {
-          paths.push({
-            params: { stateSlug: state, citySlug: city, serviceSlug: service }
-          });
-        }
-        // Insurance pages for this city
-        for (const insurance of (insuranceSlugs.length > 0 ? insuranceSlugs : HARDCODED_INSURANCES.map(i => `${i}-dentists`))) {
-          paths.push({
-            params: { stateSlug: state, citySlug: city, serviceSlug: insurance }
-          });
-        }
-      }
-    }
-    
-    return { paths, fallback: 'blocking' };
-  } catch (error) {
-    console.error('[ISR] Error fetching service paths:', error);
-    // Fallback
-    const paths: { params: { stateSlug: string; citySlug: string; serviceSlug: string } }[] = [];
-    
-    for (const [state, cities] of Object.entries(HARDCODED_CITIES)) {
-      for (const city of cities) {
-        // Service pages
-        for (const service of HARDCODED_SERVICES) {
-          paths.push({
-            params: { stateSlug: state, citySlug: city, serviceSlug: service }
-          });
-        }
-        // Insurance pages
-        for (const insurance of HARDCODED_INSURANCES.map(i => `${i}-dentists`)) {
-          paths.push({
-            params: { stateSlug: state, citySlug: city, serviceSlug: insurance }
-          });
-        }
-      }
-    }
-    
-    return { paths, fallback: 'blocking' };
-  }
-};
+// Thousands of city and treatment combinations: build each on its first visit, then cache it.
+export const getStaticPaths: GetStaticPaths = async () => ({ paths: [], fallback: 'blocking' });
 
 export const getStaticProps: GetStaticProps<Props> = async ({ params }) => {
   const stateSlug = params?.stateSlug as string;
@@ -239,6 +167,12 @@ export const getStaticProps: GetStaticProps<Props> = async ({ params }) => {
       queryFn: () => serviceData,
     });
     
+    const seoSlug = `${stateSlug}/${citySlug}/${serviceSlug}`;
+    await queryClient.prefetchQuery({
+      queryKey: ['seo-page-content', seoSlug],
+      queryFn: () => fetchSeoPageContent(seoSlug, supabase),
+    });
+
     return {
       props: {
         dehydratedState: dehydrate(queryClient),

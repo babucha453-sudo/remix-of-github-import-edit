@@ -153,8 +153,8 @@ export default function DentalCostCalculator() {
   return (
     <PageLayout>
       <SEOHead
-        title={seoContent?.meta_title || "Dental Cost Calculator | Real Dentist Prices | AppointPanda"}
-        description={seoContent?.meta_description || "Get real cost estimates from verified dentists. Compare prices for dental implants, crowns, cleanings and more in your city."}
+        title={seoContent?.meta_title || "Dental Cost Calculator | AppointPanda"}
+        description={seoContent?.meta_description || "Estimate costs for implants, crowns, cleanings, and more from price information in AppointPanda listings. Confirm fees with the office."}
         canonical="/tools/dental-cost-calculator/"
       />
 
@@ -166,7 +166,7 @@ export default function DentalCostCalculator() {
           </div>
           <h1 className="text-4xl font-bold mb-4">Dental Cost Calculator</h1>
           <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-            Get real cost estimates from verified dentists on our platform. Prices are submitted directly by dental offices.
+            Estimates based on price information in AppointPanda listings. Confirm fees with the dental office.
           </p>
         </div>
 
@@ -178,7 +178,7 @@ export default function DentalCostCalculator() {
                 <DollarSign className="h-5 w-5" />
                 Calculate Your Cost
               </CardTitle>
-              <CardDescription>Select a treatment and location to see real prices from dentists</CardDescription>
+              <CardDescription>Select a treatment and location to see listed prices</CardDescription>
             </CardHeader>
             <CardContent className="space-y-6">
               {/* Treatment */}
@@ -365,9 +365,9 @@ export default function DentalCostCalculator() {
             <CardHeader>
               <CardTitle className="flex items-center gap-2">
                 <Star className="h-5 w-5" />
-                Top-Rated Dentists for {selectedTreatment?.name}
+                Dentists Offering {selectedTreatment?.name}
               </CardTitle>
-              <CardDescription>Verified dentists offering this treatment{selectedState ? ` in ${selectedState.name}` : ''}</CardDescription>
+              <CardDescription>Listings with pricing for this treatment{selectedState ? ` in ${selectedState.name}` : ''}</CardDescription>
             </CardHeader>
             <CardContent>
               <Table>
@@ -420,7 +420,7 @@ export default function DentalCostCalculator() {
             <div>
               <h3 className="font-semibold mb-2">Where does this pricing data come from?</h3>
               <p className="text-muted-foreground">
-                All prices are submitted directly by verified dental offices on our platform. They reflect real pricing offered to patients.
+                Estimates are calculated from price information in AppointPanda listings. They are not quotes and may be out of date.
               </p>
             </div>
             <div>

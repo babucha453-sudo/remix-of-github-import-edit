@@ -5,7 +5,7 @@
  * to optimize loading of critical resources.
  */
 
-import { Helmet } from 'react-helmet-async';
+import Head from 'next/head';
 
 interface ResourceHintsProps {
   /** URLs to preload (critical resources for current page) */
@@ -37,7 +37,7 @@ export const ResourceHints = ({
   dnsPrefetchDomains = [],
 }: ResourceHintsProps) => {
   return (
-    <Helmet>
+    <Head>
       {/* Preconnect to critical domains */}
       {preconnectDomains.map((domain) => (
         <link
@@ -73,7 +73,7 @@ export const ResourceHints = ({
       {prefetchUrls.map((url) => (
         <link key={`prefetch-${url}`} rel="prefetch" href={url} />
       ))}
-    </Helmet>
+    </Head>
   );
 };
 

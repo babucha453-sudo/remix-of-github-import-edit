@@ -40,11 +40,12 @@ export function useProfiles(filters: ProfileFilters = {}) {
 
       // If we have a city filter, get clinic IDs in that city first
       if (filters.cityId) {
-        const { data: cityClinics } = await supabase
+        const { data: cityClinics, error: cityError } = await supabase
           .from('clinics')
           .select('id')
           .eq('city_id', filters.cityId)
           .eq('is_active', true);
+        if (cityError) throw cityError;
         
         eligibleClinicIds = new Set((cityClinics || []).map(c => c.id));
         
@@ -127,7 +128,8 @@ export function useProfiles(filters: ProfileFilters = {}) {
         dentistQuery = dentistQuery.limit(filters.limit);
       }
 
-      const { data: dentists } = await dentistQuery;
+      const { data: dentists, error: dentistError } = await dentistQuery;
+      if (dentistError) throw dentistError;
 
       const clinicsWithDentists = new Set<string>();
 
@@ -191,7 +193,8 @@ export function useProfiles(filters: ProfileFilters = {}) {
         clinicQuery = clinicQuery.eq('area_id', filters.areaId);
       }
 
-      const { data: clinics } = await clinicQuery;
+      const { data: clinics, error: clinicError } = await clinicQuery;
+      if (clinicError) throw clinicError;
 
       if (clinics) {
         for (const c of clinics) {

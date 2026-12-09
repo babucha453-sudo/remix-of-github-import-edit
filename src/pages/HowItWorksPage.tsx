@@ -14,11 +14,9 @@ import {
   Sparkles,
   Building2,
   TrendingUp,
-  Zap,
   Shield,
   Phone,
-  Users,
-  Award
+  Users
 } from "lucide-react";
 
 const HowItWorksPage = () => {
@@ -29,7 +27,7 @@ const HowItWorksPage = () => {
       step: 1,
       icon: Search,
       title: "Search",
-      description: "Enter your location and the type of dental service you need. Browse through verified dental professionals in your area.",
+      description: "Enter your location and the type of dental service you need. Browse dental practices in your area.",
       color: "from-primary/20 to-teal/10"
     },
     {
@@ -66,7 +64,7 @@ const HowItWorksPage = () => {
       step: 2,
       icon: Shield,
       title: "Get Verified",
-      description: "Complete our verification process to earn the verified badge and boost your visibility in search results."
+      description: "Complete our verification process to earn the verified badge on your profile."
     },
     {
       step: 3,
@@ -83,19 +81,19 @@ const HowItWorksPage = () => {
   ];
 
   const patientBenefits = [
-    "Access to verified dental professionals",
-    "Real patient reviews and ratings",
+    "Browse dentists by location",
+    "Ratings shown where available",
     "Easy online appointment requests",
-    "Compare clinics and prices",
+    "Compare clinics side by side",
     "Find specialists for any treatment",
     "100% free to use"
   ];
 
   const dentistBenefits = [
     "Free basic listing",
-    "Reach thousands of patients",
+    "Receive appointment requests",
     "Verified badge for trust",
-    "Higher search visibility",
+    "A public practice profile",
     "Manage reviews and reputation",
     "Analytics and insights"
   ];
@@ -134,26 +132,16 @@ const HowItWorksPage = () => {
               Whether you're a patient looking for dental care or a dentist wanting to grow your practice, we make it easy.
             </p>
 
-            <div className="flex flex-wrap justify-center gap-6 text-sm">
-              <div className="flex items-center gap-2">
-                <div className="w-8 h-8 rounded-lg bg-primary/20 flex items-center justify-center">
-                  <Users className="h-4 w-4 text-primary" />
+            {!!counts?.clinics && (
+              <div className="flex flex-wrap justify-center gap-6 text-sm">
+                <div className="flex items-center gap-2">
+                  <div className="w-8 h-8 rounded-lg bg-primary/20 flex items-center justify-center">
+                    <Users className="h-4 w-4 text-primary" />
+                  </div>
+                  <span>{counts.clinics.toLocaleString()} Practices</span>
                 </div>
-                <span>{counts?.clinics?.toLocaleString() || "6,600+"}+ Practices</span>
               </div>
-              <div className="flex items-center gap-2">
-                <div className="w-8 h-8 rounded-lg bg-gold/20 flex items-center justify-center">
-                  <Award className="h-4 w-4 text-gold" />
-                </div>
-                <span>Verified Professionals</span>
-              </div>
-              <div className="flex items-center gap-2">
-                <div className="w-8 h-8 rounded-lg bg-coral/20 flex items-center justify-center">
-                  <Zap className="h-4 w-4 text-coral" />
-                </div>
-                <span>60s Booking</span>
-              </div>
-            </div>
+            )}
           </div>
         </div>
       </section>
@@ -282,7 +270,7 @@ const HowItWorksPage = () => {
             Ready to get started?
           </h2>
           <p className="text-primary-foreground/80 mb-8 max-w-xl mx-auto">
-            Join thousands of patients and dentists already using AppointPanda.
+            Find a dentist or add your practice to the directory.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <Button asChild size="lg" variant="secondary" className="rounded-2xl font-bold">

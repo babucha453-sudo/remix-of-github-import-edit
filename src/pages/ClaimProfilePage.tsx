@@ -427,7 +427,7 @@ const ClaimProfilePage = () => {
 
   const benefits = [
     { icon: BadgeCheck, title: "Verified Badge", description: "Stand out with a verified badge on your profile" },
-    { icon: TrendingUp, title: "Higher Ranking", description: "Verified profiles rank higher in search results" },
+    { icon: TrendingUp, title: "Accurate Listing", description: "Keep your practice details current for patients" },
     { icon: Star, title: "Collect Reviews", description: "Get patient reviews and build your reputation" },
     { icon: Shield, title: "Control Your Info", description: "Update your profile, services, and photos" },
   ];
@@ -1134,25 +1134,6 @@ const ClaimProfilePage = () => {
                     </div>
                   </div>
                 ))}
-              </div>
-
-              {/* Trust Section */}
-              <div className="mt-5 p-4 rounded-xl bg-muted/50">
-                <h3 className="font-bold text-sm mb-3">Trusted by 500+ Clinics</h3>
-                <div className="grid grid-cols-3 gap-2 text-center">
-                  <div>
-                    <p className="font-display text-xl font-bold text-primary">500+</p>
-                    <p className="text-[10px] text-muted-foreground">Clinics</p>
-                  </div>
-                  <div>
-                    <p className="font-display text-xl font-bold text-primary">50K+</p>
-                    <p className="text-[10px] text-muted-foreground">Patients</p>
-                  </div>
-                  <div>
-                    <p className="font-display text-xl font-bold text-primary">4.9</p>
-                    <p className="text-[10px] text-muted-foreground">Rating</p>
-                  </div>
-                </div>
               </div>
             </div>
           </div>

@@ -1,4 +1,4 @@
-import { Sparkles, Percent, Clock } from 'lucide-react';
+import { Sparkles, Percent } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
 import { cn } from '@/lib/utils';
 
@@ -30,7 +30,7 @@ export function PromotionBanner({ variant = 'banner', className, show = true }: 
       )}>
         <Sparkles className="h-4 w-4 text-red-500" />
         <span className="text-sm font-bold text-red-600">
-          Limited Time: 50% OFF All Plans!
+          50% OFF All Plans
         </span>
       </div>
     );
@@ -52,18 +52,11 @@ export function PromotionBanner({ variant = 'banner', className, show = true }: 
                 <h3 className="font-display font-bold text-lg">
                   🎉 50% OFF Launch Promotion
                 </h3>
-                <Badge className="bg-red-500 text-white border-0 animate-pulse">
-                  Limited Time
-                </Badge>
               </div>
               <p className="text-muted-foreground text-sm">
                 Get started at half price! All monthly plans discounted for new subscribers.
               </p>
             </div>
-          </div>
-          <div className="flex items-center gap-2 text-sm text-muted-foreground">
-            <Clock className="h-4 w-4" />
-            <span>Offer ends soon</span>
           </div>
         </div>
       </div>

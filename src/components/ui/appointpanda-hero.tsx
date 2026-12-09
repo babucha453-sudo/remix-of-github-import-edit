@@ -3,10 +3,9 @@ import { motion, useReducedMotion } from "framer-motion";
 import { Link, useNavigate } from "react-router-dom";
 import { useQuery } from "@tanstack/react-query";
 import {
-  Search, MapPin, Shield, Star, BadgeCheck,
+  Search, MapPin, Shield,
   CreditCard, DollarSign, ChevronDown, Sparkles,
-  Clock, ArrowRight, Stethoscope, Building2,
-  Phone, Calendar, CheckCircle2
+  Stethoscope, Calendar
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { supabase } from "@/integrations/supabase/client";
@@ -25,29 +24,6 @@ const BUDGET_RANGES = [
   { label: "$ (Affordable)", value: "low" },
   { label: "$$ (Moderate)", value: "medium" },
   { label: "$$$ (Premium)", value: "high" },
-];
-
-const FEATURED_DENTISTS = [
-  {
-    name: "Bright Smile Dental",
-    rating: 4.9,
-    reviews: 128,
-    location: "Los Angeles, CA",
-    priceRange: "$$",
-    insurance: ["Aetna", "Cigna", "Delta Dental"],
-    available: "Today",
-    image: "https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&q=80&w=200&h=200",
-  },
-  {
-    name: "Elite Dental Care",
-    rating: 4.8,
-    reviews: 94,
-    location: "San Francisco, CA",
-    priceRange: "$$$",
-    insurance: ["MetLife", "Delta Dental", "Guardian"],
-    available: "Tomorrow",
-    image: "https://images.unsplash.com/photo-1598256989800-fe5f95da9787?auto=format&fit=crop&q=80&w=200&h=200",
-  },
 ];
 
 export function AppointPandaHero() {
@@ -139,7 +115,7 @@ export function AppointPandaHero() {
           <motion.div {...fadeUp(0)} className="flex justify-center mb-6">
             <div className="inline-flex items-center gap-2 bg-teal-500/15 border border-teal-500/25 rounded-full px-4 py-1.5">
               <Sparkles className="h-3.5 w-3.5 text-teal-400" />
-              <span className="text-sm font-medium text-teal-100">Find trusted dentists near you</span>
+              <span className="text-sm font-medium text-teal-100">Find dentists near you</span>
             </div>
           </motion.div>
 
@@ -153,7 +129,7 @@ export function AppointPandaHero() {
 
           {/* Subtext */}
           <motion.p {...fadeUp(0.2)} className="text-base md:text-lg text-slate-400 text-center mb-10 max-w-2xl mx-auto leading-relaxed">
-            Search dentists by location, treatment, insurance, and price range. Compare verified profiles and request appointments with confidence.
+            Search dentists by location, treatment, insurance, and price range. Compare profiles and request appointments online.
           </motion.p>
 
           {/* Search Bar */}
@@ -284,12 +260,11 @@ export function AppointPandaHero() {
           </motion.div>
 
           {/* Trust Indicators */}
-          <motion.div {...fadeUp(0.4)} className="flex flex-wrap justify-center gap-x-6 gap-y-2 mb-12">
+          <motion.div {...fadeUp(0.4)} className="flex flex-wrap justify-center gap-x-6 gap-y-2">
             {[
-              { icon: BadgeCheck, text: "Verified profiles" },
               { icon: Shield, text: "Insurance-aware" },
               { icon: DollarSign, text: "Price range filters" },
-              { icon: Calendar, text: "Online booking" },
+              { icon: Calendar, text: "Online appointment requests" },
             ].map((item) => (
               <div key={item.text} className="flex items-center gap-1.5 text-xs text-slate-500">
                 <item.icon className="h-3.5 w-3.5 text-teal-500" />
@@ -298,70 +273,6 @@ export function AppointPandaHero() {
             ))}
           </motion.div>
 
-          {/* Visual Cards */}
-          <motion.div {...fadeUp(0.5)} className="grid md:grid-cols-2 gap-4 max-w-2xl mx-auto">
-            {FEATURED_DENTISTS.map((dentist) => (
-              <div key={dentist.name} className="group bg-white/5 backdrop-blur-sm border border-white/10 rounded-xl p-4 hover:bg-white/10 hover:border-teal-500/30 transition-all duration-300">
-                <div className="flex gap-4">
-                  <div className="w-16 h-16 rounded-xl overflow-hidden shrink-0 bg-slate-700">
-                    <img src={dentist.image} alt={dentist.name} className="w-full h-full object-cover" loading="lazy" />
-                  </div>
-                  <div className="min-w-0 flex-1">
-                    <div className="flex items-start justify-between gap-2">
-                      <div>
-                        <h3 className="font-semibold text-white text-sm">{dentist.name}</h3>
-                        <div className="flex items-center gap-1 mt-0.5">
-                          <Star className="h-3 w-3 text-amber-400 fill-amber-400" />
-                          <span className="text-amber-400 text-xs font-medium">{dentist.rating}</span>
-                          <span className="text-slate-500 text-xs">({dentist.reviews} reviews)</span>
-                        </div>
-                      </div>
-                      <div className="text-right shrink-0">
-                        <div className="text-white/80 text-xs font-medium">{dentist.priceRange}</div>
-                        <div className="flex items-center gap-1 text-emerald-400 text-xs mt-0.5">
-                          <Clock className="h-3 w-3" />
-                          {dentist.available}
-                        </div>
-                      </div>
-                    </div>
-                    <div className="flex items-center gap-1 text-slate-400 text-xs mt-1">
-                      <MapPin className="h-3 w-3" />
-                      {dentist.location}
-                    </div>
-                    <div className="flex flex-wrap gap-1.5 mt-2">
-                      {dentist.insurance.slice(0, 2).map((ins) => (
-                        <span key={ins} className="inline-flex items-center gap-1 bg-teal-500/10 text-teal-300 text-[10px] px-2 py-0.5 rounded-full border border-teal-500/20">
-                          <CheckCircle2 className="h-2.5 w-2.5" />
-                          {ins}
-                        </span>
-                      ))}
-                      {dentist.insurance.length > 2 && (
-                        <span className="text-[10px] text-slate-500">+{dentist.insurance.length - 2}</span>
-                      )}
-                    </div>
-                  </div>
-                </div>
-              </div>
-            ))}
-          </motion.div>
-
-          {/* Stats */}
-          <motion.div {...fadeUp(0.6)} className="mt-10">
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-3 max-w-3xl mx-auto">
-              {[
-                { value: "6,600+", label: "Verified Dentists", icon: Building2 },
-                { value: "500+", label: "Cities", icon: MapPin },
-                { value: "4.9★", label: "Average Rating", icon: Star },
-                { value: "60s", label: "Book Time", icon: Clock },
-              ].map((stat, i) => (
-                <div key={i} className="bg-white/5 backdrop-blur-sm border border-white/10 rounded-xl p-4 text-center group hover:bg-white/[0.07] transition-colors">
-                  <stat.icon className="h-5 w-5 mx-auto text-teal-400 mb-1.5" />
-                  <div className="text-lg md:text-xl font-bold text-white">{stat.value}</div>
-                  <div className="text-[11px] text-slate-400 font-medium">{stat.label}</div>
-                </div>
-              ))}
-            </div>
-          </motion.div>
         </div>
       </div>
 

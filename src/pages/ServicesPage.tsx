@@ -9,7 +9,7 @@ import { Badge } from "@/components/ui/badge";
 import { Skeleton } from "@/components/ui/skeleton";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 import { SEOHead } from "@/components/seo/SEOHead";
-import { ArrowRight, Sparkles, Shield, Clock, Building2 } from "lucide-react";
+import { ArrowRight, Sparkles, Building2 } from "lucide-react";
 import { useRealCounts } from "@/hooks/useRealCounts";
 import { useSeoPageContent } from "@/hooks/useSeoPageContent";
 
@@ -52,7 +52,7 @@ const ServicesPage = () => {
     <PageLayout>
       <SEOHead
         title={seoContent?.meta_title || "Dental Services - All Treatments"}
-        description={seoContent?.meta_description || "Explore our comprehensive range of dental treatments. Find teeth whitening, veneers, dental implants, Invisalign, and more from verified specialists across the United States."}
+        description={seoContent?.meta_description || "Explore our comprehensive range of dental treatments. Teeth whitening, veneers, implants, Invisalign, and more."}
         canonical="/services/"
         keywords={['dental services', 'dental treatments', 'teeth whitening', 'dental implants', 'Invisalign', 'cosmetic dentistry']}
       />
@@ -71,7 +71,7 @@ const ServicesPage = () => {
           <div className="max-w-4xl mx-auto text-center">
             <Badge variant="secondary" className="rounded-full px-4 py-2 text-sm font-bold mb-6 bg-primary/10 text-primary border-primary/20">
               <Sparkles className="h-4 w-4 mr-2" />
-              Verified Specialists
+              Dental Treatments
             </Badge>
             
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-foreground tracking-tight mb-4">
@@ -80,25 +80,21 @@ const ServicesPage = () => {
             </h1>
             
             <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-8">
-              Explore our comprehensive range of dental treatments. Find the right service for your needs and connect with verified specialists across the United States.
+              Explore our comprehensive range of dental treatments. Find the right service for your needs and browse dental practices across the United States.
             </p>
 
             <div className="flex flex-wrap justify-center gap-4">
-              <div className="flex items-center gap-2 bg-card/80 backdrop-blur-sm border border-border rounded-2xl px-5 py-3">
-                <span className="font-bold">{allTreatments.length}+ Treatments</span>
-              </div>
-              <div className="flex items-center gap-2 bg-card/80 backdrop-blur-sm border border-border rounded-2xl px-5 py-3">
-                <Building2 className="h-5 w-5 text-primary" />
-                <span className="font-bold">{realCounts?.clinics?.toLocaleString() || '6,000'}+ Clinics</span>
-              </div>
-              <div className="flex items-center gap-2 bg-card/80 backdrop-blur-sm border border-border rounded-2xl px-5 py-3">
-                <Shield className="h-5 w-5 text-primary" />
-                <span className="font-bold">Top Specialists</span>
-              </div>
-              <div className="flex items-center gap-2 bg-card/80 backdrop-blur-sm border border-border rounded-2xl px-5 py-3">
-                <Clock className="h-5 w-5 text-primary" />
-                <span className="font-bold">Book in 60s</span>
-              </div>
+              {allTreatments.length > 0 && (
+                <div className="flex items-center gap-2 bg-card/80 backdrop-blur-sm border border-border rounded-2xl px-5 py-3">
+                  <span className="font-bold">{allTreatments.length} Treatments</span>
+                </div>
+              )}
+              {!!realCounts?.clinics && (
+                <div className="flex items-center gap-2 bg-card/80 backdrop-blur-sm border border-border rounded-2xl px-5 py-3">
+                  <Building2 className="h-5 w-5 text-primary" />
+                  <span className="font-bold">{realCounts.clinics.toLocaleString()} Clinics</span>
+                </div>
+              )}
             </div>
           </div>
         </div>

@@ -29,10 +29,6 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion";
 import {
-  Users,
-  Shield,
-  Clock,
-  Star,
   Stethoscope
 } from "lucide-react";
 
@@ -145,36 +141,31 @@ const ServiceLocationPage = () => {
     ? seoContent.faqs
     : seoContent?.content ? parseFaqFromContent(seoContent.content) : [];
 
-  const profileCountDisplay = profiles?.length || 0;
-  const pageTitle = seoContent?.meta_title || `Best ${treatmentName} in ${locationDisplay} — Compare ${profileCountDisplay}+ Dentists | AppointPanda`;
-  const pageDescription = seoContent?.meta_description || `Find the best ${treatmentName.toLowerCase()} specialists in ${locationDisplay}. Compare ${profileCountDisplay}+ verified clinics, read reviews, and book online today.`;
+  const pageTitle = seoContent?.meta_title || `${treatmentName} in ${locationDisplay} | AppointPanda`;
+  const pageDescription = seoContent?.meta_description || `Browse dental practices for ${treatmentName.toLowerCase()} in ${locationDisplay}. View profiles and request an appointment online.`;
   const pageH1 = seoContent?.h1 || `${treatmentName} in ${locationDisplay}`;
 
   const cityName = locationName;
   const faqs = seoFaqs.length > 0 ? seoFaqs.map(f => ({ q: f.question, a: f.answer })) : [
     {
       q: `Where can I find ${treatmentName} specialists in ${cityName}?`,
-      a: `Finding qualified ${treatmentName.toLowerCase()} specialists in ${cityName} is easy with our verified directory. We feature ${profiles?.length || 0}+ dental professionals offering ${treatmentName.toLowerCase()} services across the ${cityName} area. Each provider is licensed and many have completed our additional verification process. Browse profiles, compare experience, read patient reviews, and book appointments directly online through our secure booking system.`,
+      a: `Browse the dental practices listed for ${cityName} on AppointPanda, and confirm with the office that it provides ${treatmentName.toLowerCase()} before booking.`,
     },
     {
       q: `How much does ${treatmentName} cost in ${cityName}?`,
-      a: `${treatmentName} costs in ${cityName} vary significantly based on the complexity of your case, the dentist's experience, and the specific materials or technology used. On average, basic ${treatmentName.toLowerCase()} procedures start around $500, while more complex cases can range from $2,000 to $15,000 or more. Many dental offices in ${cityName} offer payment plans, and we recommend scheduling a consultation to get an accurate quote tailored to your specific needs.`,
-    },
-    {
-      q: `Are the ${treatmentName} dentists in ${cityName} verified?`,
-      a: `All dentists on our AppointPanda platform in ${cityName} are licensed dental professionals who have passed basic credential verification. Many profiles display a "Verified" badge, which indicates they have completed our additional verification process including license confirmation, business verification, and identity verification. We continuously monitor credentials and encourage patients to share their experiences through verified reviews.`,
+      a: `Costs depend on your case, the materials used, the practice, and your insurance. Schedule a consultation and ask for a written estimate.`,
     },
     {
       q: `How do I book a ${treatmentName} appointment in ${cityName}?`,
-      a: `Booking a ${treatmentName.toLowerCase()} appointment in ${cityName} is simple with AppointPanda. Browse our directory of verified providers, read patient reviews, compare ratings and experience, then click "Book Now" on any profile. You'll see available time slots directly from the clinic's schedule, select your preferred date and time, and complete your booking online. The clinic will send a confirmation email with all the details including preparation instructions.`,
+      a: `Open a practice profile and send an appointment request, or call the office. The practice confirms the date and time with you.`,
     },
     {
       q: `What should I look for when choosing a ${treatmentName} dentist in ${cityName}?`,
-      a: `When selecting a ${treatmentName.toLowerCase()} provider in ${cityName}, consider several important factors: years of experience and specialized training, patient reviews and overall ratings, before-and-after photos of their work, the technology and materials they use, their communication style and consultation approach, accepted insurance plans and payment options, and office location and hours. Our directory makes it easy to compare these factors across multiple providers in ${cityName}.`,
+      a: `When selecting a ${treatmentName.toLowerCase()} provider in ${cityName}, consider several important factors: years of experience and specialized training, patient reviews and overall ratings, before-and-after photos of their work, the technology and materials they use, their communication style and consultation approach, accepted insurance plans and payment options, and office location and hours.`,
     },
     {
       q: `Does insurance cover ${treatmentName} in ${cityName}?`,
-      a: `Dental insurance coverage for ${treatmentName.toLowerCase()} in ${cityName} depends on your specific plan and the medical necessity of the procedure. Preventive ${treatmentName.toLowerCase()} is often covered at 100%, while major procedures may be covered at 50-80%. Many insurance plans have annual maximums and deductibles. We recommend checking with your insurance provider about specific coverage for ${treatmentName} procedures, and our directory shows which clinics accept various insurance plans.`,
+      a: `Coverage for ${treatmentName.toLowerCase()} depends on your plan and whether the procedure is considered medically necessary. Plans often have deductibles and annual maximums. Check with your insurer before treatment.`,
     },
     {
       q: `How long does ${treatmentName} take in ${cityName}?`,
@@ -186,7 +177,7 @@ const ServiceLocationPage = () => {
     },
     {
       q: `Are there specialists for ${treatmentName} in ${cityName}, ${stateAbbr}?`,
-      a: `Yes, ${cityName}, ${stateAbbr} has several dental specialists who focus specifically on ${treatmentName.toLowerCase()} procedures. These may include endodontists for root-related treatments, periodontists for gum and bone procedures, oral surgeons for surgical extractions, and prosthodontists for complex restorative work. General dentists in ${cityName} also perform many ${treatmentName.toLowerCase()} procedures. Our directory allows you to filter by specialty and specific services.`,
+      a: `Depending on the procedure, treatment may be provided by a general dentist or a specialist such as an endodontist, periodontist, oral surgeon, or prosthodontist. Ask the practice who would treat you.`,
     },
     {
       q: `What questions should I ask during my ${treatmentName} consultation in ${cityName}?`,
@@ -198,11 +189,12 @@ const ServiceLocationPage = () => {
     },
     {
       q: `What happens if I need to cancel or reschedule my ${treatmentName} appointment in ${cityName}?`,
-      a: `If you need to cancel or reschedule your ${treatmentName.toLowerCase()} appointment in ${cityName}, contact the dental office as soon as possible—ideally 24-48 hours in advance. Most ${cityName} dental practices have cancellation policies and may charge a fee for last-minute cancellations or no-shows. When rescheduling, ask about available alternative times that work with your schedule. Our online booking system also allows you to manage your appointments easily through the confirmation email or your patient portal.`,
+      a: `If you need to cancel or reschedule your ${treatmentName.toLowerCase()} appointment in ${cityName}, contact the dental office as soon as possible—ideally 24-48 hours in advance. Most ${cityName} dental practices have cancellation policies and may charge a fee for last-minute cancellations or no-shows. When rescheduling, ask about available alternative times that work with your schedule.`,
     },
   ];
 
-  const shouldNoIndex = !profilesLoading && (!profiles || profiles.length < MIN_PROFILE_COUNT);
+  // Only noindex once listings have actually loaded (never during server render)
+  const shouldNoIndex = profiles !== undefined && profiles.length < MIN_PROFILE_COUNT;
 
   const nearbyLocations = (nearbyCities || [])
     .filter(c => c.slug !== citySlug)
@@ -217,7 +209,7 @@ const ServiceLocationPage = () => {
         title={pageTitle}
         description={pageDescription}
         canonical={`/${stateSlug}/${citySlug}/${service}/`}
-        keywords={[`${treatmentName} ${locationName}`, `${treatmentName} specialist`, `best ${treatmentName} clinic`]}
+        keywords={[`${treatmentName} ${locationName}`, `${treatmentName} specialist`, `${treatmentName} clinic`]}
         noindex={shouldNoIndex}
       />
       {/* Synchronous JSON-LD structured data for SEO */}
@@ -247,7 +239,7 @@ const ServiceLocationPage = () => {
           {
             type: 'itemList',
             name: `${treatmentName} Providers in ${locationName}`,
-            description: `Top-rated ${treatmentName.toLowerCase()} specialists in ${locationName}`,
+            description: `Dental practices for ${treatmentName.toLowerCase()} in ${locationName}`,
             items: (profiles || []).slice(0, 10).map((p, i) => ({
               name: p.name,
               url: `/clinic/${p.slug}/`,
@@ -276,7 +268,7 @@ const ServiceLocationPage = () => {
             <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }}>
               <Badge variant="secondary" className="rounded-full px-4 py-1.5 text-xs md:text-sm font-bold mb-4 bg-primary/10 text-primary border-primary/20">
                 <Stethoscope className="h-3 w-3 md:h-4 md:w-4 mr-1.5" />
-                Licensed Specialists
+                Dental Directory
               </Badge>
             </motion.div>
 
@@ -303,7 +295,7 @@ const ServiceLocationPage = () => {
               transition={{ delay: 0.2 }}
               className="text-sm md:text-base lg:text-lg text-muted-foreground max-w-2xl mx-auto mb-5 px-2"
             >
-              Find and book appointments with top-rated {treatmentName.toLowerCase()} specialists in {locationName}.
+              Browse dental practices in {locationName} and request an appointment for {treatmentName.toLowerCase()}.
             </motion.p>
 
             <motion.div
@@ -315,26 +307,6 @@ const ServiceLocationPage = () => {
               <SearchBox variant="hero" stateSlug={stateSlug} defaultCity={`${citySlug}|${stateSlug}`} defaultTreatment={service} />
             </motion.div>
 
-            {/* Stats */}
-            <motion.div
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              transition={{ delay: 0.4 }}
-              className="flex flex-wrap justify-center gap-2"
-            >
-              <div className="flex items-center gap-1.5 bg-card/80 backdrop-blur-sm border border-border rounded-xl px-3 py-2 shadow-sm">
-                <Users className="h-4 w-4 text-primary" />
-                <span className="font-bold text-sm">{profiles?.length || 0}+ Specialists</span>
-              </div>
-              <div className="flex items-center gap-1.5 bg-card/80 backdrop-blur-sm border border-border rounded-xl px-3 py-2 shadow-sm">
-                <Star className="h-4 w-4 text-gold fill-gold" />
-                <span className="font-bold text-sm">4.8 Avg. Rating</span>
-              </div>
-              <div className="flex items-center gap-1.5 bg-card/80 backdrop-blur-sm border border-border rounded-xl px-3 py-2 shadow-sm">
-                <Clock className="h-4 w-4 text-primary" />
-                <span className="font-bold text-sm">Book in 60s</span>
-              </div>
-            </motion.div>
           </div>
         </div>
       </section>
@@ -342,7 +314,7 @@ const ServiceLocationPage = () => {
       {/* Page Intro Section - CMS Content */}
       <PageIntroSection
         title={parsedContent?.sections?.[0]?.heading || `${treatmentName} Services in ${locationName}`}
-        content={(seoContent as any)?.page_intro || parsedContent?.intro || parsedContent?.sections?.[0]?.content || `Find the best ${treatmentName.toLowerCase()} specialists in ${locationDisplay}. Our directory features verified dental professionals with proven expertise in ${treatmentName.toLowerCase()} procedures.`}
+        content={(seoContent as any)?.page_intro || parsedContent?.intro || parsedContent?.sections?.[0]?.content || `Browse dental practices in ${locationDisplay} and confirm with the office that it provides ${treatmentName.toLowerCase()}.`}
         isLoading={isSeoContentPending}
       />
 
@@ -353,7 +325,7 @@ const ServiceLocationPage = () => {
             {/* Dentist List Frame */}
             <DentistListFrame
               profiles={profiles || []}
-              isLoading={profilesLoading}
+              isLoading={profilesLoading || profiles === undefined}
               locationName={locationName}
               emptyMessage={`We're still adding ${treatmentName.toLowerCase()} specialists in ${locationName}.`}
               maxHeight={700}
@@ -408,7 +380,7 @@ const ServiceLocationPage = () => {
           <div className="mb-6 p-5 bg-emerald-50 border border-emerald-200 rounded-xl">
             <h3 className="font-bold text-slate-800 mb-2">Quick Answer</h3>
             <p className="text-slate-600 text-sm leading-relaxed">
-              Finding {treatmentName} specialists in {cityName} is easy with our verified directory. Browse qualified providers, compare experience and ratings, read patient reviews, and book appointments directly online. Our network includes general dentists and specialists offering {treatmentName} services in the {cityName} area.
+              Browse dental practices listed for {cityName}, confirm that they provide {treatmentName.toLowerCase()}, and request an appointment online or by phone.
             </p>
           </div>
         </div>

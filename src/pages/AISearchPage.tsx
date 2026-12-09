@@ -1,7 +1,7 @@
 import { useState, useEffect, useRef } from "react";
 import { useSearchParams } from "react-router-dom";
 import { 
-  Search, Sparkles, MapPin, DollarSign, Star, Shield, Clock, 
+  Search, Sparkles, MapPin, DollarSign, Star, Clock, 
   ArrowRight, Loader2, Building2, CheckCircle, Navigation, MessageCircle, Send
 } from "lucide-react";
 import { LazyImage } from "@/components/common/LazyImage";
@@ -182,8 +182,8 @@ const AISearchPage = () => {
     <div className="min-h-screen bg-background flex flex-col">
       <SEOHead
         title="Smart Dental Search | Find Dentists by Budget & Location | AppointPanda"
-        description="Tell us what you need, your budget, and location. Our AI finds the perfect dentist match instantly."
-        canonical="/search/"
+        description="Describe what you need, your budget, and location to search dentists on AppointPanda, then request an appointment online."
+        noindex
         keywords={["budget dental search", "affordable dentist", "find dentist near me", "dental care finder"]}
       />
       <StructuredData
@@ -214,26 +214,25 @@ const AISearchPage = () => {
               Just Tell Us What You Need
             </h1>
             <p className="text-sm md:text-base text-white/60 max-w-xl mx-auto">
-              Describe your dental needs naturally — we'll find the perfect match.
+              Describe your dental needs naturally — we'll show matching listings.
             </p>
             
             {/* Stats - Compact on mobile */}
             <div className="flex justify-center gap-3 md:gap-4 mt-4 md:mt-6">
-              <div className="flex items-center gap-1.5 bg-white/10 rounded-lg px-2.5 py-1.5 md:px-3 md:py-2">
-                <Building2 className="h-3.5 w-3.5 md:h-4 md:w-4 text-primary" />
-                <span className="text-white font-bold text-xs md:text-sm">{realCounts?.clinics?.toLocaleString() || 0}+</span>
-                <span className="text-white/60 text-xs hidden md:inline">Clinics</span>
-              </div>
-              <div className="flex items-center gap-1.5 bg-white/10 rounded-lg px-2.5 py-1.5 md:px-3 md:py-2">
-                <MapPin className="h-3.5 w-3.5 md:h-4 md:w-4 text-primary" />
-                <span className="text-white font-bold text-xs md:text-sm">{realCounts?.cities?.toLocaleString() || 0}+</span>
-                <span className="text-white/60 text-xs hidden md:inline">Cities</span>
-              </div>
-              <div className="flex items-center gap-1.5 bg-white/10 rounded-lg px-2.5 py-1.5 md:px-3 md:py-2">
-                <Shield className="h-3.5 w-3.5 md:h-4 md:w-4 text-primary" />
-                <span className="text-white font-bold text-xs md:text-sm">100%</span>
-                <span className="text-white/60 text-xs hidden md:inline">Verified</span>
-              </div>
+              {!!realCounts?.clinics && (
+                <div className="flex items-center gap-1.5 bg-white/10 rounded-lg px-2.5 py-1.5 md:px-3 md:py-2">
+                  <Building2 className="h-3.5 w-3.5 md:h-4 md:w-4 text-primary" />
+                  <span className="text-white font-bold text-xs md:text-sm">{realCounts.clinics.toLocaleString()}</span>
+                  <span className="text-white/60 text-xs hidden md:inline">Clinics</span>
+                </div>
+              )}
+              {!!realCounts?.cities && (
+                <div className="flex items-center gap-1.5 bg-white/10 rounded-lg px-2.5 py-1.5 md:px-3 md:py-2">
+                  <MapPin className="h-3.5 w-3.5 md:h-4 md:w-4 text-primary" />
+                  <span className="text-white font-bold text-xs md:text-sm">{realCounts.cities.toLocaleString()}</span>
+                  <span className="text-white/60 text-xs hidden md:inline">Cities</span>
+                </div>
+              )}
             </div>
           </div>
         </div>

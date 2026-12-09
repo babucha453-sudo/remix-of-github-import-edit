@@ -1,4 +1,4 @@
-import { Helmet } from 'react-helmet-async';
+import Head from 'next/head';
 import { useSchemaSettings } from '@/hooks/useSchemaSettings';
 import { withTrailingSlash } from '@/lib/url/withTrailingSlash';
 
@@ -106,7 +106,7 @@ const generateOrganizationSchema = (settings?: {
     name: 'AppointPanda',
     url: BASE_URL,
     logo: `${BASE_URL}/logo.png`,
-    description: 'Find and book appointments with top-rated dental professionals across the United States.',
+    description: 'Find dentists in California, Massachusetts, Connecticut and New Jersey and request an appointment.',
   };
 
   const schema: Record<string, any> = {
@@ -177,16 +177,6 @@ const generateLocalBusinessSchema = (props: LocalBusinessSchemaProps) => ({
         longitude: props.geo.lng,
       }
     : undefined,
-  aggregateRating:
-    props.rating && props.reviewCount && props.reviewCount > 0
-      ? {
-          '@type': 'AggregateRating',
-          ratingValue: props.rating,
-          reviewCount: props.reviewCount,
-          bestRating: 5,
-          worstRating: 1,
-        }
-      : undefined,
   openingHoursSpecification: props.openingHours?.map((h) => ({
     '@type': 'OpeningHoursSpecification',
     dayOfWeek: h.day,
@@ -330,9 +320,12 @@ export const StructuredData = (props: StructuredDataProps) => {
   }
 
   return (
-    <Helmet>
-      <script type="application/ld+json">{JSON.stringify(schema)}</script>
-    </Helmet>
+    <Head>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, '\\u003c') }}
+      />
+    </Head>
   );
 };
 
