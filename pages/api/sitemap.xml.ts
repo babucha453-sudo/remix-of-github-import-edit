@@ -78,10 +78,6 @@ async function entries(type: string, page: number): Promise<Entry[] | null> {
       const rows = unwrap<any[]>(await db.from('treatments').select('slug, updated_at').eq('is_active', true));
       return rows.map((r) => ({ path: `/services/${r.slug}`, lastmod: r.updated_at }));
     }
-    case 'insurance': {
-      const rows = unwrap<any[]>(await db.from('insurances').select('slug').eq('is_active', true));
-      return rows.map((r) => ({ path: `/insurance/${r.slug}` }));
-    }
     case 'blog': {
       const rows = unwrap<any[]>(
         await db.from('blog_posts').select('slug, updated_at').eq('status', 'published').range(0, PAGE_SIZE - 1),
@@ -118,7 +114,7 @@ async function clinicCount(): Promise<number> {
 
 async function index(): Promise<string[]> {
   const clinicPages = Math.max(1, Math.ceil((await clinicCount()) / PAGE_SIZE));
-  const children = ['static', 'states', 'cities', 'services', 'insurance', 'blog'].map((t) => `type=${t}`);
+  const children = ['static', 'states', 'cities', 'services', 'blog'].map((t) => `type=${t}`);
   for (let page = 1; page <= clinicPages; page++) children.push(`type=clinics&page=${page}`);
   return children.map((query) => urlTag('sitemap', `${BASE_URL}/api/sitemap.xml?${query}`));
 }

@@ -187,6 +187,7 @@ const InsuranceDetailPage = ({ insuranceSlug: insuranceSlugProp }: InsuranceDeta
   return (
     <PageLayout>
       <SEOHead
+        noindex
         title={`${insurance.name} Dental Insurance | AppointPanda`}
         description={`Browse dental clinics and confirm that they accept ${insurance.name}. View profiles and request an appointment online.`}
         canonical={buildInsuranceUrl(insurance.slug)}

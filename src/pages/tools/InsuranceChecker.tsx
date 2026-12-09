@@ -125,7 +125,8 @@ export default function InsuranceChecker() {
     <PageLayout>
       <SEOHead
         title={seoContent?.meta_title || "Dental Insurance Checker | AppointPanda"}
-        description={seoContent?.meta_description || "Find dental offices listed as accepting your insurance. Confirm network status and coverage with your insurer before booking."}
+        noindex
+        description={seoContent?.meta_description || "Find dental offices to ask about your insurance. Confirm network status and coverage with your insurer before booking."}
         canonical="/tools/insurance-checker/"
       />
 
@@ -137,7 +138,7 @@ export default function InsuranceChecker() {
           </div>
           <h1 className="text-4xl font-bold mb-4">Insurance Coverage Checker</h1>
           <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-            Find dentists who accept your insurance. Confirm network status with your insurer before booking.
+            Our insurance information is not confirmed. Call the office and your insurer before booking.
           </p>
         </div>
 
@@ -228,7 +229,7 @@ export default function InsuranceChecker() {
                   <div className="text-center p-6 bg-primary/5 rounded-lg">
                     <CheckCircle className="h-8 w-8 text-primary mx-auto mb-2" />
                     <p className="text-sm text-muted-foreground mb-1">
-                      {selectedInsurance?.name} Accepted By
+                      Offices to ask about {selectedInsurance?.name}
                     </p>
                     <p className="text-4xl font-bold text-primary">{matchingClinics.count}</p>
                     <p className="text-sm text-muted-foreground">dental offices on our platform</p>
@@ -263,7 +264,7 @@ export default function InsuranceChecker() {
             <CardHeader>
               <CardTitle className="flex items-center gap-2">
                 <MapPin className="h-5 w-5" />
-                Dentists Accepting {selectedInsurance?.name}
+                Offices to ask about {selectedInsurance?.name}
               </CardTitle>
               <CardDescription>
                 {selectedTreatment ? `Offering ${selectedTreatment.name} • ` : ''}
@@ -327,7 +328,7 @@ export default function InsuranceChecker() {
             <div>
               <h3 className="font-semibold mb-2">How do I know if a dentist accepts my insurance?</h3>
               <p className="text-muted-foreground">
-                Select your provider above to see offices listed as accepting it. Always confirm with your insurer and the office.
+                Ask your insurer for its provider list, then call the office to confirm. Our insurance information is not confirmed.
               </p>
             </div>
             <div>

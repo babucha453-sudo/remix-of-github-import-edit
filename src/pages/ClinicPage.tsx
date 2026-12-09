@@ -49,6 +49,7 @@ import {
 import { AIMatchBadge } from "@/components/ai";
 import { formatDistanceToNow } from "date-fns";
 import { cn } from "@/lib/utils";
+import { ownDescription } from '@/lib/ownDescription';
 
 const ClinicPage = () => {
   const { clinicSlug } = useParams();
@@ -266,7 +267,7 @@ const ClinicPage = () => {
     <PageLayout>
       <SEOHead
         title={seoContent?.meta_title || `${clinic.name}, ${clinic.city?.name || 'United States'} | AppointPanda`}
-        description={seoContent?.meta_description || clinic.description || `${clinic.name} is a dental clinic in ${clinic.city?.name || 'the United States'}. View services and contact details, and request an appointment online.`}
+        description={seoContent?.meta_description || ownDescription(clinic.description) || `${clinic.name} is a dental clinic in ${clinic.city?.name || 'the United States'}. View services and contact details, and request an appointment online.`}
         canonical={`/clinic/${clinic.slug}/`}
         keywords={[clinic.name, `dental clinic ${clinic.city?.name}`, `dentist ${clinic.city?.state?.abbreviation || 'US'}`]}
       />
@@ -285,7 +286,7 @@ const ClinicPage = () => {
           {
             type: 'localBusiness',
             name: clinic.name,
-            description: clinic.description || `Professional dental clinic in ${clinic.city?.name || 'United States'}`,
+            description: ownDescription(clinic.description) || `Professional dental clinic in ${clinic.city?.name || 'United States'}`,
             address: clinic.address || '',
             city: clinic.city?.name || '',
             state: clinic.city?.state?.abbreviation || '',
@@ -602,7 +603,7 @@ const ClinicPage = () => {
                     </div>
                   ) : (
                     <p className="text-muted-foreground leading-relaxed text-sm md:text-base break-words">
-                      {clinic.description || `${clinic.name} is a dental clinic in ${clinic.area?.name || clinic.city?.name || 'the United States'}.${isClaimed ? '' : ' More details will be available once the clinic claims their profile.'}`}
+                      {ownDescription(clinic.description) || `${clinic.name} is a dental clinic in ${clinic.area?.name || clinic.city?.name || 'the United States'}.${isClaimed ? '' : ' More details will be available once the clinic claims their profile.'}`}
                     </p>
                   )}
 

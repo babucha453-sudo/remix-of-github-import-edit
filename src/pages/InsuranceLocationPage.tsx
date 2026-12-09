@@ -263,6 +263,7 @@ const InsuranceLocationPage = ({ initialState, initialCity }: InsuranceLocationP
   return (
     <PageLayout>
       <SEOHead
+        noindex
         title={pageTitle}
         description={pageDescription}
         canonical={`/${stateSlug}/${citySlug}/${extractedInsuranceSlug}-dentists/`}

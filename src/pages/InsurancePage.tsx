@@ -31,21 +31,6 @@ const InsurancePage = () => {
     },
   });
 
-  const { data: clinicCounts } = useQuery({
-    queryKey: ["insurance-clinic-counts"],
-    queryFn: async () => {
-      const { data } = await supabase
-        .from("clinic_insurances")
-        .select("insurance_id");
-      
-      const counts: Record<string, number> = {};
-      (data || []).forEach((item) => {
-        counts[item.insurance_id] = (counts[item.insurance_id] || 0) + 1;
-      });
-      return counts;
-    },
-  });
-
   const popularProviders = [
     "Delta Dental", "Cigna", "Aetna", "MetLife", 
     "UnitedHealthcare", "Humana", "Guardian", "Anthem", 
@@ -129,7 +114,7 @@ const InsurancePage = () => {
                 </h3>
                 <div className="flex items-center gap-1 text-xs text-muted-foreground mt-1">
                   <Building2 className="h-3 w-3" />
-                  <span>{clinicCounts?.[insurance.id] ? `${clinicCounts[insurance.id]} clinics` : 'View clinics'}</span>
+                  <span>View clinics</span>
                 </div>
               </Link>
             ))}

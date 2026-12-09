@@ -18,6 +18,7 @@ import { DentistFinderFilters, useFinderFilters, FinderFilters } from "./Dentist
 import { FilterPanel, FilterState } from "./FilterPanel";
 import { DentistFinderCard, DentistFinderProfile } from "./DentistFinderCard";
 import { DentistFinderMap, DentistMapMarker } from "./DentistFinderMap";
+import { ownDescription } from '@/lib/ownDescription';
 
 interface DentistFinderLayoutProps {
   title?: string;
@@ -89,7 +90,7 @@ export function DentistFinderLayout({
       slug: clinic.slug,
       type: 'clinic',
       specialty: 'Dental Clinic',
-      description: clinic.description || undefined,
+      description: ownDescription(clinic.description) || undefined,
       location: clinic.city ? `${clinic.city.name}, ${clinic.state?.abbreviation || ''}` : clinic.state?.name || '',
       address: clinic.address || undefined,
       phone: clinic.phone || undefined,
