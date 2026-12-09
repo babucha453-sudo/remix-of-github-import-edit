@@ -1,3 +1,4 @@
+import { isDentalListing } from '@/dir/listing';
 import type { GetStaticPaths, GetStaticProps } from 'next';
 import Link from 'next/link';
 import { SEOHead } from '@/components/seo/SEOHead';
@@ -33,7 +34,7 @@ export const getStaticProps: GetStaticProps<BookingProps> = async ({ params }) =
     getHoursFor([id]),
     db('treatments?select=id,slug,name&is_active=eq.true&order=display_order'),
   ]);
-  if (!clinic) return { notFound: true, revalidate: 3600 };
+  if (!clinic || !isDentalListing(clinic.name)) return { notFound: true, revalidate: 3600 };
   return {
     props: {
       clinic: { id: clinic.id, name: clinic.name.trim(), slug: clinic.slug, address: clinic.address ?? null, phone: clinic.phone ?? null, claimed: clinic.claim_status === 'claimed' },

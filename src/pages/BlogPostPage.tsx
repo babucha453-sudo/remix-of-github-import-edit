@@ -428,16 +428,19 @@ const BlogPostPage = ({ initialPost, initialRelatedPosts }: BlogPostPageProps) =
     return parseSpecialBlocks(content);
   };
 
+  // A doctor byline is only shown for a person who can be checked. "Dr. Allen V" cannot yet.
+  const author = /^dr\.?\s+allen\s+v\b/i.test(post.author_name ?? '') ? 'AppointPanda editorial team' : post.author_name || 'AppointPanda editorial team';
+
   return (
     <PageLayout>
       <SEOHead
-        title={post.seo_title || post.title}
+        title={(post.seo_title || post.title).replace(/\s*[–—:|-]\s*(Expert Guide|Dentist[- ]Recommended)\s*$/i, '')}
         noindex={isRankingList(post.title)}
         description={post.seo_description || post.excerpt || `Read "${post.title}" on AppointPanda's dental health blog.`}
         canonical={`/blog/${post.slug}/`}
         ogType="article"
         ogImage={post.featured_image_url || undefined}
-        author={post.author_name || 'AppointPanda Team'}
+        author={author}
         publishedAt={post.published_at || undefined}
         modifiedAt={post.updated_at || undefined}
         keywords={post.tags || ['dental health', 'oral care']}
@@ -450,7 +453,7 @@ const BlogPostPage = ({ initialPost, initialRelatedPosts }: BlogPostPageProps) =
         url={`/blog/${post.slug}/`}
         datePublished={post.published_at || ''}
         dateModified={post.updated_at || post.published_at || ''}
-        author={post.author_name || 'AppointPanda Team'}
+        author={author}
       />
       <StructuredData
         type="breadcrumb"
@@ -493,7 +496,7 @@ const BlogPostPage = ({ initialPost, initialRelatedPosts }: BlogPostPageProps) =
                     <User className="h-6 w-6 text-primary" />
                   </div>
                   <div>
-                    <p className="font-bold">{post.author_name || "AppointPanda Team"}</p>
+                    <p className="font-bold">{author}</p>
                     <p className="text-sm text-muted-foreground">Author</p>
                   </div>
                 </div>
@@ -593,7 +596,7 @@ const BlogPostPage = ({ initialPost, initialRelatedPosts }: BlogPostPageProps) =
               </div>
 
               {/* Author Bio */}
-              {post.author_name && (
+              {author && (
                 <div className="mt-8 pt-8 border-t border-slate-200">
                   <div className="bg-slate-50 rounded-xl p-6 flex items-start gap-4">
                     <div className="h-12 w-12 bg-emerald-100 rounded-full flex items-center justify-center flex-shrink-0">
@@ -601,7 +604,7 @@ const BlogPostPage = ({ initialPost, initialRelatedPosts }: BlogPostPageProps) =
                     </div>
                     <div>
                       <h4 className="font-bold text-slate-900 mb-1">
-                        {post.author_name || 'AppointPanda Editorial Team'}
+                        {author}
                       </h4>
                       <p className="text-sm text-slate-600 mb-2">
                         General information, not a diagnosis. Ask a dentist about your own teeth.

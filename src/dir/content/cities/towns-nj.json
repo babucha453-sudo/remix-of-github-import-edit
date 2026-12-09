@@ -23,6 +23,16 @@
   "areas": [],
   "around": "Route 168 (Black Horse Pike) and Route 42 are the key roads, with the Atlantic City Expressway nearby. Drivers should expect slowdowns on 42 at commuting times."
  },
+ "bridgewater": {
+  "county": "Somerset County",
+  "intro": "Bridgewater is a large, spread-out Somerset County township that wraps around Somerville and Raritan, climbing into the Watchung ridges on its northern side. It has no single downtown, so check which section an office is in; the Route 22 corridor and the hillside streets of Martinsville can feel like separate places.",
+  "areas": [
+   "Martinsville",
+   "Finderne",
+   "Bradley Gardens"
+  ],
+  "around": "U.S. 22, U.S. 202, U.S. 206 and Interstate 287 serve the township. NJ Transit's Raritan Valley Line stops at Bridgewater station, though most local trips are made by car."
+ },
  "butler": {
   "county": "Morris County",
   "intro": "Butler is a small hillside borough on the Pequannock River, where Morris County meets Passaic County. Its traditional Main Street serves people from Kinnelon, Bloomingdale and Riverdale too, giving the little downtown a wider pull than its size suggests.",
@@ -61,7 +71,7 @@
  },
  "clementon": {
   "county": "Camden County",
-  "intro": "Clementon is a small borough around a lake and a long-running amusement park, though its mailing name stretches into several neighboring towns. Anyone searching by \"Clementon\" should check each office's actual location, which may be in Gloucester Township, Pine Hill or Lindenwold.",
+  "intro": "Clementon is a small borough around a lake that was long home to an amusement park, though its mailing name stretches into several neighboring towns. Anyone searching by \"Clementon\" should check each office's actual location, which may be in Gloucester Township, Pine Hill or Lindenwold.",
   "areas": [],
   "around": "Blackwood-Clementon Road and nearby U.S. 30 carry local traffic. Lindenwold's PATCO and Atlantic City Line station is a short trip away for rail riders."
  },
@@ -111,9 +121,17 @@
   "areas": [],
   "around": "Route 10 is the main corridor, with Interstate 280 and Interstate 287 not far off. Rail is not available in town, so lot parking is the norm."
  },
+ "east-windsor": {
+  "county": "Mercer County",
+  "intro": "New Jersey's East Windsor is a Mercer County township that surrounds the small borough of Hightstown. Much of its housing is in developments such as Twin Rivers, with farmland and open space toward the edges, so a Hightstown mailing address can refer to either municipality.",
+  "areas": [
+   "Twin Rivers"
+  ],
+  "around": "Route 33, Route 133, U.S. 130 and the New Jersey Turnpike run through or beside the township. Rail riders usually drive to Princeton Junction on the Northeast Corridor."
+ },
  "eatontown": {
   "county": "Monmouth County",
-  "intro": "Eatontown is a Monmouth County shopping and highway hub bordering the former Fort Monmouth, which is being redeveloped. People from surrounding shore towns pass through routinely, which can make an office here a handy stop between other errands.",
+  "intro": "Eatontown is a Monmouth County shopping and highway hub taking in part of the former Fort Monmouth, which is being redeveloped. People from surrounding shore towns pass through routinely, which can make an office here a handy stop between other errands.",
   "areas": [],
   "around": "Routes 35 and 36 intersect in town, and the Garden State Parkway is minutes away. Expect heavy traffic near the shopping area on weekends and holidays."
  },
@@ -141,6 +159,12 @@
   "areas": [],
   "around": "Route 4 begins nearby, with Interstate 80 and the Garden State Parkway skirting the borough. NJ Transit buses travel Broadway and Market Street."
  },
+ "englewood-cliffs": {
+  "county": "Bergen County",
+  "intro": "Englewood Cliffs is a small Bergen County borough on top of the Palisades, just north of Fort Lee and above the Hudson River. Homes fill most of it, while corporate offices line Sylvan Avenue. Neighboring Englewood is a separate city, which is worth noting when comparing addresses.",
+  "areas": [],
+  "around": "Sylvan Avenue (U.S. 9W), Palisade Avenue and the Palisades Interstate Parkway are the main roads, with the George Washington Bridge a short way south. Public transit is by bus."
+ },
  "englishtown": {
   "county": "Monmouth County",
   "intro": "Englishtown itself is a very small borough, while its postal name also reaches into much of surrounding Manalapan. The area is recognized for the long-running flea market and auction, and patients should check whether an office is in the borough or beyond.",
@@ -157,11 +181,23 @@
   ],
   "around": "Interstate 295 and Route 31 are the main roads. SEPTA trains stop at West Trenton toward Philadelphia, and NJ Transit buses connect with Trenton."
  },
+ "fairfield": {
+  "county": "Essex County",
+  "intro": "This Fairfield is the township in the northwestern corner of Essex County, bordered in part by the Passaic River. Warehouses, offices and stores occupy a broad band near the highways, with residential streets set apart from them, so an address on Route 46 may be a drive even from within town.",
+  "areas": [],
+  "around": "Interstate 80 and U.S. 46 cross the township. Bus service is limited, there is no train station in town, and driving is the usual way to get around."
+ },
  "fanwood": {
   "county": "Union County",
   "intro": "Fanwood is a small, tree-filled borough surrounded largely by Scotch Plains, with a Victorian station building as its emblem. Because the two communities blend together, many Fanwood households treat offices in Scotch Plains or Westfield as local too.",
   "areas": [],
   "around": "Fanwood station is on the Raritan Valley Line. South and North Martine avenues and Route 28 nearby handle drivers, with commuter parking set apart from shop spaces."
+ },
+ "flemington": {
+  "county": "Hunterdon County",
+  "intro": "Flemington is the county seat of Hunterdon County, a compact borough with a historic Main Street and courthouse. Raritan Township surrounds it, and many places with a Flemington address are actually out along the highways or in the township rather than within walking distance of the borough center.",
+  "areas": [],
+  "around": "Route 12, Route 31 and U.S. 202 meet in and around the borough, often at traffic circles. There is no commuter rail station, so plan on driving or check county bus options."
  },
  "florham-park": {
   "county": "Morris County",
@@ -174,6 +210,24 @@
   "intro": "Fords is a compact neighborhood-style section of Woodbridge Township, built around New Brunswick Avenue. Older houses and small storefronts give it a local feel, and neighboring Edison, Metuchen and Perth Amboy are close enough to widen the choice.",
   "areas": [],
   "around": "U.S. 9, Route 440, the Parkway and the Turnpike all pass nearby. NJ Transit buses use local avenues, while trains are caught in surrounding towns."
+ },
+ "franklin-lakes": {
+  "county": "Bergen County",
+  "intro": "Franklin Lakes is a low-density residential borough in northwestern Bergen County, with large wooded lots and several small lakes. Shopping is gathered in a few spots rather than along a long main street, and residents also look to neighboring Wyckoff, Oakland and Mahwah for everyday errands.",
+  "areas": [],
+  "around": "Route 208 and Interstate 287 give highway access, with Franklin Avenue as a main local road. The borough has no train station, so a car is the practical choice."
+ },
+ "franklin-park": {
+  "county": "Somerset County",
+  "intro": "Franklin Park is a section of Franklin Township in Somerset County, at the township's southern end along Route 27. Townhouse and apartment developments sit beside shopping centers, and the South Brunswick line is just across the highway, so nearby offices may carry a different town name.",
+  "areas": [],
+  "around": "Route 27 is the main road, linking north to New Brunswick and south toward Princeton. There is no train station here; Northeast Corridor trains stop in New Brunswick."
+ },
+ "freehold": {
+  "county": "Monmouth County",
+  "intro": "Freehold covers two municipalities: Freehold Borough, the Monmouth County seat with a walkable Main Street and courthouses, and the much larger Freehold Township around it. An office listed simply as Freehold could be downtown or beside one of the highway shopping areas, so look at the street address.",
+  "areas": [],
+  "around": "U.S. 9, Route 33 and Route 79 are the main roads. NJ Transit buses connect Freehold with New York and other Monmouth towns; there is no passenger rail."
  },
  "galloway": {
   "county": "Atlantic County",
@@ -191,7 +245,7 @@
   "county": "Union County",
   "intro": "Garwood is one of Union County's smallest boroughs, a tight grid between Westfield and Cranford. Its storefronts on North and South avenues are within walking distance for many residents, and the neighboring downtowns are only a short hop away.",
   "areas": [],
-  "around": "Route 28 passes through along the Raritan Valley tracks. Train service at Garwood is limited, so riders often use Westfield or Cranford stations instead."
+  "around": "Route 28 passes through along the Raritan Valley tracks. Weekday train service at Garwood is limited, so riders often use Westfield or Cranford stations instead."
  },
  "glen-ridge": {
   "county": "Essex County",
@@ -203,7 +257,19 @@
   "county": "Bergen County",
   "intro": "Glen Rock takes its name from a huge glacial boulder that still sits at a local intersection. The borough is mainly single-family homes with a small downtown on Rock Road, and many families also use neighboring Ridgewood or Fair Lawn.",
   "areas": [],
-  "around": "Route 208 runs along the western side. Two NJ Transit stations, Main Line and Boro Hall, serve the borough, each on a different rail line."
+  "around": "Route 208 runs along the western side. NJ Transit stops at Glen Rock-Main Line on the Main Line and Glen Rock-Boro Hall on the Bergen County Line."
+ },
+ "gloucester-city": {
+  "county": "Camden County",
+  "intro": "Gloucester City is a small, densely built city on the Delaware River just south of Camden, distinct from Gloucester Township and Gloucester County. Rowhouses and detached homes follow a tight street grid, and Broadway serves as the main commercial street, so many errands are short ones.",
+  "areas": [],
+  "around": "Interstates 76 and 676 and U.S. 130 are close at hand, with the Walt Whitman Bridge to Philadelphia nearby. NJ Transit buses run toward Camden and Philadelphia."
+ },
+ "hackettstown": {
+  "county": "Warren County",
+  "intro": "Hackettstown is a Warren County town on the Musconetcong River, near the Morris County line, with a traditional Main Street and Centenary University close to the center. It acts as a hub for surrounding rural townships, so people often come in from a fair distance for appointments and shopping.",
+  "areas": [],
+  "around": "U.S. 46, Route 57 and Route 182 serve the town. Hackettstown station is the western end of NJ Transit's rail service through Morris County, with limited trains."
  },
  "haddonfield": {
   "county": "Camden County",
@@ -235,11 +301,27 @@
   "areas": [],
   "around": "Hawthorne station on the Main Line offers trains toward Hoboken via Secaucus. Route 208 is close, and local buses link with Paterson."
  },
+ "hazlet": {
+  "county": "Monmouth County",
+  "intro": "Hazlet is a suburban township in northern Monmouth County, near the Raritan Bayshore. Residential streets of mostly single-family homes sit between two commercial highways, and the neighboring towns of Holmdel, Keyport and Keansburg are only minutes away if you want to widen a search beyond township lines.",
+  "areas": [],
+  "around": "Route 35, Route 36 and the Garden State Parkway are the main routes. NJ Transit's North Jersey Coast Line stops at Hazlet station, and buses serve the highway corridors."
+ },
  "highland-park": {
   "county": "Middlesex County",
   "intro": "Highland Park faces New Brunswick across the Raritan River and has a walkable main street on Raritan Avenue. Rutgers affiliates and longtime families live side by side in this small borough, where many errands are done without a car.",
   "areas": [],
   "around": "Route 27 crosses the river into New Brunswick, whose Northeast Corridor station is nearby. Street parking along Raritan Avenue turns over quickly, so check posted limits."
+ },
+ "hillsborough": {
+  "county": "Somerset County",
+  "intro": "Hillsborough is one of Somerset County's larger townships by area, running from the Raritan River area south into farmland and the Sourland Mountain. Development clusters around U.S. 206, while villages such as Neshanic and South Branch sit out on quieter roads, which affects how long a trip across town takes.",
+  "areas": [
+   "Flagtown",
+   "Neshanic",
+   "South Branch"
+  ],
+  "around": "U.S. 206, including its bypass, and Amwell Road carry much of the traffic. The township has no passenger rail station, so expect to drive."
  },
  "ho-ho-kus": {
   "county": "Bergen County",
@@ -269,6 +351,15 @@
   "areas": [],
   "around": "Metropark station serves the Northeast Corridor and Amtrak, with large garages. Route 27 and the Garden State Parkway are close; Oak Tree Road parking is busy on weekends."
  },
+ "jackson": {
+  "county": "Ocean County",
+  "intro": "Jackson is a very large township in northern Ocean County, known to many for the Six Flags Great Adventure park. Subdivisions are separated by long stretches of pine woods and open land, so two addresses in Jackson can be a considerable drive apart. Compare street addresses, not just the township name.",
+  "areas": [
+   "Cassville",
+   "Jackson Mills"
+  ],
+  "around": "Interstate 195 crosses the north, and county routes 526, 527, 528 and 571 link local sections. A car is needed for most trips."
+ },
  "jackson-township": {
   "county": "Ocean County",
   "intro": "Jackson is an expansive Ocean County township widely known for the Six Flags Great Adventure park. Beyond the attraction lie Pinelands forest and many newer neighborhoods, spread far enough apart that travel time deserves a look before choosing an office.",
@@ -278,6 +369,12 @@
    "Whitesville"
   ],
   "around": "Interstate 195 and county roads such as 526, 527 and 571 cross the township. Park traffic can be heavy in season, and driving is the only practical option for most."
+ },
+ "kendall-park": {
+  "county": "Middlesex County",
+  "intro": "Kendall Park is a section of South Brunswick Township in Middlesex County, not a town of its own. It is mainly a residential neighborhood lying between Route 27 and U.S. 1, with small shopping plazas on the main roads. Businesses nearby may list South Brunswick, Monmouth Junction or Franklin Park instead.",
+  "areas": [],
+  "around": "Route 27 runs along one side and U.S. 1 along the other. Buses use the Route 27 corridor, while trains require a trip to a Northeast Corridor station."
  },
  "lawrence-township": {
   "county": "Mercer County",
@@ -295,6 +392,12 @@
   "areas": [],
   "around": "Newman Springs Road (County Route 520) is the main route, next to a Garden State Parkway exit. Parking is generally at the office, as walking distances are long."
  },
+ "lindenwold": {
+  "county": "Camden County",
+  "intro": "Lindenwold is a compact Camden County borough with a large share of apartment communities alongside single-family streets. It is best known locally for its rail station, which makes places elsewhere along the line reachable without a car, and it borders Stratford, Clementon and Voorhees, so a nearby office may list one of those.",
+  "areas": [],
+  "around": "The White Horse Pike (U.S. 30) is the main road. Lindenwold is the eastern end of the PATCO line to Philadelphia and also has NJ Transit Atlantic City Line trains."
+ },
  "linwood": {
   "county": "Atlantic County",
   "intro": "Linwood is a small, residential mainland city near the bays, between Northfield and Somers Point. New Road holds most of its businesses, and a popular bike path gives residents a quieter way to get a sense of the town.",
@@ -303,9 +406,21 @@
  },
  "livingston": {
   "county": "Essex County",
-  "intro": "Livingston is a western Essex County suburb of residential neighborhoods, with the Livingston Mall and several office parks. Commercial activity spreads along Mount Pleasant and Livingston avenues, so there is no single downtown that every resident passes through.",
+  "intro": "Livingston is a western Essex County suburb of residential neighborhoods, with several office parks and a Livingston Mall site facing redevelopment. Commercial activity spreads along Mount Pleasant and Livingston avenues, so there is no single downtown that every resident passes through.",
   "areas": [],
   "around": "Route 10, Interstate 280 and Eisenhower Parkway handle much of the traffic. Rail stations are in neighboring towns, while NJ Transit buses serve main avenues."
+ },
+ "manahawkin": {
+  "county": "Ocean County",
+  "intro": "Manahawkin is a section of Stafford Township in southern Ocean County and the mainland gateway to Long Beach Island. Stores and offices concentrate near Route 72 and Route 9, serving a wide area that includes island residents, and summer visitors add noticeably to the traffic.",
+  "areas": [],
+  "around": "Route 72, U.S. 9 and the Garden State Parkway meet here. Allow extra time on summer weekends, and expect to drive since local bus service is limited."
+ },
+ "manalapan": {
+  "county": "Monmouth County",
+  "intro": "Manalapan is a western Monmouth County township of residential developments, farm fields and part of Monmouth Battlefield State Park, with the borough of Englishtown set inside it. Shopping and offices are strongest along Route 9, and mail for township homes may carry an Englishtown or Freehold address.",
+  "areas": [],
+  "around": "U.S. 9 and Route 33 are the principal roads. NJ Transit buses to New York run along Route 9, but getting around the township generally takes a car."
  },
  "manasquan": {
   "county": "Monmouth County",
@@ -353,6 +468,14 @@
   "areas": [],
   "around": "Routes 4 and 17 and Interstate 80 are all close. NJ Transit buses connect toward Hackensack, and note that Paramus shopping traffic affects nearby roads on Saturdays."
  },
+ "medford": {
+  "county": "Burlington County",
+  "intro": "Medford is a Burlington County township on the edge of the Pinelands, with an older village center along Main Street and wooded, lake-dotted neighborhoods farther out. The borough of Medford Lakes is a separate municipality surrounded by it, which can cause confusion when reading addresses.",
+  "areas": [
+   "Medford Village"
+  ],
+  "around": "Route 70 crosses the township and County Route 541 runs through the village. There is no rail service, so most people drive."
+ },
  "mercerville": {
   "county": "Mercer County",
   "intro": "Mercerville is one of the communities that make up Hamilton Township near Trenton. Its familiar reference point is the Five Points junction, and the surrounding area is mainly modest houses with shops and offices along the roads that meet there.",
@@ -392,6 +515,12 @@
   "intro": "Millville is a Cumberland County city with a glassmaking heritage, the Maurice River at its center and Union Lake to the north. The arts district along High Street is a recognisable part of town, while highway shopping lies farther out.",
   "areas": [],
   "around": "Route 55, Route 47 and Route 49 are the main roads. NJ Transit buses link with Vineland and beyond, though most patients travel by car."
+ },
+ "montvale": {
+  "county": "Bergen County",
+  "intro": "Montvale sits at the northern edge of Bergen County, against the New York state line. It combines quiet residential streets with corporate office parks near the Parkway and a small center around Kinderkamack Road, and Park Ridge and Woodcliff Lake are immediate neighbors whose offices may be just as close.",
+  "areas": [],
+  "around": "The Garden State Parkway has an exit in the borough, and Kinderkamack Road and Grand Avenue are key local streets. Montvale station is on the Pascack Valley Line."
  },
  "montville": {
   "county": "Morris County",
@@ -449,11 +578,23 @@
   "areas": [],
   "around": "U.S. 206 and Route 94 pass through town. There is no passenger rail, and visitors should check for metered or lot parking near the green."
  },
+ "north-brunswick": {
+  "county": "Middlesex County",
+  "intro": "North Brunswick is a Middlesex County township immediately southwest of New Brunswick. Several busy highways divide it into distinct pockets of houses, apartment complexes and shopping centers, so the office that is quickest to reach is not always the one that looks closest on a map.",
+  "areas": [],
+  "around": "U.S. 1, U.S. 130 and Route 27 are the main routes. A township train station has been planned but is not open; rail riders use New Brunswick or Jersey Avenue."
+ },
  "north-brunswick-township": {
   "county": "Middlesex County",
   "intro": "North Brunswick lies just southwest of New Brunswick, a suburban township split by major highways. Shopping centers on Route 1 and Route 130 are everyday landmarks, with residential neighborhoods set between them and along Livingston Avenue.",
   "areas": [],
   "around": "U.S. 1, U.S. 130 and Route 27 are the principal roads. Jersey Avenue and New Brunswick stations are nearby; U-turn and jughandle layouts reward checking directions first."
+ },
+ "north-plainfield": {
+  "county": "Somerset County",
+  "intro": "North Plainfield is a borough in Somerset County, separate from the city of Plainfield across the Green Brook in Union County. It is densely residential, with older homes and apartments and commercial strips on Somerset Street and Route 22, below the first Watchung ridge. Check which side of the brook an address is on.",
+  "areas": [],
+  "around": "U.S. 22 runs along the northern part of the borough. NJ Transit buses serve local streets, and Raritan Valley Line trains stop across the brook in Plainfield."
  },
  "oakhurst": {
   "county": "Monmouth County",
@@ -489,11 +630,29 @@
   "areas": [],
   "around": "Routes 38, 73 and 130 are major roads. The River LINE and Pennsauken Transit Center provide rail links, and NJ Transit buses run toward Philadelphia."
  },
+ "phillipsburg": {
+  "county": "Warren County",
+  "intro": "Phillipsburg is a hilly Warren County town on the Delaware River, directly across from Easton, Pennsylvania. Its older downtown lies near the river, while newer shopping areas stretch east along Route 22 toward Pohatcong and Greenwich townships. Some residents also look across the bridges for services.",
+  "areas": [],
+  "around": "U.S. 22, Interstate 78 and Route 122 serve the area. There is no passenger train, and bus service is modest, so driving is typical."
+ },
  "pleasantville": {
   "county": "Atlantic County",
   "intro": "Pleasantville is a small, densely settled mainland city bordering Atlantic City across the marshes. Main Street and the Black Horse Pike are its main commercial stretches, and many residents work in the shore economy on shifts that favor flexible appointment times.",
   "areas": [],
   "around": "U.S. 9, U.S. 40/322 and the Atlantic City Expressway connect the city. NJ Transit has a bus terminal here, helpful for patients without a car."
+ },
+ "point-pleasant-beach": {
+  "county": "Ocean County",
+  "intro": "Point Pleasant Beach is a shore borough in Ocean County at the Manasquan Inlet, with a boardwalk, marinas and a downtown along Arnold Avenue. It is separate from the neighboring borough of Point Pleasant. Summer crowds change how easy it is to move and park near the water.",
+  "areas": [],
+  "around": "Route 35 and Route 88 are the main roads. NJ Transit's North Jersey Coast Line stops downtown, a short walk from many Arnold Avenue businesses."
+ },
+ "ramsey": {
+  "county": "Bergen County",
+  "intro": "Ramsey is a northwestern Bergen County borough with a walkable Main Street by the railroad tracks and a long run of retail and car dealerships on Route 17. Surrounding streets are mostly single-family homes, and Mahwah, Allendale and Upper Saddle River border it, all within a short drive.",
+  "areas": [],
+  "around": "Route 17 is the major highway, with Interstate 287 close to the north. Two stations, Main Street and Route 17, are served by Main Line and Bergen County Line trains."
  },
  "river-edge": {
   "county": "Bergen County",
@@ -503,7 +662,7 @@
  },
  "robbinsville-twp": {
   "county": "Mercer County",
-  "intro": "Robbinsville, known until 2007 as Washington Township, combines a walkable Town Center development with warehouses and open farmland. Much of the recent housing is clustered around Route 33, where residents can find shops and offices without leaving town.",
+  "intro": "Robbinsville, known until 2008 as Washington Township, combines a walkable Town Center development with warehouses and open farmland. Much of the recent housing is clustered around Route 33, where residents can find shops and offices without leaving town.",
   "areas": [],
   "around": "Interstate 195, Turnpike Exit 7A, U.S. 130 and Route 33 meet in the area. Hamilton rail station is a drive away, and parking is straightforward."
  },
@@ -579,6 +738,12 @@
   "areas": [],
   "around": "South Amboy station is on the North Jersey Coast Line. Route 35, U.S. 9 and the Garden State Parkway serve drivers around the city."
  },
+ "south-plainfield": {
+  "county": "Middlesex County",
+  "intro": "South Plainfield is a Middlesex County borough with its own government, not part of the city of Plainfield. Neighborhoods of single-family homes are mixed with industrial parks and large shopping centers near Interstate 287, bordering Edison and Piscataway. Searching those neighbors as well can turn up offices only a few minutes away.",
+  "areas": [],
+  "around": "Interstate 287 crosses the borough, and Park Avenue, Oak Tree Road and Hamilton Boulevard carry local traffic. There is no train station in town; NJ Transit buses serve it."
+ },
  "sparta": {
   "county": "Sussex County",
   "intro": "Sparta is a hilly Sussex County township where life for many residents revolves around Lake Mohawk and its boardwalk shops. A second center lies along Main Street and Woodport Road, and steep or winding lake roads can lengthen short trips.",
@@ -589,7 +754,7 @@
   "county": "Middlesex County",
   "intro": "Spotswood is a small borough around DeVoe Lake, surrounded by the larger townships of East Brunswick, Old Bridge and Monroe. Main Street holds a modest set of businesses, and residents routinely cross into those neighbors for additional choices.",
   "areas": [],
-  "around": "Main Street links with Route 18, and the New Jersey Turnpike is not far. There is no station, so plan to drive to appointments."
+  "around": "Main Street is the local spine, with Route 18 and the New Jersey Turnpike not far. There is no station, so plan to drive to appointments."
  },
  "springfield": {
   "county": "Union County",
@@ -612,6 +777,12 @@
    "Queen Anne Road"
   ],
   "around": "Route 4, Interstate 80 and Interstate 95 border or cross the township. NJ Transit buses reach New York, and Cedar Lane has metered parking."
+ },
+ "tenafly": {
+  "county": "Bergen County",
+  "intro": "Tenafly is a residential borough in eastern Bergen County, rising from a compact downtown on Washington Street to wooded land along the Palisades. The Tenafly Nature Center covers part of the east side, and Englewood and Cresskill are next door for those searching a bit more widely.",
+  "areas": [],
+  "around": "County roads and U.S. 9W carry traffic, with the George Washington Bridge a few miles south. Transit is by bus, including routes to Manhattan; passenger trains no longer stop here."
  },
  "tinton-falls": {
   "county": "Monmouth County",
@@ -644,14 +815,14 @@
  },
  "voorhees-township": {
   "county": "Camden County",
-  "intro": "Voorhees is a suburban Camden County township with the Voorhees Town Center, medical office buildings and many townhouse and single-family developments. Offices are dispersed across several corridors, so it helps to match a location to your daily route.",
+  "intro": "Voorhees is a suburban Camden County township with the redeveloping Voorhees Town Center, medical office buildings and many townhouse and single-family developments. Offices are dispersed across several corridors, so it helps to match a location to your daily route.",
   "areas": [
    "Echelon",
    "Kirkwood",
    "Ashland",
    "Osage"
   ],
-  "around": "Route 73 and Interstate 295 are the main roads. PATCO's Ashland station sits at the township's edge with parking, and NJ Transit buses serve parts of the area."
+  "around": "Route 73 is a main road, and Interstate 295 is a short drive away. PATCO's Ashland station sits at the township's edge with parking, and NJ Transit buses serve parts of the area."
  },
  "wall-township": {
   "county": "Monmouth County",
@@ -680,6 +851,12 @@
    "Mountain View"
   ],
   "around": "Interstate 80, U.S. 46 and Route 23 are the major highways. Trains serve Mountain View and the Route 23 transit center, but mall-area traffic favors off-peak appointments."
+ },
+ "west-long-branch": {
+  "county": "Monmouth County",
+  "intro": "West Long Branch is a small Monmouth County borough just inland from the ocean, separate from the city of Long Branch. Monmouth University's campus occupies a prominent part of it, the rest is mainly residential, and Eatontown's shopping areas are right alongside for combining an appointment with errands.",
+  "areas": [],
+  "around": "Route 36 and Route 71 pass through the borough. The nearest North Jersey Coast Line trains stop in neighboring communities, including Long Branch."
  },
  "westwood": {
   "county": "Bergen County",

@@ -55,7 +55,7 @@
  },
  "auburn": {
   "county": "Worcester County",
-  "intro": "Directly south of Worcester, Auburn is where Robert Goddard launched his first liquid-fueled rocket. Today it is a suburb with a busy retail stretch around the mall and Southbridge Street, which many residents pass on their weekly errands.",
+  "intro": "On Worcester's southern edge, Auburn is where Robert Goddard launched his first liquid-fueled rocket. Today it is a suburb with a busy retail stretch around the mall and Southbridge Street, which many residents pass on their weekly errands.",
   "areas": [],
   "around": "The Massachusetts Turnpike, Interstates 290 and 395, and Routes 12 and 20 converge here. Most patients drive, and shopping-plaza offices generally have their own lots."
  },
@@ -64,6 +64,12 @@
   "intro": "Auburndale is one of Newton's villages, set along the Charles River near Lasell University. Its small commercial center and older houses give it a quieter feel than Newton's larger village hubs, which residents may also consider when looking for dental care.",
   "areas": [],
   "around": "Auburndale station is on the Framingham/Worcester Line, and Riverside on the Green Line's D branch is close by. Drivers reach Route 128 and the Turnpike quickly."
+ },
+ "bedford": {
+  "county": "Middlesex County",
+  "intro": "Bedford is a suburb northwest of Boston, between Lexington, Concord and Billerica. Its small center sits on the Great Road, where many shops and offices are found, while Hanscom Field and Hanscom Air Force Base take up a share of the town's southwestern side, away from the shops.",
+  "areas": [],
+  "around": "Routes 4, 225 and 62 cross town, with Route 3 and Interstate 95 nearby. MBTA buses reach Alewife, and the Minuteman Bikeway starts near the center."
  },
  "belmont": {
   "county": "Middlesex County",
@@ -114,8 +120,17 @@
   "areas": [],
   "around": "Route 128 (Interstate 95), Route 3 and Route 3A frame the town. MBTA bus service reaches Alewife, though most visits are made by car with lot parking."
  },
+ "canton": {
+  "county": "Norfolk County",
+  "intro": "Canton lies south of Boston beside the Blue Hills, in Norfolk County. Washington Street links the town center with other business stretches, and the Ponkapoag area near the reservation is more wooded and residential. Office parks near the highways draw daytime traffic from outside town.",
+  "areas": [
+   "Canton Center",
+   "Ponkapoag"
+  ],
+  "around": "Interstate 95, Interstate 93 and Route 138 serve the town. Commuter rail stops at Canton Center and Canton Junction, with Route 128 station nearby."
+ },
  "chestnut-hill": {
-  "county": "Middlesex County",
+  "county": "Middlesex, Norfolk and Suffolk counties",
   "intro": "Chestnut Hill is not a single municipality: the name covers a leafy district spread across parts of Newton, Brookline and Boston. Shopping centers along Route 9 and the Boston College area are familiar markers, so check an office's exact street address.",
   "areas": [],
   "around": "Route 9 (Boylston Street) is the main road. The Green Line's D branch has a Chestnut Hill stop, and the B branch terminates at Boston College."
@@ -163,6 +178,19 @@
    "Riverdale"
   ],
   "around": "Interstate 95, U.S. 1 and Route 109 pass through. Franklin Line trains stop at Endicott and Dedham Corporate Center, and the square has time-limited parking."
+ },
+ "dorchester": {
+  "county": "Suffolk County",
+  "intro": "Dorchester is a large Boston neighborhood, not a separate town, stretching from near South Boston down to the Neponset River. It is made up of many squares and village centers, so naming the nearest one, or a Red Line stop, narrows a search far better than the Dorchester name alone.",
+  "areas": [
+   "Savin Hill",
+   "Fields Corner",
+   "Codman Square",
+   "Uphams Corner",
+   "Ashmont",
+   "Lower Mills"
+  ],
+  "around": "The Red Line's Ashmont branch, the Fairmount commuter line and many MBTA buses serve the neighborhood. Interstate 93 runs along the east, and street parking can be tight."
  },
  "dracut": {
   "county": "Middlesex County",
@@ -233,11 +261,31 @@
   "areas": [],
   "around": "Interstate 95 passes the town, and Routes 97 and 133 meet near the center. There is no commuter rail station, so a car is generally needed."
  },
+ "gloucester": {
+  "county": "Essex County",
+  "intro": "Gloucester is a fishing port city on Cape Ann, surrounded largely by the sea. Downtown faces the harbor, while villages such as Annisquam, Lanesville and Magnolia are spread around the shoreline. West Gloucester sits on the mainland side of the Annisquam River, so a bridge crossing may be involved.",
+  "areas": [
+   "East Gloucester",
+   "West Gloucester",
+   "Annisquam",
+   "Magnolia",
+   "Lanesville"
+  ],
+  "around": "Route 128 ends in the city, with Routes 127 and 133 serving the villages. Commuter rail stops at Gloucester and West Gloucester, and local buses cover parts of Cape Ann."
+ },
  "greenfield": {
   "county": "Franklin County",
   "intro": "Greenfield is the seat of Franklin County and the main service town for much of the upper Pioneer Valley, with Poet's Seat Tower overlooking downtown. People often travel in from hill towns, which makes combining dental visits with other errands sensible.",
   "areas": [],
   "around": "Interstate 91 and Route 2 meet here. The John W. Olver Transit Center downtown brings together FRTA buses and Amtrak service, and winter weather can lengthen rural drives."
+ },
+ "groton": {
+  "county": "Middlesex County",
+  "intro": "Massachusetts's Groton is a rural town in northwestern Middlesex County, known for its Main Street, farms and the campuses of Groton School and Lawrence Academy. West Groton is a separate village by the river. Shops are modest in number, and neighboring Ayer and Littleton are close.",
+  "areas": [
+   "West Groton"
+  ],
+  "around": "Routes 119, 111, 225 and 40 pass through town. There is no station in Groton; Fitchburg Line commuter trains stop in nearby towns such as Ayer."
  },
  "groveland": {
   "county": "Essex County",
@@ -271,7 +319,7 @@
   "county": "Norfolk County",
   "intro": "Holbrook is a compact residential town tucked between Braintree, Randolph and Brockton. Its small size means a dental office a few minutes over the town line can be just as handy as one near the local center.",
   "areas": [],
-  "around": "Routes 37 and 139 cross the town. Holbrook/Randolph station, on the commuter rail line toward Middleborough, serves riders heading to or from Boston."
+  "around": "Routes 37 and 139 cross the town. Holbrook/Randolph station, on the Fall River/New Bedford commuter rail line, serves riders heading to or from Boston."
  },
  "holden": {
   "county": "Worcester County",
@@ -350,6 +398,15 @@
   "areas": [],
   "around": "Route 2A and Route 13 are the main routes, with Route 2 a short drive south. Most patients arrive by car and find parking on site."
  },
+ "lynnfield": {
+  "county": "Essex County",
+  "intro": "Lynnfield is a residential town north of Boston with two distinct parts: Lynnfield Center around the common, and South Lynnfield near Route 1 and the highway. MarketStreet, an open-air shopping and dining development, is a landmark many people use when giving directions. Wakefield, Reading and Peabody are close by.",
+  "areas": [
+   "Lynnfield Center",
+   "South Lynnfield"
+  ],
+  "around": "Interstate 95/Route 128 and U.S. 1 are the major roads. The town has no commuter rail stop, so most visits are by car."
+ },
  "mansfield": {
   "county": "Bristol County",
   "intro": "Mansfield is a commuter-friendly town where a walkable downtown grew up around the railroad, and the Xfinity Center draws concert crowds each summer. On show evenings, roads on the south side get congested, which matters for late-day appointments there.",
@@ -364,7 +421,7 @@
    "New Seabury",
    "Popponesset"
   ],
-  "around": "Routes 28, 130 and 151 are the main roads, meeting near the large rotary by Mashpee Commons. Expect to drive and to allow extra time in July and August."
+  "around": "Routes 28, 130 and 151 are the main roads, and 28 and 151 meet at the large rotary by Mashpee Commons. Expect to drive and to allow extra time in July and August."
  },
  "melrose": {
   "county": "Middlesex County",
@@ -441,6 +498,14 @@
   ],
   "around": "Interstate 495 and Routes 114, 125 and 133 carry traffic. Commuter trains are boarded in neighboring towns and cities, so most residents drive to appointments."
  },
+ "north-attleborough": {
+  "county": "Bristol County",
+  "intro": "North Attleborough is a Bristol County town on the Rhode Island line, separate from the city of Attleboro to its south. The older downtown follows Washington Street, which also carries much of the retail, and Attleboro Falls is a village area on the eastern side.",
+  "areas": [
+   "Attleboro Falls"
+  ],
+  "around": "U.S. 1, Route 152, Interstate 95 and Interstate 295 serve the area. Buses are run by the regional transit authority, and commuter trains stop in neighboring Attleboro."
+ },
  "north-dartmouth": {
   "county": "Bristol County",
   "intro": "North Dartmouth is the busier northern part of Dartmouth, home to the UMass Dartmouth campus and the town's main mall and plaza district. Students, shoppers and longtime residents all share these roads, particularly along State Road and Faunce Corner.",
@@ -452,6 +517,15 @@
   "intro": "North Easton is a village within the Town of Easton, shaped by the Ames shovel-making family and the buildings H. H. Richardson designed for them. The historic center is small, with further shops and offices spread along the town's main roads.",
   "areas": [],
   "around": "Routes 106, 123 and 138 are the nearby through roads, and Route 24 is a short drive east. Plan on traveling by car and parking at the office."
+ },
+ "northampton": {
+  "county": "Hampshire County",
+  "intro": "Northampton is the Hampshire County seat, a small city on the west side of the Connecticut River and home to Smith College. A busy, walkable downtown centers on Main Street, while the villages of Florence and Leeds lie to the northwest with their own local streets.",
+  "areas": [
+   "Florence",
+   "Leeds"
+  ],
+  "around": "Interstate 91, U.S. 5, Route 9 and Route 10 serve the city. Amtrak stops downtown and PVTA buses link nearby towns; downtown parking uses garages, lots and meters."
  },
  "northborough": {
   "county": "Worcester County",
@@ -497,6 +571,12 @@
   "intro": "Plainville is a small town near the Rhode Island line, recognized for Plainridge Park Casino and its retail frontage on Route 1. Neighboring Wrentham and North Attleborough are close enough that residents often treat the area as one shopping district.",
   "areas": [],
   "around": "U.S. 1, Route 1A, Route 106 and Route 152 cross the town, with Interstate 495 at hand. Expect to drive to appointments and park on site."
+ },
+ "randolph": {
+  "county": "Norfolk County",
+  "intro": "Randolph is a town in Norfolk County, south of Boston past Milton and the Blue Hills. Its Main Street runs north to south through Crawford Square, the traditional center, with homes and apartment complexes on the surrounding streets and Quincy, Braintree and Stoughton within reach.",
+  "areas": [],
+  "around": "Routes 28 and 139, Interstate 93 and Route 24 serve the town. MBTA buses connect to the Red Line, and commuter trains stop at Holbrook/Randolph station."
  },
  "raynham": {
   "county": "Bristol County",
@@ -546,7 +626,7 @@
  },
  "somerset": {
   "county": "Bristol County",
-  "intro": "Somerset runs along the west bank of the Taunton River, looking across to Fall River. It is chiefly residential, with shops along Grand Army Highway and the county roads, and many residents are used to crossing the river for services.",
+  "intro": "Somerset runs along the west bank of the Taunton River, looking across to Fall River. It is chiefly residential, with shops along Grand Army Highway and County Street, and many residents are used to crossing the river for services.",
   "areas": [],
   "around": "U.S. 6, Route 103, Route 138 and Interstate 195 connect the town. The Braga and Veterans Memorial bridges lead to Fall River, and congestion there can affect timing."
  },
@@ -701,11 +781,27 @@
   "areas": [],
   "around": "Needham Line trains stop at Bellevue, Highland and West Roxbury, and buses run toward Forest Hills. The VFW Parkway helps drivers; side-street parking is easier than on Centre Street."
  },
+ "west-springfield": {
+  "county": "Hampden County",
+  "intro": "West Springfield is its own municipality across the Connecticut River from the city of Springfield. Retail runs heavily along Riverdale Street and Memorial Avenue, the latter home to the Eastern States Exposition grounds, while quieter residential neighborhoods lie back from those commercial roads, around the town common and farther west.",
+  "areas": [
+   "Merrick",
+   "Mittineague",
+   "Tatham"
+  ],
+  "around": "Interstate 91, U.S. 5, Route 20 and the Massachusetts Turnpike serve the town, with PVTA buses. Traffic near the fairgrounds is much heavier during The Big E each fall."
+ },
  "westborough": {
   "county": "Worcester County",
-  "intro": "Westborough sits where the Massachusetts Turnpike meets Interstate 495, bringing office parks alongside a classic rotary-centered downtown. Plenty of people work in town but live elsewhere, so midday dental appointments near the business parks can suit commuters.",
+  "intro": "Westborough sits beside the junction of the Massachusetts Turnpike and Interstate 495, bringing office parks alongside a classic rotary-centered downtown. Plenty of people work in town but live elsewhere, so midday dental appointments near the business parks can suit commuters.",
   "areas": [],
   "around": "Route 9, Route 30 and Route 135 supplement the two interstates. Westborough station on the Framingham/Worcester Line is outside the center, so a car helps for most trips."
+ },
+ "westfield": {
+  "county": "Hampden County",
+  "intro": "Massachusetts's Westfield is a Hampden County city west of Springfield, along the Westfield River. Downtown gathers around Park Square and Elm Street, Westfield State University sits toward the west, and outlying areas turn rural quickly, so distances within city limits can be longer than expected.",
+  "areas": [],
+  "around": "U.S. 20, U.S. 202, Route 10 and the Massachusetts Turnpike are the main routes. PVTA buses run to neighboring communities; there is no passenger train station."
  },
  "westford": {
   "county": "Middlesex County",

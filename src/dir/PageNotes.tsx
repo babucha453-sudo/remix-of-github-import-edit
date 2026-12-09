@@ -26,7 +26,7 @@ export const PAGE_NOTES: Record<string, Notes> = {
     blocks: [
       { h: 'What to have ready', list: ['The practice name exactly as it appears on your door and website.', 'Street address, including suite number, and the town it is really in.', 'Front desk phone number and a work email address.', 'Opening hours for all seven days.', 'The treatments you provide in house.'] },
       { h: 'Where your page appears', p: ['A listing sits on the page for its town or city, where visitors can narrow the list by Saturday, Sunday, evening and early morning hours. Accurate hours decide which of those lists you are in. The directory currently covers California, Massachusetts, Connecticut and New Jersey.'] },
-      { h: 'Appointment requests', p: ['Listing a practice is separate from the paid plans. Requests are emailed straight to practices with an active plan. See the pricing page for what each plan includes before you choose one.'] },
+      { h: 'Appointment requests', p: ['Listing a practice is separate from the paid plans. A claimed practice can see and manage requests from its dashboard. See the pricing page for what each plan includes before you choose one.'] },
     ],
     links: [['Claim an existing listing', '/claim-profile'], ['Plans for practices', '/pricing'], ['How the directory works', '/how-it-works']],
   },

@@ -18,7 +18,7 @@ export default function HowItWorks() {
           <div className="x-tiles">
             <div className="x-tile"><div className="x-num">1</div><h3>Open your city</h3><p>Filter for Saturday, Sunday, evening or early-morning opening, or search by street or ZIP.</p></div>
             <div className="x-tile"><div className="x-num">2</div><h3>Check the practice page</h3><p>Opening hours day by day, address, phone, website and directions.</p></div>
-            <div className="x-tile"><div className="x-num">3</div><h3>Call, or send a request</h3><p>Tap what you need, a day and a time, then add your contact details.</p></div>
+            <div className="x-tile"><div className="x-num">3</div><h3>Call, or send a request</h3><p>Tap what you need, a day and a time, then add your contact details. Listings from public records are phone only.</p></div>
             <div className="x-tile"><div className="x-num">4</div><h3>Wait for confirmation</h3><p>A request is not an appointment until the practice agrees the time.</p></div>
           </div>
         </div>

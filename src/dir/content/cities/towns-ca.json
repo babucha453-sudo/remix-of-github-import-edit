@@ -1,4 +1,13 @@
 {
+ "agoura-hills": {
+  "county": "Los Angeles County",
+  "intro": "Agoura Hills sits at the western edge of Los Angeles County, in the Conejo Valley below the Santa Monica Mountains. Most shops and professional offices cluster close to the freeway, especially around Kanan Road, while homes climb into the hills. Neighbouring Westlake Village and Calabasas are short drives in either direction.",
+  "areas": [
+   "Old Agoura",
+   "Morrison Ranch"
+  ],
+  "around": "U.S. 101 and Kanan Road carry most trips. Local buses are limited, so plan on driving."
+ },
  "albany": {
   "county": "Alameda County",
   "intro": "Albany is a small East Bay city tucked between Berkeley and El Cerrito, easy to place by Albany Hill. Solano Avenue provides a walkable strip of shops and offices, and many families choose care there so a visit fits around school pickup.",
@@ -9,11 +18,112 @@
   ],
   "around": "Interstates 80 and 580 pass the western side, and AC Transit buses run along Solano and San Pablo avenues. BART stations sit just outside the city."
  },
+ "aliso-viejo": {
+  "county": "Orange County",
+  "intro": "Aliso Viejo is a planned city in southern Orange County, beside the wilderness park of Aliso and Wood Canyons. Homes are grouped in tracts off wide arterial roads, with errands concentrated in shopping centres and the Town Center instead of along a traditional main street.",
+  "areas": [],
+  "around": "State Route 73, a toll road, runs through the city, and Aliso Creek Road is a main local route. OCTA buses serve the area."
+ },
+ "arcadia": {
+  "county": "Los Angeles County",
+  "intro": "Arcadia lies in the San Gabriel Valley just east of Pasadena, known for Santa Anita Park, the Los Angeles County Arboretum and its resident peacocks. Offices are spread along Huntington Drive, Baldwin Avenue and the downtown blocks near First Avenue, so which side of town you live on affects the drive.",
+  "areas": [
+   "Downtown Arcadia",
+   "Santa Anita Oaks"
+  ],
+  "around": "Interstate 210 crosses the city. Metro's A Line stops at Arcadia station near downtown."
+ },
+ "artesia": {
+  "county": "Los Angeles County",
+  "intro": "Artesia is a very small city in southeastern Los Angeles County, almost surrounded by Cerritos. Pioneer Boulevard, widely known for its South Asian shops and restaurants, is the commercial spine. Because the city covers so little ground, offices with a Cerritos address can be just as close as those in Artesia.",
+  "areas": [],
+  "around": "State Route 91 and Interstate 605 are close by. Metro and other local buses serve the area, and weekend parking near Pioneer Boulevard can be tight."
+ },
+ "auburn": {
+  "county": "Placer County",
+  "intro": "Auburn, the Placer County seat, is in the Sierra Nevada foothills above the American River, northeast of Sacramento. Its historic Old Town and the Downtown district are separate areas, and much newer commercial development stretches north along Highway 49. A postal address marked Auburn can also be well outside city limits.",
+  "areas": [
+   "Old Town",
+   "Downtown"
+  ],
+  "around": "Interstate 80 and State Route 49 meet here. Auburn has Capitol Corridor train service toward Sacramento, though driving is the usual choice locally."
+ },
+ "azusa": {
+  "county": "Los Angeles County",
+  "intro": "Where San Gabriel Canyon opens onto the valley floor, you find Azusa, home to Azusa Pacific University. The older downtown is along Azusa Avenue and Foothill Boulevard, with the newer Rosedale neighbourhood to the west. Glendora and Covina border it, widening the choice of nearby offices.",
+  "areas": [
+   "Downtown Azusa",
+   "Rosedale"
+  ],
+  "around": "Interstate 210 and State Route 39 serve the city. The A Line has two stations, Azusa Downtown and APU/Citrus College."
+ },
+ "bell": {
+  "county": "Los Angeles County",
+  "intro": "Bell is a compact, densely settled city southeast of downtown Los Angeles, along the Los Angeles River. Storefront businesses line Gage Avenue, Atlantic Avenue and Florence Avenue, so many residents are within a short ride of them. Bell Gardens, despite the similar name, is a separate city to the east.",
+  "areas": [],
+  "around": "Interstate 710 runs through Bell. Metro buses cover the main avenues, and street parking can be competitive on busy blocks."
+ },
+ "brea": {
+  "county": "Orange County",
+  "intro": "Brea is in northern Orange County, against the hills that separate it from the Los Angeles basin's eastern edge. Activity centres on Brea Mall and the Downtown Brea district around Birch Street, both near Imperial Highway, while the hillside areas to the east are mainly residential or open land.",
+  "areas": [
+   "Downtown Brea"
+  ],
+  "around": "State Route 57 and Imperial Highway (State Route 90) are the main routes. OCTA buses run through the city, and shopping-area parking is generally available."
+ },
  "brentwood": {
   "county": "Contra Costa County",
   "intro": "This Brentwood is the East Contra Costa city, not the Los Angeles neighborhood, known for U-pick orchards and farm stands around newer subdivisions. Many residents commute west, so evening or weekend availability can matter when comparing dental offices.",
   "areas": [],
   "around": "State Route 4 is the main link toward Antioch and the Bay Area. Tri Delta Transit buses connect with BART at Antioch, though most local trips are driven."
+ },
+ "camarillo": {
+  "county": "Ventura County",
+  "intro": "Camarillo spreads across the eastern Oxnard Plain and nearby hills, between Oxnard and Thousand Oaks. Old Town along Ventura Boulevard holds smaller storefronts, while other offices are in centres off Las Posas Road and in the Mission Oaks area. The freeway divides north from south, with a limited number of crossings.",
+  "areas": [
+   "Old Town",
+   "Mission Oaks",
+   "Leisure Village"
+  ],
+  "around": "U.S. 101 is the main highway. Metrolink and Amtrak's Pacific Surfliner stop at Camarillo station near Old Town."
+ },
+ "campbell": {
+  "county": "Santa Clara County",
+  "intro": "Campbell is a small city wrapped on several sides by San Jose, with a walkable downtown along East Campbell Avenue. The Pruneyard shopping centre and the Bascom and Hamilton Avenue corridors are other places where offices gather. City boundaries here are irregular, so check an address instead of assuming from the street name.",
+  "areas": [
+   "Downtown Campbell",
+   "Pruneyard"
+  ],
+  "around": "State Route 17 and San Tomas Expressway pass through, and VTA's Green Line light rail stops downtown. Downtown has public parking."
+ },
+ "canoga-park": {
+  "county": "Los Angeles County",
+  "intro": "Canoga Park is a Los Angeles neighbourhood in the western San Fernando Valley, bordered by places such as Woodland Hills, Winnetka and West Hills. Sherman Way is its traditional shopping street, and Topanga Canyon Boulevard carries a long run of businesses. Valley blocks are long, so a nearby address may not be walkable.",
+  "areas": [],
+  "around": "U.S. 101 is a short drive south. Metro's G Line busway has a stop at Sherman Way, alongside regular bus routes."
+ },
+ "canyon-country": {
+  "county": "Los Angeles County",
+  "intro": "Canyon Country is the eastern part of the city of Santa Clarita, stretching along Soledad Canyon Road and the Santa Clara River. Neighbourhoods run up side canyons, and shopping plazas on Soledad Canyon and Sierra Highway are where many offices are found. Valencia and Newhall are across town to the west.",
+  "areas": [
+   "Sand Canyon"
+  ],
+  "around": "State Route 14 serves the area. Metrolink's Antelope Valley Line stops at Via Princessa and Vista Canyon, and Santa Clarita Transit runs local buses."
+ },
+ "carmichael": {
+  "county": "Sacramento County",
+  "intro": "Carmichael is an unincorporated community in Sacramento County, northeast of the city of Sacramento on the north side of the American River. It is mostly established residential streets with large trees, and businesses line Fair Oaks Boulevard, Manzanita Avenue and Marconi Avenue. There is no single downtown to start from.",
+  "areas": [],
+  "around": "Fair Oaks Boulevard is the main route, with no freeway through the community. SacRT buses operate here, though most people drive."
+ },
+ "castro-valley": {
+  "county": "Alameda County",
+  "intro": "Castro Valley is a large unincorporated community in Alameda County, tucked into the hills east of Hayward. Castro Valley Boulevard serves as its main street, with additional shops along Redwood Road. Homes extend well up into the canyons, which can add several minutes to a trip down to the boulevard.",
+  "areas": [
+   "Five Canyons",
+   "Palomares Hills"
+  ],
+  "around": "Interstates 580 and 238 meet here. Castro Valley BART station is beside I-580, and AC Transit buses connect to it."
  },
  "cerritos": {
   "county": "Los Angeles County",
@@ -21,16 +131,102 @@
   "areas": [],
   "around": "State Route 91 and Interstate 605 give freeway access. Wide arterials such as South Street and 183rd Street carry local traffic, and plaza parking is usually free."
  },
+ "chatsworth": {
+  "county": "Los Angeles County",
+  "intro": "At the northwest corner of the San Fernando Valley, Chatsworth is a Los Angeles neighbourhood framed by the sandstone boulders of Stoney Point and the Santa Susana Mountains. It mixes industrial blocks, horse properties and housing tracts, with shops mostly along Devonshire Street and Topanga Canyon Boulevard.",
+  "areas": [],
+  "around": "State Route 118 and State Route 27 are the key roads. Chatsworth station has Metrolink, Amtrak and the northern end of the G Line."
+ },
+ "claremont": {
+  "county": "Los Angeles County",
+  "intro": "Claremont, on the county's eastern edge, is a tree-lined college town home to the Claremont Colleges. The Village, west of the campuses, has small streets of shops and offices, while larger centres sit along Foothill Boulevard. Upland and Montclair are just across the San Bernardino County line.",
+  "areas": [
+   "Claremont Village"
+  ],
+  "around": "Interstate 10, Interstate 210 and Foothill Boulevard serve the city. Metrolink's San Bernardino Line stops in the Village, and Foothill Transit runs buses."
+ },
+ "colton": {
+  "county": "San Bernardino County",
+  "intro": "Colton sits between San Bernardino and Riverside, where major freight rail lines and freeways cross. The city is split into parts by those tracks, the Santa Ana River and the highways, so a short distance on the map can mean looking for the right crossing. Loma Linda, Grand Terrace and Rialto are close neighbours.",
+  "areas": [],
+  "around": "Interstate 10 and Interstate 215 interchange in the city. Omnitrans provides bus service, and waits at rail crossings are worth allowing for."
+ },
+ "covina": {
+  "county": "Los Angeles County",
+  "intro": "Covina is a San Gabriel Valley city with a traditional downtown along Citrus Avenue. Many addresses that say Covina are actually in West Covina, a larger separate city, or in unincorporated pockets nearby. Checking the exact location before booking can save an unexpected drive across the valley.",
+  "areas": [
+   "Downtown Covina"
+  ],
+  "around": "Interstates 10 and 210 are both within a short drive. Metrolink's San Bernardino Line stops near downtown, and Foothill Transit serves the main streets."
+ },
+ "culver-city": {
+  "county": "Los Angeles County",
+  "intro": "Culver City is an independent city on Los Angeles's Westside, long associated with film studios. Its downtown gathers around Culver and Washington boulevards, while Fox Hills to the south has apartments, offices and a mall. The irregular border with Los Angeles means neighbouring blocks may carry different city names.",
+  "areas": [
+   "Downtown Culver City",
+   "Fox Hills",
+   "Culver West",
+   "Hayden Tract"
+  ],
+  "around": "Interstates 405 and 10 and State Route 90 border or cross the area. Metro's E Line has a downtown-area station, and Culver CityBus runs locally."
+ },
+ "cupertino": {
+  "county": "Santa Clara County",
+  "intro": "Cupertino lies at the western side of Santa Clara Valley and is widely known as Apple's home. Rather than an old downtown, it has commercial strips along Stevens Creek Boulevard and De Anza Boulevard. The Monta Vista area toward the foothills is quieter, and school and office traffic shapes busy hours.",
+  "areas": [
+   "Monta Vista",
+   "Rancho Rinconada"
+  ],
+  "around": "Interstate 280 and State Route 85 serve the city. VTA buses run on the main boulevards; there is no rail station in town."
+ },
+ "cypress": {
+  "county": "Orange County",
+  "intro": "Cypress is a mostly residential city in northwestern Orange County, near Buena Park, Anaheim and Los Alamitos. Cypress College is on Valley View Street, and shops and offices are found along Lincoln Avenue, Katella Avenue and Valley View. The Los Angeles County line is only a few minutes west.",
+  "areas": [],
+  "around": "No freeway runs through the middle of the city, though Interstates 605 and 405 and State Route 91 are nearby. OCTA buses use the major streets."
+ },
  "danville": {
   "county": "Contra Costa County",
-  "intro": "Danville lies in the San Ramon Valley beneath Mount Diablo, with a preserved downtown along Hartz Avenue. Addresses carrying the Danville name can reach east to Blackhawk and Diablo, which are a noticeably longer drive from the center.",
+  "intro": "Danville lies in the San Ramon Valley beneath Mount Diablo, with a preserved downtown along Hartz Avenue. Addresses carrying the Danville name can reach east to unincorporated Blackhawk, which is a noticeably longer drive from the center.",
   "areas": [
    "Downtown",
    "Blackhawk",
-   "Diablo",
    "Sycamore Valley"
   ],
   "around": "Interstate 680 runs through town, and County Connection provides bus service. The Iron Horse Regional Trail suits cyclists, while downtown has public lots with posted limits."
+ },
+ "del-mar": {
+  "county": "San Diego County",
+  "intro": "Del Mar is a very small beach city on the north San Diego coast, with its centre along Camino del Mar and the fairgrounds at the northern end. Some places using the name, including Del Mar Heights and Carmel Valley addresses, are inside the city of San Diego, so confirm the location.",
+  "areas": [],
+  "around": "Camino del Mar and Interstate 5 are the main routes. The nearest COASTER station is in Solana Beach, and summer fair and racing traffic can slow travel considerably."
+ },
+ "delano": {
+  "county": "Kern County",
+  "intro": "Delano is a San Joaquin Valley farming city at the northern edge of Kern County, with strong ties to the history of the farmworker movement. Its older centre is along Main Street and 11th Avenue, with newer shopping near County Line Road. Bakersfield is roughly half an hour or more south.",
+  "areas": [],
+  "around": "State Route 99 runs through town, and State Route 155 heads east. Delano Area Rapid Transit offers local bus service."
+ },
+ "diamond-bar": {
+  "county": "Los Angeles County",
+  "intro": "Diamond Bar occupies rolling hills at the eastern end of Los Angeles County, close to where it meets Orange and San Bernardino counties. Neighbourhoods wind along slopes, and shops are gathered in centres on Diamond Bar Boulevard and nearby streets. Walnut, Pomona and Chino Hills are all close.",
+  "areas": [],
+  "around": "State Routes 57 and 60 share a stretch here that is often congested. Foothill Transit runs buses, and Metrolink stops nearby in the City of Industry."
+ },
+ "dublin": {
+  "county": "Alameda County",
+  "intro": "Dublin is in the Tri-Valley, where the East Bay's two main freeways cross. The western side holds the older neighbourhoods and long-standing shopping streets near Amador Valley Boulevard, while eastern Dublin has grown quickly with newer homes and centres. Pleasanton lies directly across Interstate 580.",
+  "areas": [
+   "Dublin Ranch",
+   "East Dublin"
+  ],
+  "around": "Interstates 580 and 680 intersect here. BART has Dublin/Pleasanton and West Dublin/Pleasanton stations, and Wheels buses serve local streets."
+ },
+ "eastvale": {
+  "county": "Riverside County",
+  "intro": "Eastvale is a young city in the northwestern corner of Riverside County, built largely on former dairy land. Subdivisions fill most of it, with shopping centres concentrated along Limonite Avenue. Corona, Norco, Jurupa Valley and Ontario surround it, and many residents cross city lines for errands without going far.",
+  "areas": [],
+  "around": "Interstate 15 runs along the eastern side, with State Route 60 a little to the north. Bus service is limited, so a car is the practical choice."
  },
  "el-cerrito": {
   "county": "Contra Costa County",
@@ -38,11 +234,138 @@
   "areas": [],
   "around": "Two BART stations, El Cerrito Plaza and El Cerrito del Norte, serve the city, along with AC Transit. Interstate 80 runs along the western edge."
  },
+ "el-dorado-hills": {
+  "county": "El Dorado County",
+  "intro": "El Dorado Hills is an unincorporated community just across the county line from Folsom, spread over foothill ridges east of Sacramento. Town Center, near the highway, is the main gathering place for shops and offices, and large developments such as Serrano extend north and east on curving roads.",
+  "areas": [
+   "Town Center",
+   "Serrano"
+  ],
+  "around": "U.S. 50 and El Dorado Hills Boulevard are the main routes. El Dorado Transit offers some bus service, mainly for commuters; most local trips are by car."
+ },
  "emeryville": {
   "county": "Alameda County",
   "intro": "Emeryville is a tiny city squeezed between Oakland, Berkeley and the bay, where former industrial blocks became offices, lofts and shopping such as Bay Street. Pixar's campus is here, and the daytime population leans heavily toward people who work nearby.",
   "areas": [],
   "around": "Interstates 80 and 580 are adjacent, and an Amtrak station serves the city. The Emery Go-Round shuttle links with MacArthur BART; expect paid parking in busier spots."
+ },
+ "encinitas": {
+  "county": "San Diego County",
+  "intro": "Encinitas is a coastal city in northern San Diego County made up of five communities that still go by their own names. Leucadia, Old Encinitas and Cardiff-by-the-Sea follow the shore, while New Encinitas and rural-feeling Olivenhain lie inland. An office listed under any of them may be within city limits.",
+  "areas": [
+   "Old Encinitas",
+   "New Encinitas",
+   "Leucadia",
+   "Cardiff-by-the-Sea",
+   "Olivenhain"
+  ],
+  "around": "Interstate 5 and Coast Highway 101 run north to south, with Encinitas Boulevard crossing inland. The COASTER stops downtown, where parking fills on beach days."
+ },
+ "encino": {
+  "county": "Los Angeles County",
+  "intro": "Encino is a Los Angeles neighbourhood on the south side of the San Fernando Valley. Ventura Boulevard is its business corridor, lined with mid-rise office buildings and shops. Houses rise into the Santa Monica Mountains to the south, and the open space of the Sepulveda Basin borders it to the north.",
+  "areas": [],
+  "around": "U.S. 101 crosses Encino, with Interstate 405 at its eastern end. Buses run along Ventura Boulevard; office buildings often charge for garage parking."
+ },
+ "eureka": {
+  "county": "Humboldt County",
+  "intro": "Eureka is the Humboldt County seat and a port city on Humboldt Bay, far up California's north coast. The waterfront Old Town and downtown hold older buildings, while Henderson Center is a separate neighbourhood shopping district farther south. People from smaller surrounding communities often travel in for appointments.",
+  "areas": [
+   "Old Town",
+   "Henderson Center"
+  ],
+  "around": "U.S. 101 runs through the city on Fourth, Fifth and Broadway. Eureka Transit Service and Redwood Transit provide buses; there is no passenger rail."
+ },
+ "fair-oaks": {
+  "county": "Sacramento County",
+  "intro": "Fair Oaks is an unincorporated community on bluffs above the American River, east of Sacramento. Its Village is a small, older centre where chickens famously roam, though most everyday businesses are out along Sunrise Boulevard, Madison Avenue and Fair Oaks Boulevard. Citrus Heights, Orangevale and Carmichael border it.",
+  "areas": [
+   "Fair Oaks Village"
+  ],
+  "around": "Sunrise Boulevard and Hazel Avenue cross the river toward U.S. 50. SacRT buses serve parts of the area, and bridge traffic backs up at commute times."
+ },
+ "fallbrook": {
+  "county": "San Diego County",
+  "intro": "Fallbrook is an unincorporated community in the hills of northern San Diego County, known for avocado groves and sitting next to Camp Pendleton. Its compact town centre is along Main Avenue, but many homes are on winding rural roads some distance out, which matters when estimating travel time.",
+  "areas": [],
+  "around": "Mission Road and State Route 76 connect toward Interstate 15 and the coast. NCTD BREEZE buses serve the town, though a car is usually needed."
+ },
+ "fountain-valley": {
+  "county": "Orange County",
+  "intro": "Fountain Valley is a largely residential city in western Orange County, between Huntington Beach and Santa Ana. Streets follow a regular grid, with shopping centres at many major corners and medical and office buildings near the freeway. Mile Square Regional Park fills a large block near the middle.",
+  "areas": [],
+  "around": "Interstate 405 runs diagonally through the city. OCTA buses travel the main streets such as Brookhurst, and office parking lots are common."
+ },
+ "gardena": {
+  "county": "Los Angeles County",
+  "intro": "Gardena is a South Bay city between Torrance and South Los Angeles. Gardena Boulevard is the old downtown street, while larger concentrations of businesses line Western Avenue, Redondo Beach Boulevard and Artesia Boulevard. The city is long and narrow in places, so the nearest office could be in a neighbouring city.",
+  "areas": [],
+  "around": "Interstates 405 and 110 and State Route 91 are close at hand. GTrans, the city's bus system, covers local routes and nearby connections."
+ },
+ "gilroy": {
+  "county": "Santa Clara County",
+  "intro": "Gilroy is at the southern end of Santa Clara County, surrounded by farmland and long associated with garlic. The historic downtown follows Monterey Street, and larger retail areas include the outlet stores beside the freeway and the First Street corridor. San Jose is a considerable drive north, particularly at commute hours.",
+  "areas": [
+   "Downtown Gilroy"
+  ],
+  "around": "U.S. 101 and State Route 152 are the main highways. Gilroy is the southern end of Caltrain service, with limited weekday trains, and VTA runs buses."
+ },
+ "glendora": {
+  "county": "Los Angeles County",
+  "intro": "Glendora stretches up to the San Gabriel Mountain foothills between Azusa and San Dimas. Glendora Village, along Glendora Avenue north of Route 66, is the older shopping district, with other offices spread along Route 66 and Grand Avenue. Citrus College is on the western side.",
+  "areas": [
+   "Glendora Village"
+  ],
+  "around": "Interstate 210 and State Route 57 serve the city. Metro's A Line has a Glendora station, and Foothill Transit runs buses."
+ },
+ "goleta": {
+  "county": "Santa Barbara County",
+  "intro": "Goleta is just west of Santa Barbara, near UC Santa Barbara and the airport. Old Town along Hollister Avenue is the traditional commercial strip, with newer centres farther west. The university and Isla Vista are outside city limits, as is much of the area toward Santa Barbara that shares the Goleta name.",
+  "areas": [
+   "Old Town Goleta"
+  ],
+  "around": "U.S. 101 and State Route 217 are the main highways. Santa Barbara MTD buses run along Hollister, and Amtrak's Pacific Surfliner stops in Goleta."
+ },
+ "granada-hills": {
+  "county": "Los Angeles County",
+  "intro": "Granada Hills is a Los Angeles neighbourhood in the northern San Fernando Valley, running from level residential blocks up into the Santa Susana Mountains. Chatsworth Street is its best-known commercial stretch, and Balboa Boulevard and Devonshire Street carry more shops. Northridge and Mission Hills are immediate neighbours.",
+  "areas": [],
+  "around": "State Route 118 crosses the area, with Interstates 405 and 5 to the east. Bus service follows the major streets, though intervals can be long."
+ },
+ "granite-bay": {
+  "county": "Placer County",
+  "intro": "Granite Bay is an unincorporated community in south Placer County, along the western shore of Folsom Lake. It is mainly houses on larger lots, with shopping centres grouped along Douglas Boulevard. Roseville, next door to the west, has a much broader spread of offices that residents may also consider.",
+  "areas": [],
+  "around": "Douglas Boulevard and Auburn-Folsom Road are the main routes, leading toward Interstate 80. Public transit is minimal, so expect to drive."
+ },
+ "grass-valley": {
+  "county": "Nevada County",
+  "intro": "Grass Valley is a Gold Rush town in the Sierra Nevada foothills of western Nevada County. Its historic downtown centres on Mill and Main streets, while the Glenbrook Basin area has newer shopping centres and offices. Nevada City is a few minutes up the highway and shares much of the same catchment.",
+  "areas": [
+   "Downtown",
+   "Glenbrook Basin"
+  ],
+  "around": "State Routes 49 and 20 pass through town. Nevada County Connects runs buses, and winter weather can occasionally affect the roads at higher elevations."
+ },
+ "hacienda-heights": {
+  "county": "Los Angeles County",
+  "intro": "Hacienda Heights is an unincorporated community in the eastern San Gabriel Valley, rising from the freeway into the Puente Hills. Residential streets make up most of it, and businesses are concentrated on Hacienda Boulevard, Gale Avenue and Colima Road. La Puente and Rowland Heights are close by, as is the City of Industry.",
+  "areas": [],
+  "around": "State Route 60 runs along the northern side, and Interstate 605 is to the west. Foothill Transit buses serve the area."
+ },
+ "hanford": {
+  "county": "Kings County",
+  "intro": "Hanford is the seat of Kings County in the central San Joaquin Valley. A restored downtown surrounds Civic Center Park and the old courthouse, while much newer retail has grown north along 12th Avenue and Lacey Boulevard. Residents of Lemoore, Armona and surrounding farm areas also come into town.",
+  "areas": [
+   "Downtown Hanford"
+  ],
+  "around": "State Routes 198 and 43 serve the city. Amtrak's Gold Runner (formerly the San Joaquins) stops downtown, and Kings Area Rural Transit runs buses."
+ },
+ "huntington-park": {
+  "county": "Los Angeles County",
+  "intro": "Huntington Park is a densely built city a few miles southeast of downtown Los Angeles. Pacific Boulevard is a long, busy shopping street that draws people from surrounding communities, and other businesses line Florence and Gage avenues. Many residents can reach an address on foot or by a short bus ride.",
+  "areas": [],
+  "around": "Metro buses cover the main streets, and A Line stations lie just west of the city. Parking near Pacific Boulevard is often metered or full."
  },
  "irwindale": {
   "county": "Los Angeles County",
@@ -50,11 +373,51 @@
   "areas": [],
   "around": "Interstates 210 and 605 border the city, and Metro's A Line stops at Irwindale station. Truck traffic is common on the arterials during business hours."
  },
+ "la-habra": {
+  "county": "Orange County",
+  "intro": "La Habra sits at Orange County's northern edge, bordering Whittier and La Habra Heights in Los Angeles County. Its commercial life runs mainly along Whittier Boulevard and Imperial Highway, with further shops on Beach and Harbor boulevards. La Habra Heights, despite the name, is a separate hillside city.",
+  "areas": [],
+  "around": "Imperial Highway (State Route 90), Whittier Boulevard and Beach Boulevard are the key routes. OCTA buses serve them."
+ },
+ "la-jolla": {
+  "county": "San Diego County",
+  "intro": "La Jolla is a coastal neighbourhood within the city of San Diego, set on a headland below Mount Soledad. The Village around Girard Avenue and Prospect Street is compact and busy, while La Jolla Shores, Bird Rock and the area near UC San Diego feel like separate districts.",
+  "areas": [
+   "The Village",
+   "La Jolla Shores",
+   "Bird Rock"
+  ],
+  "around": "Interstate 5 and La Jolla Parkway are common ways in. MTS buses serve the Village, the Blue Line trolley reaches the UC San Diego area, and Village parking is scarce."
+ },
+ "la-mesa": {
+  "county": "San Diego County",
+  "intro": "La Mesa is a hilly city immediately east of San Diego. La Mesa Village, centred on La Mesa Boulevard, has older storefronts, while the Grossmont area holds a large shopping centre and many professional buildings. Steep side streets can make a short walk harder than it looks on a map.",
+  "areas": [
+   "La Mesa Village",
+   "Grossmont",
+   "Lake Murray"
+  ],
+  "around": "Interstate 8, State Route 94 and State Route 125 serve the city. The trolley's Orange and Green lines have stops here."
+ },
+ "la-mirada": {
+  "county": "Los Angeles County",
+  "intro": "La Mirada is a mostly residential city on the southeastern edge of Los Angeles County, home to Biola University. Shopping and offices are gathered along La Mirada Boulevard, Imperial Highway and Rosecrans Avenue. Because Orange County begins right next door, offices in Buena Park or La Habra may be close options.",
+  "areas": [],
+  "around": "Interstate 5 passes along the southern side. Local transit is modest, so driving is the usual way to get to appointments."
+ },
  "la-puente": {
   "county": "Los Angeles County",
   "intro": "La Puente is a small San Gabriel Valley city whose mailing name also covers nearby unincorporated communities such as Valinda and Bassett. Check an office's exact location, since two La Puente addresses may fall on quite different sides of the area.",
   "areas": [],
   "around": "Interstate 10, Interstate 605 and State Route 60 surround the area. Foothill Transit buses travel the main avenues, and strip-center lots are the typical parking."
+ },
+ "la-verne": {
+  "county": "Los Angeles County",
+  "intro": "La Verne lies against the foothills between San Dimas, Pomona and Claremont. The University of La Verne adjoins the Old Town blocks on D Street, and Foothill Boulevard carries more of the everyday businesses. North of it, neighbourhoods climb toward the mountains with few commercial spots.",
+  "areas": [
+   "Old Town La Verne"
+  ],
+  "around": "Interstate 210 and State Route 57 are close. The A Line's La Verne/Fairplex station is near Old Town, and Foothill Transit runs buses."
  },
  "lafayette": {
   "county": "Contra Costa County",
@@ -66,11 +429,117 @@
   ],
   "around": "State Route 24 runs through the middle of town, and Lafayette BART station is near downtown. Parking along Mount Diablo Boulevard is a mix of lots and street spaces."
  },
+ "laguna-beach": {
+  "county": "Orange County",
+  "intro": "Laguna Beach is a narrow coastal city of coves and steep hillsides, noted for its art festivals. Downtown, where Laguna Canyon Road meets Coast Highway, holds many businesses, with others strung out north and south. Getting from one end to the other can take a while in visitor season.",
+  "areas": [
+   "North Laguna",
+   "South Laguna",
+   "Laguna Canyon"
+  ],
+  "around": "State Route 1 and State Route 133 are the only major routes. OCTA buses and the city's free trolley operate, and downtown parking is limited."
+ },
+ "laguna-hills": {
+  "county": "Orange County",
+  "intro": "Laguna Hills is an inland south Orange County city, not to be confused with Laguna Beach on the coast. Offices and medical buildings are concentrated close to Interstate 5 near El Toro Road and Paseo de Valencia. Laguna Woods and Lake Forest sit right alongside, so city lines are easy to cross.",
+  "areas": [],
+  "around": "Interstate 5 is the main highway, with State Route 73 to the west. OCTA buses stop at the Laguna Hills Transportation Center."
+ },
+ "laguna-niguel": {
+  "county": "Orange County",
+  "intro": "Laguna Niguel is a hilly, planned city between Aliso Viejo and Dana Point. Homes are arranged in separate tracts linked by broad parkways, and shops are collected in centres along Crown Valley Parkway, Alicia Parkway and Golden Lantern. Distances between neighbourhoods usually call for a car.",
+  "areas": [],
+  "around": "State Route 73 and Interstate 5 serve the city. Metrolink trains stop at Laguna Niguel/Mission Viejo station, and OCTA runs buses."
+ },
+ "lake-elsinore": {
+  "county": "Riverside County",
+  "intro": "Lake Elsinore wraps around the natural lake of the same name in southwestern Riverside County, below the Santa Ana Mountains. The historic downtown is near the water, while newer neighbourhoods such as Canyon Hills and Tuscany Hills are several miles out. Where you live around the lake changes the drive considerably.",
+  "areas": [
+   "Historic Downtown",
+   "Canyon Hills",
+   "Tuscany Hills",
+   "Alberhill"
+  ],
+  "around": "Interstate 15 and State Route 74 are the main routes. Riverside Transit Agency buses run locally, with service thinner in outlying tracts."
+ },
+ "lawndale": {
+  "county": "Los Angeles County",
+  "intro": "Lawndale is a small South Bay city of closely spaced homes between Hawthorne, Torrance and Redondo Beach. Hawthorne Boulevard, with its wide landscaped middle, runs the length of town and holds most of the businesses. A search that takes in the neighbouring cities adds many more addresses within a few minutes.",
+  "areas": [],
+  "around": "Interstate 405 crosses Lawndale, and Hawthorne Boulevard is State Route 107. Metro and other buses serve the corridor."
+ },
  "lodi": {
   "county": "San Joaquin County",
   "intro": "Lodi is a Central Valley city surrounded by wine grape vineyards, recognized by the mission-style arch downtown. School Street forms a walkable center, and people from smaller communities and farms nearby often come into town for appointments.",
   "areas": [],
-  "around": "State Route 99 and State Route 12 are the main highways. Amtrak San Joaquins trains stop downtown, and GrapeLine buses cover local routes."
+  "around": "State Route 99 and State Route 12 are the main highways. Amtrak Gold Runner trains, formerly the San Joaquins, stop downtown, and GrapeLine buses cover local routes."
+ },
+ "loma-linda": {
+  "county": "San Bernardino County",
+  "intro": "Loma Linda is a small city between San Bernardino and Redlands, shaped by Loma Linda University and its Seventh-day Adventist community. The campus is a major landmark, everyday shops line Barton Road, and the hills to the south are largely open land. Redlands, San Bernardino and Colton all begin a short distance away.",
+  "areas": [],
+  "around": "Interstate 10 runs along the northern side. Omnitrans buses connect the city with its neighbours, and parking rules near campus are worth reading."
+ },
+ "los-alamitos": {
+  "county": "Orange County",
+  "intro": "Los Alamitos is a small city on the Los Angeles County line, next to a large military training base and airfield. Katella Avenue and Los Alamitos Boulevard form its business streets. The adjoining Rossmoor community is unincorporated and often looks to these same two roads for local errands.",
+  "areas": [],
+  "around": "Katella Avenue links to Interstate 605, and Interstate 405 is just south. OCTA buses serve the area."
+ },
+ "los-altos": {
+  "county": "Santa Clara County",
+  "intro": "Los Altos is a leafy residential city on the Peninsula side of Silicon Valley, with a village-like downtown around Main and State streets. Smaller shopping areas sit along El Camino Real and Foothill Expressway. Los Altos Hills, a separate and largely residential town, relies on Los Altos for many services.",
+  "areas": [
+   "Downtown Los Altos"
+  ],
+  "around": "El Camino Real, Foothill Expressway and Interstate 280 are the main routes. VTA buses serve the city, and the nearest Caltrain stops are in Mountain View."
+ },
+ "los-gatos": {
+  "county": "Santa Clara County",
+  "intro": "Los Gatos is a town at the foot of the Santa Cruz Mountains, southwest of San Jose. North Santa Cruz Avenue anchors the downtown, and further offices cluster along Los Gatos Boulevard and near Samaritan Drive at the San Jose border. Mountain residents with Los Gatos addresses may be much farther out.",
+  "areas": [
+   "Downtown Los Gatos"
+  ],
+  "around": "State Routes 17, 85 and 9 serve the town. VTA buses operate, and beach-bound weekend traffic can clog downtown streets."
+ },
+ "madera": {
+  "county": "Madera County",
+  "intro": "Madera is the county seat of Madera County, in the San Joaquin Valley northwest of Fresno. The older downtown is along Yosemite Avenue, with newer shopping spreading west and north. The name also covers rural addresses and communities such as Madera Ranchos, which are a drive from the city itself.",
+  "areas": [],
+  "around": "State Routes 99 and 145 cross the city. Madera Metro provides local buses, and the Amtrak station is outside town to the east."
+ },
+ "manhattan-beach": {
+  "county": "Los Angeles County",
+  "intro": "Manhattan Beach is a South Bay beach city where local areas go by names like the Sand, Hill and Tree sections. Downtown slopes toward the pier along Manhattan Beach Boulevard, while larger shopping centres and office buildings are inland on Sepulveda Boulevard and Rosecrans Avenue.",
+  "areas": [
+   "Sand Section",
+   "Hill Section",
+   "Tree Section"
+  ],
+  "around": "Sepulveda Boulevard (State Route 1) is the main north-south route, with Interstate 405 inland. Local and Metro buses serve parts of the city, and downtown parking is tight."
+ },
+ "menlo-park": {
+  "county": "San Mateo County",
+  "intro": "Menlo Park lies at the southern end of San Mateo County, beside Palo Alto and Atherton. Santa Cruz Avenue is the downtown street, Sharon Heights is up toward the hills, and Belle Haven sits across U.S. 101 near the bay. Those separate pockets can make cross-town trips slower than expected.",
+  "areas": [
+   "Downtown",
+   "Belle Haven",
+   "Sharon Heights",
+   "The Willows"
+  ],
+  "around": "U.S. 101, Interstate 280 and El Camino Real are the main routes. Caltrain stops downtown, and SamTrans runs buses."
+ },
+ "mill-valley": {
+  "county": "Marin County",
+  "intro": "Mill Valley is a southern Marin town in wooded canyons beneath Mount Tamalpais, with its downtown around a small central plaza. Many people with a Mill Valley address live outside city limits, in places such as Tamalpais Valley or Strawberry, where Miller Avenue or East Blithedale may not be the closest option.",
+  "areas": [],
+  "around": "U.S. 101 and State Route 1 provide access. Marin Transit buses serve the town, and narrow hillside streets and limited parking are normal."
+ },
+ "mission-hills": {
+  "county": "Los Angeles County",
+  "intro": "Mission Hills is a Los Angeles neighbourhood in the northern San Fernando Valley, named for the nearby San Fernando Mission, and distinct from the San Diego district of the same name. Businesses are found along Sepulveda Boulevard, Devonshire Street and San Fernando Mission Boulevard, among otherwise residential blocks.",
+  "areas": [],
+  "around": "Interstates 5 and 405 and State Route 118 border or cross the area, making freeway access easy. Metro buses run on Sepulveda and other major streets."
  },
  "montclair": {
   "county": "San Bernardino County",
@@ -84,11 +553,86 @@
   "areas": [],
   "around": "State Route 60 and Interstate 5 are close by. Montebello Bus Lines serves the city, and Metrolink's Montebello/Commerce station lies toward the south."
  },
+ "monterey": {
+  "county": "Monterey County",
+  "intro": "Monterey is a historic city on the southern shore of Monterey Bay, with Fisherman's Wharf, Cannery Row and old adobes drawing visitors. Residential areas such as New Monterey rise steeply from the water. Pacific Grove, Seaside and Carmel are close by, and people often move between them for everyday appointments.",
+  "areas": [
+   "Downtown",
+   "New Monterey",
+   "Cannery Row"
+  ],
+  "around": "State Routes 1 and 68 are the main highways. Monterey-Salinas Transit runs buses from downtown, and parking near the waterfront fills in busy season."
+ },
  "monterey-park": {
   "county": "Los Angeles County",
-  "intro": "Monterey Park, in the western San Gabriel Valley, is widely known for its Chinese American community and restaurants along Atlantic and Garvey boulevards. Many local businesses serve patients in more than one language, which is worth asking about when calling.",
+  "intro": "Monterey Park, in the western San Gabriel Valley, is widely known for its Chinese American community and restaurants along Atlantic Boulevard and Garvey Avenue. Many local businesses serve patients in more than one language, which is worth asking about when calling.",
   "areas": [],
   "around": "Interstate 10, State Route 60 and Interstate 710 frame the city. Spirit Bus and Metro buses run locally, and busy plazas can have crowded lots at mealtimes."
+ },
+ "morgan-hill": {
+  "county": "Santa Clara County",
+  "intro": "Morgan Hill sits in the Santa Clara Valley south of San Jose, below the peak of El Toro. A compact downtown along Monterey Road is surrounded by subdivisions and, farther out, larger rural lots, so an office that is close on the map may still mean a drive from the edges of town.",
+  "areas": [],
+  "around": "U.S. 101 and Monterey Road run north to south. Caltrain has a station downtown with mostly commute-hour service, and VTA buses connect toward San Jose and Gilroy."
+ },
+ "national-city": {
+  "county": "San Diego County",
+  "intro": "National City is its own city on San Diego Bay, wedged between San Diego and Chula Vista. Its street grid is compact, with businesses strung along National City Boulevard and Highland Avenue and a shopping area farther east near Plaza Boulevard, which keeps many errands within a short hop.",
+  "areas": [],
+  "around": "Interstates 5 and 805 and State Route 54 frame the city. San Diego Trolley's Blue Line stops at 8th Street and 24th Street, and MTS buses cover the east side."
+ },
+ "newark": {
+  "county": "Alameda County",
+  "intro": "Newark is a flat East Bay city entirely surrounded by Fremont, near the eastern end of the Dumbarton Bridge. Homes fill most of the middle, shops gather along Thornton Avenue and around the NewPark area, and a Fremont office can be just as near as one with a Newark address.",
+  "areas": [],
+  "around": "Interstate 880 and State Route 84 are the main highways. AC Transit buses serve the city and link to BART in neighboring communities."
+ },
+ "newbury-park": {
+  "county": "Ventura County",
+  "intro": "Newbury Park makes up the western side of the Conejo Valley, mostly within the city of Thousand Oaks, with some unincorporated pockets. Neighborhoods spread from the freeway toward the Santa Monica Mountains, so it is worth checking whether a listed Thousand Oaks address is actually on this side of town.",
+  "areas": [
+   "Dos Vientos",
+   "Casa Conejo"
+  ],
+  "around": "U.S. 101 passes through, with Wendy Drive, Borchard Road and Reino Road as local routes. Thousand Oaks Transit buses run here, though most people drive."
+ },
+ "newhall": {
+  "county": "Los Angeles County",
+  "intro": "Newhall is one of the older communities that now form the city of Santa Clarita, at the southern end of the valley. Its center is Main Street, a walkable strip with a library and theater, while hillside and canyon neighborhoods fan out from there toward the pass into Los Angeles.",
+  "areas": [],
+  "around": "State Route 14 and Interstate 5 are close by, and Newhall Avenue and Lyons Avenue carry local traffic. Metrolink's Antelope Valley Line stops at Newhall station, alongside Santa Clarita Transit buses."
+ },
+ "norco": {
+  "county": "Riverside County",
+  "intro": "Norco is a horse-keeping town in northwestern Riverside County, where trails run beside many streets and residential lots are large. Commercial activity sits mainly on Hamner Avenue and Sixth Street, and people also look to neighboring Corona or Eastvale for appointments. Distances are short on a map but trips are generally made by car.",
+  "areas": [],
+  "around": "Interstate 15 cuts through the city. A car is the practical way to get around, with limited Riverside Transit Agency bus service."
+ },
+ "north-hollywood": {
+  "county": "Los Angeles County",
+  "intro": "North Hollywood is a Los Angeles neighborhood in the southeastern San Fernando Valley. Apartment blocks and the NoHo Arts District cluster around Lankershim Boulevard, while the blocks to the north and west are more spread out, with shopping along streets such as Victory and Laurel Canyon.",
+  "areas": [
+   "NoHo Arts District"
+  ],
+  "around": "State Route 170 and U.S. 101 serve the area. The Metro B Line subway and G Line busway meet at North Hollywood station, with further bus routes on the main boulevards."
+ },
+ "northridge": {
+  "county": "Los Angeles County",
+  "intro": "Northridge is a neighborhood of Los Angeles in the north-central San Fernando Valley, home to California State University, Northridge. Its wide, gridded streets put most shopping and offices on Reseda Boulevard, Nordhoff Street and Devonshire Street, with the Northridge Fashion Center toward the western side.",
+  "areas": [],
+  "around": "State Route 118 runs along the north. Metrolink and Amtrak trains stop at Northridge station, and Metro buses follow the main grid; parking lots are common."
+ },
+ "novato": {
+  "county": "Marin County",
+  "intro": "Novato is the northern city of Marin County, spread across valleys separated by oak-covered hills. Old Town along Grant Avenue is one center, but Hamilton, San Marin and other neighborhoods each sit some distance apart, so check which end of the city an office is on.",
+  "areas": [
+   "Old Town",
+   "Hamilton",
+   "San Marin",
+   "Ignacio",
+   "Bel Marin Keys"
+  ],
+  "around": "U.S. 101 and State Route 37 are the main highways. SMART trains stop at San Marin, downtown and Hamilton, and Marin Transit and Golden Gate Transit run buses."
  },
  "oakley": {
   "county": "Contra Costa County",
@@ -96,17 +640,76 @@
   "areas": [],
   "around": "State Routes 4 and 160 are the highway links, with Main Street and Laurel Road carrying local traffic. Tri Delta Transit runs buses, but driving is typical."
  },
+ "palm-desert": {
+  "county": "Riverside County",
+  "intro": "Palm Desert is a Coachella Valley city midway along the string of desert resort towns. El Paseo is its well-known shopping street, and much of the housing lies in gated communities north and south of Highway 111. Seasonal visitors make winter noticeably busier on the roads.",
+  "areas": [],
+  "around": "State Route 111 and Interstate 10 are the east-west routes, with State Route 74 climbing south into the mountains. SunLine Transit Agency provides buses."
+ },
+ "palm-springs": {
+  "county": "Riverside County",
+  "intro": "Palm Springs lies at the western end of the Coachella Valley, pressed against the base of Mount San Jacinto. Downtown and Uptown follow Palm Canyon Drive, while residential neighborhoods stretch east toward the airport. Population swells in the cooler months, which is worth remembering when booking ahead.",
+  "areas": [
+   "Uptown",
+   "Movie Colony",
+   "Old Las Palmas",
+   "Twin Palms"
+  ],
+  "around": "State Route 111 leads into town from Interstate 10. SunLine buses serve the city, and Amtrak has limited service at a station well north of downtown."
+ },
+ "palo-alto": {
+  "county": "Santa Clara County",
+  "intro": "Palo Alto is a Peninsula city next to Stanford University, with two main shopping streets: University Avenue downtown and California Avenue farther south. Between them and out toward the bay are largely residential blocks, and El Camino Real carries a long run of offices and storefronts.",
+  "areas": [
+   "Downtown North",
+   "Professorville",
+   "Midtown",
+   "College Terrace",
+   "Barron Park"
+  ],
+  "around": "U.S. 101, Interstate 280 and El Camino Real run through or alongside the city. Caltrain stops at Palo Alto and California Avenue, with VTA and SamTrans buses."
+ },
+ "panorama-city": {
+  "county": "Los Angeles County",
+  "intro": "Panorama City is a densely settled Los Angeles neighborhood in the middle of the San Fernando Valley, developed as a planned community after World War II. Van Nuys Boulevard is its commercial spine, with shopping centers near Roscoe Boulevard and apartments and houses on the surrounding blocks.",
+  "areas": [],
+  "around": "Van Nuys, Roscoe and Nordhoff are the main streets, and Interstate 405 is a short drive west. Metro buses run often along the larger corridors."
+ },
  "paramount": {
   "county": "Los Angeles County",
   "intro": "Paramount is a densely built city in southeast Los Angeles County, bordered by Long Beach, Downey, Bellflower and Compton. Paramount Boulevard is its main street, and its swap meet is a landmark many people in the region know.",
   "areas": [],
   "around": "Interstates 710 and 105 and State Route 91 are all nearby. Metro and local buses serve the boulevards, and offices generally rely on small shared lots."
  },
+ "paso-robles": {
+  "county": "San Luis Obispo County",
+  "intro": "Paso Robles is a northern San Luis Obispo County city surrounded by vineyard country. The older downtown is laid out around City Park, newer neighborhoods extend east across the Salinas River, and many people with a Paso Robles address live well outside town on rural roads.",
+  "areas": [],
+  "around": "U.S. 101 and State Route 46 cross here. Amtrak's Coast Starlight stops downtown, and local and regional buses are available, though driving is usual."
+ },
+ "petaluma": {
+  "county": "Sonoma County",
+  "intro": "Petaluma is a southern Sonoma County city divided by the Petaluma River and U.S. 101. The historic downtown and older homes are on the west side, while east Petaluma holds many of the newer subdivisions and shopping centers, so crossing town can add time at busy hours.",
+  "areas": [],
+  "around": "U.S. 101 and State Route 116 are key routes, with Washington Street linking both sides. SMART trains stop downtown and at Petaluma North, and Petaluma Transit runs local buses."
+ },
+ "pico-rivera": {
+  "county": "Los Angeles County",
+  "intro": "Pico Rivera is a southeast Los Angeles County city lying between the Rio Hondo and the San Gabriel River. It grew from two communities, Pico and Rivera, and is mainly single-family streets with businesses along Whittier, Washington and Rosemead boulevards. Which end of the city you start from decides which boulevard is handiest.",
+  "areas": [],
+  "around": "Interstate 605 runs along the east side and Interstate 5 passes the southern end. Buses, including Montebello Bus Lines and Metro routes, serve the main boulevards."
+ },
  "piedmont": {
   "county": "Alameda County",
   "intro": "Piedmont is a small, residential city entirely surrounded by Oakland, with large older homes on winding hill streets. It has very little commercial space, so households commonly choose dentists on Oakland's Piedmont Avenue, Grand Avenue or in Montclair Village.",
   "areas": [],
   "around": "Interstate 580 and State Route 13 are the nearest freeways. AC Transit connects with downtown Oakland, and steep streets make driving the usual choice."
+ },
+ "pinole": {
+  "county": "Contra Costa County",
+  "intro": "Pinole is a small, hilly city on the shore of San Pablo Bay, between Richmond and Hercules. Its Old Town sits along San Pablo Avenue, while larger stores and offices are found near the freeway at Fitzgerald Drive and Appian Way. Which of the two is closer depends largely on where you live in the hills.",
+  "areas": [],
+  "around": "Interstate 80 splits the city, and its congestion can matter at commute hours. WestCAT buses serve Pinole, with connections toward BART."
  },
  "pittsburg": {
   "county": "Contra Costa County",
@@ -124,17 +727,301 @@
   ],
   "around": "State Route 57 runs along the west, with State Route 91 to the south. OCTA buses use major streets, and shopping-center parking is plentiful."
  },
+ "placerville": {
+  "county": "El Dorado County",
+  "intro": "Placerville is the El Dorado County seat, a Gold Rush town in the Sierra Nevada foothills east of Sacramento. Main Street runs through a narrow historic center, and a mailing address here can reach far into the surrounding hills, where drives are winding and slower than the distance suggests.",
+  "areas": [],
+  "around": "U.S. 50 passes through town and State Route 49 runs north and south. El Dorado Transit provides buses, but a car is needed for most of the area."
+ },
+ "pleasant-hill": {
+  "county": "Contra Costa County",
+  "intro": "Pleasant Hill sits in central Contra Costa County between Concord and Walnut Creek. A built-up downtown near Crescent Drive, Diablo Valley College and shopping strips along Contra Costa Boulevard are the main landmarks, with quieter residential streets climbing toward the western hills. Offices in either neighboring city may also be close by.",
+  "areas": [],
+  "around": "Interstate 680 runs along the eastern side. Pleasant Hill/Contra Costa Centre BART station is just outside the city limits, and County Connection buses serve local streets."
+ },
+ "porterville": {
+  "county": "Tulare County",
+  "intro": "Porterville is a San Joaquin Valley city at the edge of the Sierra Nevada foothills, in southeastern Tulare County. Besides the town itself, it serves as the shopping and appointment stop for foothill and farm communities nearby, with businesses along Main Street, Olive Avenue and Henderson Avenue.",
+  "areas": [],
+  "around": "State Routes 65 and 190 are the main highways. Buses run by the county's regional transit agency connect neighborhoods and nearby towns."
+ },
+ "poway": {
+  "county": "San Diego County",
+  "intro": "Poway is an inland city in northern San Diego County that calls itself the City in the Country. Most shops and offices line Poway Road and Community Road in the valley, while homes on larger lots spread into the hills to the north and east.",
+  "areas": [],
+  "around": "No freeway crosses the center; Interstate 15 lies to the west and State Route 67 to the east. MTS buses run limited routes, so most visits are by car."
+ },
+ "rancho-cordova": {
+  "county": "Sacramento County",
+  "intro": "Rancho Cordova is a city east of Sacramento on the south side of the American River. It mixes older neighborhoods near Folsom Boulevard with large office parks and newer housing farther south and east, so daytime workers may find an office near their job as convenient as one near home.",
+  "areas": [],
+  "around": "U.S. 50 is the main freeway, with Folsom Boulevard and Sunrise Boulevard as busy local roads. SacRT's Gold Line light rail has several stops in the city."
+ },
+ "rancho-mirage": {
+  "county": "Riverside County",
+  "intro": "Rancho Mirage is a low-density Coachella Valley city between Cathedral City and Palm Desert. Country clubs and walled communities occupy much of the land, and businesses are concentrated along Highway 111, so even short errands usually involve getting in the car. Neighboring cities along the same highway are close enough to consider.",
+  "areas": [],
+  "around": "State Route 111, Bob Hope Drive and Frank Sinatra Drive are common routes, with Interstate 10 to the north. SunLine buses serve the main roads."
+ },
+ "rancho-santa-margarita": {
+  "county": "Orange County",
+  "intro": "Rancho Santa Margarita is a master-planned city in southeastern Orange County at the foot of the Santa Ana Mountains. A town center by the small lake anchors it, and residential villages with their own shopping corners spread along the parkways toward the canyons. Mission Viejo is the next larger center to the west.",
+  "areas": [
+   "Dove Canyon",
+   "Robinson Ranch"
+  ],
+  "around": "State Route 241, a toll road, reaches the city, while Santa Margarita Parkway and Antonio Parkway carry local traffic. OCTA bus service is limited."
+ },
+ "reseda": {
+  "county": "Los Angeles County",
+  "intro": "Reseda is a Los Angeles neighborhood in the western-central San Fernando Valley, largely made up of postwar houses and low apartment buildings. Sherman Way and Reseda Boulevard form its main shopping crossroads, where many small storefront businesses sit close together with street and rear-lot parking.",
+  "areas": [],
+  "around": "U.S. 101 is a few minutes south. Metro buses run on Reseda Boulevard and Sherman Way, and the G Line busway has a Reseda Boulevard stop to the south."
+ },
+ "rocklin": {
+  "county": "Placer County",
+  "intro": "Rocklin is a Placer County suburb northeast of Sacramento, with a past in granite quarrying. Older streets sit near Pacific Street and the railroad, while Stanford Ranch and Whitney Ranch are newer areas to the northwest with their own shopping centers. Roseville and Loomis border it and may be just as close.",
+  "areas": [
+   "Stanford Ranch",
+   "Whitney Ranch"
+  ],
+  "around": "Interstate 80 and State Route 65 serve the city. Capitol Corridor trains stop at Rocklin station on a limited schedule, and Placer County Transit and other buses supplement driving."
+ },
+ "rohnert-park": {
+  "county": "Sonoma County",
+  "intro": "Rohnert Park is a planned Sonoma County city just south of Santa Rosa, near Sonoma State University. Many neighborhoods are grouped by letter, with street names in each starting with the same one, and commercial areas line Rohnert Park Expressway and the freeway corridor. Cotati sits right alongside.",
+  "areas": [],
+  "around": "U.S. 101 runs through the west side. SMART trains stop at Rohnert Park station, with Cotati station nearby, and Sonoma County Transit runs buses."
+ },
+ "rosemead": {
+  "county": "Los Angeles County",
+  "intro": "Rosemead is a western San Gabriel Valley city between El Monte and San Gabriel. Small shopping plazas with their own lots line Valley Boulevard and Garvey Avenue, many with signs in several languages, and residential streets fill the blocks between them. Neighboring cities are only a few minutes away.",
+  "areas": [],
+  "around": "Interstate 10 crosses the city and State Route 60 passes along the south. Metro and other buses use Valley, Garvey and Rosemead boulevards."
+ },
+ "rowland-heights": {
+  "county": "Los Angeles County",
+  "intro": "Rowland Heights is an unincorporated community in the eastern San Gabriel Valley, governed by Los Angeles County rather than a city council. Plazas along Colima Road and near Nogales Street and Fullerton Road hold much of the business, with hillside housing rising to the south.",
+  "areas": [],
+  "around": "State Route 60 is the main freeway. Foothill Transit buses serve the larger streets, and plaza parking can fill at mealtimes and on weekends."
+ },
+ "san-bruno": {
+  "county": "San Mateo County",
+  "intro": "San Bruno is a Peninsula city beside San Francisco International Airport. The flat eastern side has the old downtown on San Mateo Avenue and the Tanforan area, while neighborhoods to the west climb steeply toward Skyline Boulevard and are often cooler and foggier. Which side you live on shapes the easiest trip.",
+  "areas": [
+   "Rollingwood",
+   "Crestmoor",
+   "Belle Air Park"
+  ],
+  "around": "Interstates 280 and 380, U.S. 101 and El Camino Real all serve the city. BART and Caltrain each have a San Bruno station, and SamTrans runs buses."
+ },
+ "san-carlos": {
+  "county": "San Mateo County",
+  "intro": "San Carlos lies between Belmont and Redwood City on the Peninsula. Laurel Street is its walkable downtown, offices and light industry sit east of the tracks, and winding residential streets run up into the western hills. Someone living up the slopes will usually drive down toward El Camino Real or Laurel Street for appointments.",
+  "areas": [
+   "White Oaks"
+  ],
+  "around": "El Camino Real, U.S. 101 and, higher up, Interstate 280 are the north-south routes. Caltrain stops at San Carlos station, a short walk from Laurel Street."
+ },
+ "san-clemente": {
+  "county": "Orange County",
+  "intro": "San Clemente is the southern end of coastal Orange County, a hilly beach city bordering Camp Pendleton. The older village centers on Avenida Del Mar near the pier, while Talega and other newer neighborhoods lie well inland, a real drive from the shore. Where you live in the city affects which offices are convenient.",
+  "areas": [
+   "Talega",
+   "Forster Ranch",
+   "Rancho San Clemente"
+  ],
+  "around": "Interstate 5 and El Camino Real are the main routes, with OCTA buses. Trains stop in town, but storm and bluff damage has interrupted service at times, so check before relying on them."
+ },
+ "san-dimas": {
+  "county": "Los Angeles County",
+  "intro": "San Dimas is an eastern San Gabriel Valley foothill city next to La Verne and Glendora. Its downtown on Bonita Avenue has an Old West look, shopping centers sit along Arrow Highway and near the freeways, and the Via Verde area is set apart to the southwest.",
+  "areas": [
+   "Via Verde"
+  ],
+  "around": "State Routes 57 and 210 serve the city, with Interstate 10 nearby. The Metro A Line stops at San Dimas station near downtown, and Foothill Transit runs buses."
+ },
+ "san-fernando": {
+  "county": "Los Angeles County",
+  "intro": "San Fernando is a small independent city entirely surrounded by Los Angeles in the northeast San Fernando Valley. Its compact grid makes it easy to cross, with many businesses on San Fernando Road, Maclay Avenue and around the downtown mall district. Neighboring Sylmar, Pacoima and Mission Hills are also close.",
+  "areas": [],
+  "around": "Interstates 5 and 210 and State Route 118 are all close. Metrolink stops at Sylmar/San Fernando station, and Metro buses and a city trolley cover local streets."
+ },
  "san-gabriel": {
   "county": "Los Angeles County",
   "intro": "San Gabriel grew up around its eighteenth-century mission, and its Valley Boulevard is now a well-known destination for Chinese and other Asian dining. The historic Mission District has a slower pace than the boulevard's busy plazas.",
   "areas": [],
   "around": "Interstate 10 is just south, and Las Tunas Drive, Del Mar Avenue and San Gabriel Boulevard are common routes. Plaza parking on Valley fills up on weekends."
  },
+ "san-juan-capistrano": {
+  "county": "Orange County",
+  "intro": "San Juan Capistrano is an inland south Orange County city that grew up around its Spanish mission. Downtown, including the historic Los Rios district, is walkable, but equestrian properties and neighborhoods extend along the creek valleys and hills, where driving is expected. Dana Point and Laguna Niguel border the city.",
+  "areas": [
+   "Los Rios"
+  ],
+  "around": "Interstate 5 and Ortega Highway (State Route 74) meet here. Metrolink and Amtrak Pacific Surfliner use the downtown station, and OCTA operates buses."
+ },
+ "san-luis-obispo": {
+  "county": "San Luis Obispo County",
+  "intro": "San Luis Obispo is the county seat of the Central Coast county of the same name and home to Cal Poly. Downtown centers on Higuera Street and Mission Plaza, with more offices spread south toward the airport. The student calendar affects traffic and parking, and people from smaller towns around the county often come here too.",
+  "areas": [],
+  "around": "U.S. 101 and State Route 1 cross the city, and State Route 227 heads south. SLO Transit runs local buses, and Amtrak stops at a station southeast of downtown."
+ },
+ "san-marino": {
+  "county": "Los Angeles County",
+  "intro": "San Marino is a quiet, mostly residential city just southeast of Pasadena, known as the setting of the Huntington Library and its gardens. Commercial space is limited to short stretches such as Mission Street and Huntington Drive, so many residents also look in Pasadena, San Gabriel or South Pasadena.",
+  "areas": [],
+  "around": "Huntington Drive is the main east-west road, with Sierra Madre Boulevard also in use. There is no rail station in the city and bus service is modest."
+ },
+ "san-pedro": {
+  "county": "Los Angeles County",
+  "intro": "San Pedro is a Los Angeles community at the southern end of the Palos Verdes Peninsula, facing the Port of Los Angeles. It is far from central Los Angeles, with its own downtown near the waterfront and shopping along Gaffey Street and Western Avenue. Looking close to home avoids a long freeway trip north.",
+  "areas": [
+   "Point Fermin",
+   "Downtown"
+  ],
+  "around": "Interstate 110 ends here and State Route 47 crosses the Vincent Thomas Bridge. Metro's J Line and other buses and local DASH routes provide transit."
+ },
+ "san-rafael": {
+  "county": "Marin County",
+  "intro": "San Rafael is the Marin County seat, with a downtown built around Fourth Street. North of a hill lies Terra Linda, which feels like a separate district, and the flat Canal neighborhood sits to the southeast along the water. Which of these areas you are in makes a real difference to travel time.",
+  "areas": [
+   "Terra Linda",
+   "Canal",
+   "Gerstle Park",
+   "Dominican",
+   "Sun Valley"
+  ],
+  "around": "U.S. 101 and Interstate 580, which leads to the Richmond bridge, meet here. SMART stops downtown and at Marin Civic Center, and Marin Transit and Golden Gate Transit run buses."
+ },
+ "santa-barbara": {
+  "county": "Santa Barbara County",
+  "intro": "Santa Barbara occupies a narrow coastal shelf between the Pacific and the Santa Ynez Mountains. State Street runs from the waterfront through downtown to the upper State area, where many offices and parking lots are found. Hillside neighborhoods such as the Riviera involve slower, twisting streets.",
+  "areas": [
+   "Mesa",
+   "Riviera",
+   "San Roque",
+   "Eastside",
+   "Westside"
+  ],
+  "around": "U.S. 101 runs east to west through the city, with State Route 154 crossing the mountains. MTD buses cover the city, and Amtrak stops near the waterfront."
+ },
+ "santa-cruz": {
+  "county": "Santa Cruz County",
+  "intro": "Santa Cruz sits on the north side of Monterey Bay, with a beach boardwalk, a downtown along Pacific Avenue and a University of California campus on the hill. The San Lorenzo River splits east from west, and addresses outside city limits often still read Santa Cruz.",
+  "areas": [
+   "Westside",
+   "Seabright",
+   "Beach Flats"
+  ],
+  "around": "State Routes 1, 17 and 9 lead into town; weekend beach traffic can be heavy. Santa Cruz METRO runs local buses and service over the hill toward San Jose."
+ },
+ "santa-paula": {
+  "county": "Ventura County",
+  "intro": "Santa Paula is a Ventura County city in the Santa Clara River Valley, surrounded by citrus and avocado orchards. Its older downtown follows Main Street, known for murals and early twentieth-century buildings, and the town is compact enough that most neighborhoods are a few minutes from it.",
+  "areas": [],
+  "around": "State Route 126 runs between Ventura and Santa Clarita, and State Route 150 heads toward Ojai. Regional and local buses are available, though most people drive."
+ },
+ "santee": {
+  "county": "San Diego County",
+  "intro": "Santee is an East County suburb of San Diego along the San Diego River, ringed by hills and Mission Trails Regional Park. Mission Gorge Road is the main commercial street, with the Town Center shopping area near the middle and houses spreading north and south.",
+  "areas": [],
+  "around": "State Routes 52, 67 and 125 serve the city. The Copper Line trolley links Santee Town Center with El Cajon, where riders change for other lines; MTS also runs buses."
+ },
+ "saratoga": {
+  "county": "Santa Clara County",
+  "intro": "Saratoga is a residential city in the western Santa Clara Valley, rising into the Santa Cruz Mountains. The Village on Big Basin Way is a small walkable center, with other shops at a few crossroads, and many households also search in Los Gatos, Campbell or west San Jose.",
+  "areas": [
+   "Saratoga Village"
+  ],
+  "around": "State Route 85 and Saratoga-Sunnyvale Road are the usual routes, and State Route 9 climbs into the hills. VTA bus coverage is thin."
+ },
+ "sherman-oaks": {
+  "county": "Los Angeles County",
+  "intro": "Sherman Oaks is a Los Angeles neighborhood on the south side of the San Fernando Valley. Offices and restaurants follow Ventura Boulevard for a long stretch, the Galleria stands near the freeway junction, and streets south of the boulevard turn hilly. A few blocks along Ventura can mean quite different parking and access.",
+  "areas": [],
+  "around": "U.S. 101 and Interstate 405 meet here and are often congested. Metro buses run on Ventura and Van Nuys boulevards, and street parking rules vary block to block."
+ },
+ "south-pasadena": {
+  "county": "Los Angeles County",
+  "intro": "South Pasadena is a separate small city between Pasadena and northeast Los Angeles, with tree-lined residential streets. Businesses gather on Mission Street near the rail stop and along Fair Oaks Avenue, and its modest size means much of town is close to one of the two.",
+  "areas": [],
+  "around": "State Route 110, the Arroyo Seco Parkway, begins at the Pasadena line and runs toward downtown Los Angeles. The Metro A Line stops at South Pasadena station."
+ },
+ "south-san-francisco": {
+  "county": "San Mateo County",
+  "intro": "South San Francisco is its own city, not a district of San Francisco, tucked below San Bruno Mountain. The older downtown is on Grand Avenue, biotech campuses fill the land east of U.S. 101, and hillside neighborhoods such as Westborough lie toward Interstate 280. Those three parts feel quite distinct.",
+  "areas": [
+   "Westborough",
+   "Sunshine Gardens",
+   "Winston Manor"
+  ],
+  "around": "U.S. 101, Interstate 280 and El Camino Real are the main routes. BART, Caltrain and SamTrans serve the city, and a weekday commuter ferry uses Oyster Point."
+ },
+ "studio-city": {
+  "county": "Los Angeles County",
+  "intro": "Studio City is a Los Angeles neighborhood in the southeastern San Fernando Valley, named for the film lot that opened there in the silent era. Ventura Boulevard holds most storefronts and offices, backed by residential streets that run up into the Santa Monica Mountains. Hill addresses mean a drive down to the boulevard.",
+  "areas": [],
+  "around": "U.S. 101 and Laurel Canyon Boulevard are common routes. The B Line's Universal City/Studio City station sits at the eastern edge, and metered parking is typical along Ventura."
+ },
+ "tarzana": {
+  "county": "Los Angeles County",
+  "intro": "Tarzana takes its name from Tarzan; author Edgar Rice Burroughs once owned a ranch here. This Los Angeles neighborhood in the southwestern Valley has office buildings and shops strung along Ventura Boulevard, with hillside homes to the south. Reseda and Encino border it and are also close.",
+  "areas": [],
+  "around": "U.S. 101 crosses the neighborhood, and Reseda Boulevard is the main north-south street. Metro buses serve both corridors."
+ },
+ "temple-city": {
+  "county": "Los Angeles County",
+  "intro": "Temple City is a largely residential city in the western San Gabriel Valley, just south of Arcadia. Its downtown is a few blocks of Las Tunas Drive, and more businesses line Rosemead Boulevard, so most destinations in town are only short drives apart. Arcadia and San Gabriel offices are also nearby.",
+  "areas": [],
+  "around": "Interstates 10 and 210 are each a few miles away. Metro and other buses run on Las Tunas and Rosemead, and there is no rail station within the city."
+ },
+ "tulare": {
+  "county": "Tulare County",
+  "intro": "Tulare is a farming city in the southern San Joaquin Valley, south of Visalia, and the host of the World Ag Expo. Businesses are spread between the older downtown, the length of Tulare Avenue and newer shopping areas toward the north and east, so check which side of town an office is on.",
+  "areas": [],
+  "around": "State Route 99 runs through the city and State Route 137 crosses it. Local and county buses operate, but a car is the usual way to reach appointments."
+ },
  "union-city": {
   "county": "Alameda County",
   "intro": "Union City, between Hayward and Fremont, grew from the older communities of Alvarado and Decoto into a diverse suburban city. This is the California city, not the New Jersey one, and its two historic districts still anchor opposite ends.",
   "areas": [],
   "around": "BART's Union City station sits near Decoto, and Interstate 880 runs along the western side. Union City Transit buses connect neighborhoods with the station."
+ },
+ "valencia": {
+  "county": "Los Angeles County",
+  "intro": "Valencia is a planned community within the Santa Clarita area, partly inside city limits and partly unincorporated. Its villages are linked by landscaped walking paths called paseos, while offices and shops concentrate around Town Center Drive, McBean Parkway and the business parks near the freeway.",
+  "areas": [],
+  "around": "Interstate 5 runs along the west side, with McBean Parkway and Valencia Boulevard as main local roads. Santa Clarita Transit has a transfer center by the mall."
+ },
+ "valley-village": {
+  "county": "Los Angeles County",
+  "intro": "Valley Village is a small Los Angeles neighborhood west of North Hollywood, mostly apartments, townhomes and single houses on calm side streets. It has relatively few commercial blocks of its own, found chiefly on Magnolia Boulevard and Laurel Canyon Boulevard, so nearby North Hollywood and Studio City widen the options.",
+  "areas": [],
+  "around": "State Route 170 forms much of the eastern edge and U.S. 101 is close to the south. The G Line busway stops at Laurel Canyon Boulevard."
+ },
+ "van-nuys": {
+  "county": "Los Angeles County",
+  "intro": "Van Nuys is a large central San Fernando Valley neighborhood of Los Angeles with its own civic center, where courts and government offices bring in daytime crowds. Businesses run along Van Nuys, Victory and Sepulveda boulevards, and the airport occupies a broad area to the west.",
+  "areas": [],
+  "around": "Interstate 405 passes through the western side. The G Line busway, Metro buses and a Metrolink and Amtrak station on Van Nuys Boulevard provide transit."
+ },
+ "ventura": {
+  "county": "Ventura County",
+  "intro": "Ventura, formally San Buenaventura, stretches along the coast from the Ventura River to the Santa Clara River. Downtown and its mission are at the western end, Midtown holds many offices around Main Street and Loma Vista Road, and the East End is a separate drive.",
+  "areas": [
+   "Downtown",
+   "Midtown",
+   "East End",
+   "Pierpont"
+  ],
+  "around": "U.S. 101 and State Routes 126 and 33 serve the city. Gold Coast Transit runs buses, Amtrak stops near downtown and Metrolink uses the Ventura-East station."
+ },
+ "walnut": {
+  "county": "Los Angeles County",
+  "intro": "Walnut is a hilly, mainly residential city in the eastern San Gabriel Valley, with Mt. San Antonio College inside its borders. Retail is limited to a handful of plazas along roads such as Amar and Valley, and neighboring Diamond Bar, West Covina and Rowland Heights are within easy reach.",
+  "areas": [],
+  "around": "Grand Avenue, Amar Road and Valley Boulevard are the main streets, with State Routes 57 and 60 close by. Foothill Transit buses serve the city."
  },
  "walnut-creek": {
   "county": "Contra Costa County",
@@ -147,6 +1034,49 @@
   ],
   "around": "Interstate 680 and State Route 24 meet here. BART serves Walnut Creek and Pleasant Hill stations, County Connection runs buses, and downtown garages ease parking."
  },
+ "watsonville": {
+  "county": "Santa Cruz County",
+  "intro": "Watsonville anchors the Pajaro Valley at the southern end of Santa Cruz County, amid strawberry and apple growing land. The downtown plaza and Main Street form the old center, and Freedom Boulevard carries a long line of shops and offices northward. The Pajaro community lies just across the river.",
+  "areas": [],
+  "around": "State Route 1 passes the city, and State Routes 129 and 152 head inland. Santa Cruz METRO buses connect to Santa Cruz and nearby communities."
+ },
+ "west-hills": {
+  "county": "Los Angeles County",
+  "intro": "West Hills is a Los Angeles neighborhood at the far western edge of the San Fernando Valley, against the Simi Hills. It is chiefly houses, with shopping at corners and centers along Fallbrook Avenue and Platt Avenue, and Canoga Park and Woodland Hills next door.",
+  "areas": [],
+  "around": "Roscoe Boulevard, Sherman Way and Valley Circle Boulevard are key streets; U.S. 101 is a drive to the south. Metro buses run on some routes, but cars dominate."
+ },
+ "west-hollywood": {
+  "county": "Los Angeles County",
+  "intro": "West Hollywood is an independent city, bordered mostly by Los Angeles, packed into under two square miles. Santa Monica Boulevard, the Sunset Strip and Melrose Avenue carry most business, so walking between places is realistic, though parking takes planning and permit rules apply on many blocks.",
+  "areas": [
+   "Sunset Strip",
+   "Norma Triangle",
+   "West Hollywood West"
+  ],
+  "around": "Santa Monica and Sunset boulevards are the main routes, with no freeway or rail station in the city. Metro buses and the free Cityline shuttle provide transit."
+ },
+ "westlake-village": {
+  "county": "Los Angeles County",
+  "intro": "Westlake Village is a small city in the Conejo Valley built around a man-made lake. The name also covers a neighboring part of Thousand Oaks across the Ventura County line, so check the exact address of any office listed as Westlake Village. Agoura Hills lies just to the east.",
+  "areas": [],
+  "around": "U.S. 101 runs through, with Westlake Boulevard, Lindero Canyon Road and Thousand Oaks Boulevard as local routes. Bus service is limited and parking lots are common."
+ },
+ "woodland": {
+  "county": "Yolo County",
+  "intro": "Woodland is the Yolo County seat, northwest of Sacramento in open farm country. A historic downtown with Victorian buildings runs along Main Street, East Street and the freeway side hold larger stores, and residents of surrounding rural towns often come in for appointments. Davis lies a short drive to the south.",
+  "areas": [],
+  "around": "Interstate 5 and State Route 113 meet at the city, the latter leading to Davis. Yolobus provides local and regional service."
+ },
+ "woodland-hills": {
+  "county": "Los Angeles County",
+  "intro": "Woodland Hills is a Los Angeles neighborhood in the southwest corner of the San Fernando Valley. Warner Center is a dense district of office towers and shopping, quite unlike the winding residential roads south of Ventura Boulevard, where some trips take longer than expected. Check which part of the area an office is in.",
+  "areas": [
+   "Warner Center",
+   "Walnut Acres"
+  ],
+  "around": "U.S. 101 and Topanga Canyon Boulevard (State Route 27) are the main routes. The Metro G Line serves the Warner Center area and Pierce College, with local buses."
+ },
  "yorba-linda": {
   "county": "Orange County",
   "intro": "Yorba Linda is a hilly, largely residential city in northeast Orange County, known as Richard Nixon's birthplace and site of his presidential library. Horse trails and larger lots give parts of it a semi-rural feel, with services gathered in shopping centers.",
@@ -156,5 +1086,11 @@
    "Bryant Ranch"
   ],
   "around": "State Route 91 and Imperial Highway are the main approaches, with Yorba Linda Boulevard crossing town. Expect to drive; centers generally have generous free parking."
+ },
+ "yuba-city": {
+  "county": "Sutter County",
+  "intro": "Yuba City is the Sutter County seat, on the west bank of the Feather River facing Marysville. It spreads in a broad grid among orchards, with a small downtown on Plumas Street and busier retail along Colusa Avenue and Gray Avenue. Offices across the river in Marysville are also within reach.",
+  "areas": [],
+  "around": "State Routes 99 and 20 cross the city. Yuba-Sutter Transit buses link it with Marysville and run commuter trips to Sacramento."
  }
 }

@@ -28,6 +28,7 @@ export default function About({ practices, towns, claimed }: Props) {
         <section className="x-section x-prose">
           <h2>Where the details come from</h2>
           <p>Most listings were compiled from public business information: the practice’s name, address, phone number, website and opening hours. Offices move, change hours and close, so any of these can be out of date. Call before you travel.</p>
+          <p>Listings marked “From public records” come from the US National Plan and Provider Enumeration System (the NPI registry) or from OpenStreetMap, © OpenStreetMap contributors. We have not checked them with the practice, and they take no online requests: use the phone number.</p>
           <p>When a practice claims its listing it can correct the details itself and receive appointment requests. Until then the page says “Not yet claimed”.</p>
           <h2>How practices are ordered</h2>
           <p>On a city page, claimed practices come first and everything else follows in alphabetical order. We do not rank practices by quality and we do not sell positions in those lists.</p>
@@ -35,7 +36,7 @@ export default function About({ practices, towns, claimed }: Props) {
           <ul>
             <li><strong>Star ratings.</strong> We have no reviews of our own that we can stand behind, so we show none.</li>
             <li><strong>Insurance acceptance.</strong> We have not confirmed which plans each office takes. Our <A href="/insurance">insurance pages</A> explain how to check.</li>
-            <li><strong>Specialties we cannot show.</strong> Where a city page groups practices by focus, it is going by the words in the practice’s name. A general dentist may offer the same treatment.</li>
+            <li><strong>Specialties we cannot show.</strong> Where a city page groups practices by focus, it is going by the words in the practice’s name or the specialty it registered. A general dentist may offer the same treatment.</li>
           </ul>
           <h2>Medical information</h2>
           <p>Our <A href="/services">treatment guides</A> are general information. They are not a diagnosis and do not replace an examination by a licensed dentist.</p>

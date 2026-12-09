@@ -6,7 +6,7 @@ const GROUPS: { heading: string; items: { q: string; a: string }[] }[] = [
   {
     heading: 'Searching',
     items: [
-      { q: 'Which areas are covered?', a: 'California, Massachusetts, Connecticut and New Jersey. Coverage differs a lot between towns, and some large California cities have only a few listings.' },
+      { q: 'Which areas are covered?', a: 'California, Massachusetts, Connecticut and New Jersey. Coverage differs between towns. Many listings come from public records and show only a name, address and phone number.' },
       { q: 'Can I search by ZIP code or street?', a: 'Yes. Use the search page, or the box above the practice list on any city page.' },
       { q: 'How do I find a dentist open on Saturday?', a: 'Open your city and tap “Open Saturday”. Hours come from the listing, so confirm by phone.' },
       { q: 'Why is there no rating beside each practice?', a: 'We have no verified reviews of our own, so we show none.' },

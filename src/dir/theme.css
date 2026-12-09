@@ -279,3 +279,5 @@ a.x-tile:hover { border-color: var(--x-ink); }
   .x-callbar .x-btn { flex: 1; justify-content: center; min-height: 46px; }
   .x-callbar .x-btn:last-child { flex: 2; }
 }
+
+.x-source { margin-top: 14px; font-size: 13px; color: #2b3140; max-width: 62ch; }

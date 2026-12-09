@@ -3,9 +3,10 @@ import { Frame } from '@/dir/chrome';
 import { BookDays } from '@/dir/BookDays';
 import { SEOHead } from '@/components/seo/SEOHead';
 import { A, Card, clock, ClinicRows, Crumbs, Faq, JsonLd, Lanes, SITE, telHref, weekRows, DAYS, type RowClinic } from '@/dir/parts';
-import { cityFor, CLINIC_COLUMNS, db, getHoursFor, getPlaces, miles, toClinic, type Week } from '@/dir/data';
+import { cityFor, CLINIC_COLUMNS, db, extraClinics, findExtra, fromExtra, getHoursFor, getPlaces, miles, toClinic, type ClinicRow, type Week } from '@/dir/data';
+import { isDentalListing } from '@/dir/listing';
 import { DAY, row } from '@/dir/server';
-import { SPECIALTIES, specialtyOf, TREATMENT_SPECIALTY } from '@/dir/specialty';
+import { focusOf, SPECIALTIES, TREATMENT_SPECIALTY } from '@/dir/specialty';
 import { GUIDES } from '@/dir/content/guides';
 import { ownDescription } from '@/lib/ownDescription';
 
@@ -44,7 +45,9 @@ export default function ClinicPage({ clinic, about, week, place, nearby, dentist
     address && { q: `Where is ${clinic.name}?`, a: `${address}.${nearby[0] ? ` The nearest other practice in the directory is ${nearby[0].name}.` : ''}` },
     {
       q: `How do I get an appointment at ${clinic.name}?`,
-      a: clinic.claimed
+      a: clinic.record
+        ? clinic.phone ? `Call ${clinic.phone}. This page was built from public records, so online requests are not offered.` : 'Use the practice’s website. This page was built from public records.'
+        : clinic.claimed
         ? `Send a request from this page${clinic.phone ? ` or call ${clinic.phone}` : ''}. The practice confirms the time.`
         : clinic.phone ? `Call ${clinic.phone}. The practice has not joined AppointPanda, so online requests are not delivered to it automatically.` : 'The listing has no phone number. Check the practice’s website.',
     },
@@ -52,7 +55,7 @@ export default function ClinicPage({ clinic, about, week, place, nearby, dentist
 
   return (
     <Frame>
-      <SEOHead title={title} description={description} canonical={`/clinic/${clinic.slug}`} />
+      <SEOHead title={title} description={description} canonical={`/clinic/${clinic.slug}`} noindex={clinic.record && !week} />
       <JsonLd id="dentist" data={{
         '@context': 'https://schema.org', '@type': 'Dentist', name: clinic.name, url: `${SITE}/clinic/${clinic.slug}`,
         telephone: clinic.phone ?? undefined, image: clinic.image ?? undefined, address: address ?? undefined,
@@ -61,7 +64,7 @@ export default function ClinicPage({ clinic, about, week, place, nearby, dentist
       }} />
       <div className="x-callbar">
         {clinic.phone && <a className="x-btn ghost" href={telHref(clinic.phone)}>Call</a>}
-        <A className="x-btn" href={`/book/${clinic.id}`} rel="nofollow">Request appointment</A>
+        {!clinic.record && <A className="x-btn" href={`/book/${clinic.id}`} rel="nofollow">Request appointment</A>}
       </div>
       <div className="x-wrap">
         <div className="x-hero">
@@ -69,16 +72,22 @@ export default function ClinicPage({ clinic, about, week, place, nearby, dentist
           <h1 className="x-h1">{clinic.name}{where && <em> · {where}</em>}</h1>
           {address && <p className="x-lead">{address}</p>}
           <div className="x-chips">
-            {clinic.verified ? <span className="x-chip dark">Verified practice</span> : clinic.claimed ? <span className="x-chip dark">Claimed by the practice</span> : <span className="x-chip">Not yet claimed</span>}
+            {clinic.verified ? <span className="x-chip dark">Verified practice</span> : clinic.claimed ? <span className="x-chip dark">Claimed by the practice</span> : <span className="x-chip">{clinic.record ? 'From public records' : 'Not yet claimed'}</span>}
             {clinic.tags?.map((t) => <span key={t} className="x-chip">{t}</span>)}
           </div>
           <div className="x-chips" style={{ marginTop: 16 }}>
-            <A className="x-btn" href={`/book/${clinic.id}`} rel="nofollow">Request an appointment</A>
+            {!clinic.record && <A className="x-btn" href={`/book/${clinic.id}`} rel="nofollow">Request an appointment</A>}
             {clinic.phone && <a className="x-btn ghost" href={telHref(clinic.phone)}>Call {clinic.phone}</a>}
             {clinic.website && <a className="x-btn ghost" href={clinic.website} target="_blank" rel="nofollow noopener">Website</a>}
             <a className="x-btn ghost" href={maps} target="_blank" rel="nofollow noopener">Directions</a>
           </div>
-          {week && <BookDays id={clinic.id} week={week} />}
+          {week && !clinic.record && <BookDays id={clinic.id} week={week} />}
+          {clinic.record && (
+            <p className="x-source">
+              Name, address and phone come from the US National Provider registry{week || clinic.website ? ' and OpenStreetMap (© OpenStreetMap contributors)' : ' or OpenStreetMap'}.
+              The practice has not confirmed them, so call before you go.
+            </p>
+          )}
         </div>
 
         <div className="x-window">
@@ -132,9 +141,11 @@ export default function ClinicPage({ clinic, about, week, place, nearby, dentist
               <div className="x-card x-feature">
                 <div>
                   <h3>Is this your practice?</h3>
-                  <p>Claim the listing to fix your details, set hours and receive requests.</p>
+                  <p>{clinic.record ? 'Send us your details to confirm this page, add hours and take requests.' : 'Claim the listing to fix your details, set hours and receive requests.'}</p>
                 </div>
-                <A className="x-btn" href={`/claim-profile?clinic=${encodeURIComponent(clinic.name)}`} rel="nofollow">Claim this listing</A>
+                {clinic.record
+                  ? <A className="x-btn" href="/list-your-practice" rel="nofollow">Add your details</A>
+                  : <A className="x-btn" href={`/claim-profile?clinic=${encodeURIComponent(clinic.name)}`} rel="nofollow">Claim this listing</A>}
               </div>
               <div className="x-card">
                 <h3>Something wrong?</h3>
@@ -162,31 +173,37 @@ export const getStaticPaths: GetStaticPaths = async () => ({ paths: [], fallback
 
 export const getStaticProps: GetStaticProps<Props> = async ({ params }) => {
   const slug = String(params?.clinicSlug);
-  const [record] = await db(`clinics?select=${CLINIC_COLUMNS},website,description,updated_at&slug=eq.${encodeURIComponent(slug)}&is_active=eq.true&limit=1`);
-  if (!record) return { notFound: true, revalidate: DAY };
+  const [stored] = await db(`clinics?select=${CLINIC_COLUMNS},website,description,updated_at&slug=eq.${encodeURIComponent(slug)}&is_active=eq.true&limit=1`);
+  const extra = stored ? undefined : findExtra(slug);
+  const record = stored ?? (extra && { id: extra.i, name: extra.n, slug: extra.s, address: extra.a, phone: extra.p ?? null, website: extra.w ?? null, latitude: extra.g?.[0] ?? null, longitude: extra.g?.[1] ?? null });
+  if (!record || !isDentalListing(record.name)) return { notFound: true, revalidate: DAY };
 
   const { states, cities } = await getPlaces();
-  const city = cityFor(cities, record.city_id, record.address);
+  const city = cityFor(cities, record.city_id ?? null, record.address);
   const state = city && states.find((s) => s.slug === city.stateSlug);
   const claimed = record.claim_status === 'claimed';
   const here = { lat: record.latitude, lng: record.longitude };
 
   // Only this city's practices are read, to find the closest ones.
   // Towns without a city record are matched on the address instead.
+  const byAddress = city && state ? `*, ${city.name}, ${state.abbr} *` : '';
   const filter = city?.id.startsWith('town:')
-    ? `address=ilike.${encodeURIComponent(`*, ${city.name}, ${state!.abbr} *`)}`
-    : `city_id=eq.${city?.id}`;
+    ? `address=ilike.${encodeURIComponent(byAddress)}`
+    : `or=${encodeURIComponent(`(city_id.eq.${city?.id},address.ilike."${byAddress}")`)}`;
   const local = city ? await db(`clinics?select=${CLINIC_COLUMNS}&${filter}&is_active=eq.true&is_duplicate=eq.false&limit=1000`) : [];
-  const peers = local
-    .filter((c: any) => c.id !== record.id && c.slug)
-    .map((c: any) => toClinic(c, city!.id))
+  const others: ClinicRow[] = local
+    .filter((c: any) => c.slug && isDentalListing(c.name) && cityFor(cities, c.city_id, c.address)?.id === city!.id)
+    .map((c: any) => toClinic(c, city!.id));
+  const peers = others
+    .concat(city ? extraClinics(cities).filter((c) => c.cityId === city.id) : [])
+    .filter((c) => c.id !== record.id)
     .map((c) => ({ c, d: miles(here, c) }))
     .sort((a, b) => a.d - b.d)
     .slice(0, 5);
 
   const [hours, dentists] = await Promise.all([
     getHoursFor([record.id, ...peers.map((p) => p.c.id)]),
-    db(`dentists?select=name,slug,title&clinic_id=eq.${record.id}&is_active=eq.true&limit=20`),
+    extra ? [] : db(`dentists?select=name,slug,title&clinic_id=eq.${record.id}&is_active=eq.true&limit=20`),
   ]);
   const week = hours.get(record.id) ?? null;
   const website = (() => {
@@ -194,17 +211,18 @@ export const getStaticProps: GetStaticProps<Props> = async ({ params }) => {
     try { return new URL(/^https?:\/\//i.test(record.website) ? record.website : `https://${record.website}`).toString(); } catch { return null; }
   })();
 
-  const focus = specialtyOf(record.name);
+  const mine = extra ? fromExtra(extra, city?.id ?? null) : toClinic(record, city?.id ?? null);
+  const focus = focusOf(mine);
   // A practice's own words if it has them; otherwise only facts from this listing.
   const about = ownDescription(record.description) || [
     `${record.name.trim()} is a dental listing${city && state ? ` in ${city.name}, ${state.name}` : ''}${record.address ? ` at ${record.address.replace(/, (USA|United States)$/, '')}` : ''}.`,
     week ? `Its listed week has ${week.filter(Boolean).length} open days${week[6] ? ', Saturday among them' : ''}.` : '',
-    focus.length ? `The name points to ${focus.map((k) => SPECIALTIES.find((s) => s.key === k)!.label.toLowerCase()).join(' and ')} work; confirm the services when you call.` : '',
+    focus.length ? `Its ${extra ? 'registration or name' : 'name'} points to ${focus.map((k) => SPECIALTIES.find((s) => s.key === k)!.label.toLowerCase()).join(' and ')} work; confirm the services when you call.` : '',
     peers[0] && Number.isFinite(peers[0].d) ? `The closest other listing is ${peers[0].c.name}, about ${peers[0].d < 0.2 ? 'next door' : `${peers[0].d.toFixed(1)} miles away`}.` : '',
-    claimed ? '' : 'The practice has not claimed this page, so details have not been confirmed by its staff.',
+    extra ? 'These details come from public records and have not been confirmed by the practice.' : claimed ? '' : 'The practice has not claimed this page, so details have not been confirmed by its staff.',
   ].filter(Boolean).join(' ');
 
-  const base = row(toClinic(record, city?.id ?? null));
+  const base = row(mine);
 
   return {
     props: {

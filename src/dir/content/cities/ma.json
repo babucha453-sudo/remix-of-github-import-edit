@@ -63,7 +63,7 @@
     "county": "Suffolk County",
     "intro": "Tiny in area and densely built, Chelsea sits just over the Tobin Bridge from Charlestown and next to East Boston. A strong Latino community shapes its commercial streets. Because almost everything is close together, the deciding factors for a dentist are more likely to be language, hours and insurance than distance.",
     "areas": ["Chelsea Square", "Admirals Hill", "Prattville"],
-    "around": "The Silver Line SL3 runs to the airport and South Station, commuter rail stops in Chelsea, and MBTA buses cross the city. Route 1 passes overhead."
+    "around": "The Silver Line SL3 runs to Airport station and South Station, commuter rail stops in Chelsea, and MBTA buses cross the city. Route 1 passes overhead."
   },
   "chicopee": {
     "county": "Hampden County",
@@ -91,7 +91,7 @@
   },
   "framingham": {
     "county": "Middlesex County",
-    "intro": "MetroWest's busy crossroads splits roughly between a northern side of residential villages and a denser, diverse south around downtown. Route 9 divides daily life more than newcomers expect. Choosing a dentist on your side of it can save time, especially if you rely on Portuguese- or Spanish-speaking staff concentrated near particular neighborhoods.",
+    "intro": "MetroWest's busy crossroads splits roughly between a northern side of residential villages and a denser, diverse south around downtown. Route 9 divides daily life more than newcomers expect. Choosing a dentist on your side of it can save time, and if you would rather speak Portuguese or Spanish at visits, ask about that when you call.",
     "areas": ["Saxonville", "Nobscot", "South Framingham", "Downtown Framingham"],
     "around": "The Massachusetts Turnpike, Route 9, Route 30 and Route 126 cross the city. Framingham/Worcester commuter rail stops downtown, and MWRTA buses run locally."
   },

@@ -152,7 +152,7 @@ export function Meters({ items, total }: { items: { label: string; value: number
 
 export type RowClinic = {
   id: string; name: string; slug: string; address: string | null; phone: string | null; image: string | null;
-  claimed: boolean; verified: boolean; tags?: string[];
+  claimed: boolean; verified: boolean; record?: boolean; tags?: string[];
   open?: { days: number; early: boolean; late: boolean } | null; // days: bit 0 = Sunday
 };
 
@@ -187,14 +187,20 @@ export function ClinicRows({ clinics }: { clinics: RowClinic[] }) {
             {c.address && <p>{c.address.replace(/, (USA|United States)$/, '')}</p>}
             {c.open && <WeekDots days={c.open.days} />}
             <div className="x-chips">
-              {c.verified ? <span className="x-tag peri">Verified practice</span> : c.claimed ? <span className="x-tag peri">Claimed</span> : <span className="x-tag">Not yet claimed</span>}
+              {c.verified ? <span className="x-tag peri">Verified practice</span> : c.claimed ? <span className="x-tag peri">Claimed</span> : <span className="x-tag">{c.record ? 'From public records' : 'Not yet claimed'}</span>}
               {c.tags?.map((t) => <span key={t} className="x-tag ember">{t}</span>)}
             </div>
           </div>
           <div className="x-actions">
             {c.phone && <a className="x-btn ghost" href={telHref(c.phone)}>Call</a>}
-            <A className="x-btn ghost" href={`/clinic/${c.slug}`}>Hours</A>
-            <A className="x-btn" href={`/book/${c.id}`} rel="nofollow">Request</A>
+            {c.record
+              ? <A className="x-btn" href={`/clinic/${c.slug}`}>Details</A>
+              : (
+                <>
+                  <A className="x-btn ghost" href={`/clinic/${c.slug}`}>Hours</A>
+                  <A className="x-btn" href={`/book/${c.id}`} rel="nofollow">Request</A>
+                </>
+              )}
           </div>
         </article>
       ))}

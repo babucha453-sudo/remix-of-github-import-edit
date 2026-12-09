@@ -1,13 +1,20 @@
 // Server-only directory data. Used from getStaticProps and API routes, never in the browser.
-import { specialtyOf, SPECIALTIES, type SpecialtyKey } from './specialty';
+import { focusOf, SPECIALTIES, type SpecialtyKey } from './specialty';
 import towns from './content/towns.json';
+import aliases from './content/town-aliases.json';
 import { usableImage } from './images';
+import { isDentalListing, tidyName } from './listing';
+import extraCa from './content/extra/ca.json';
+import extraMa from './content/extra/ma.json';
+import extraCt from './content/extra/ct.json';
+import extraNj from './content/extra/nj.json';
 
 export type StateRow = { id: string; name: string; slug: string; abbr: string };
 export type CityRow = { id: string; name: string; slug: string; stateSlug: string; lat: number | null; lng: number | null };
 export type ClinicRow = {
   id: string; name: string; slug: string; cityId: string | null; address: string | null; phone: string | null;
   image: string | null; claimed: boolean; verified: boolean; lat: number | null; lng: number | null;
+  focus?: SpecialtyKey[]; record?: boolean; // record: found in public records, not in the database
 };
 export type DayHours = [string, string] | null; // [open, close] or closed
 export type Week = DayHours[]; // index 0 = Sunday
@@ -73,7 +80,7 @@ export function getPlaces() {
     ]);
     const states: StateRow[] = rawStates.map((s: any) => ({ id: s.id, name: s.name, slug: s.slug, abbr: s.abbreviation || s.slug.toUpperCase() }));
     const cities: CityRow[] = rawCities.map((c: any) => ({
-      id: c.id, name: c.name.trim(), slug: c.slug, stateSlug: c.states.slug,
+      id: c.id, name: tidyName(c.name), slug: c.slug, stateSlug: c.states.slug,
       lat: c.latitude ?? null, lng: c.longitude ?? null,
     }));
     // Towns that practices give in their address but that have no city record yet.
@@ -102,14 +109,46 @@ function townIn(address: string | null) {
   return m ? { town: m[1].trim(), state: m[2].toLowerCase() } : null;
 }
 
-const townKeys = (state: string, town: string) => [town, town.replace(/\s+(Township|Twp|Borough|Boro)$/i, '')].map((t) => `${state}:${norm(t)}`);
+// Village and post-office names that belong to a city are counted with it.
+const ALIASES = aliases as unknown as Record<string, Record<string, string>>;
+const townKeys = (state: string, town: string) =>
+  [town, town.replace(/\s+(Township|Twp|Borough|Boro)$/i, '')].map((t) => `${state}:${norm(ALIASES[state]?.[norm(t)] ?? t)}`);
+
+// Some stored city links are wrong (Union City practices filed under Union, Beverly Hills
+// under Beverly, Massachusetts), so the town in the street address wins when it has a page.
+function resolveCity(direct: CityRow | undefined, address: string | null, byName: (key: string) => CityRow | undefined) {
+  const found = townIn(address);
+  if (!found) return direct;
+  const named = townKeys(found.state, found.town).map(byName).find(Boolean);
+  if (named) return named;
+  return direct && direct.stateSlug === found.state ? direct : undefined;
+}
 
 export function cityFor(cities: CityRow[], cityId: string | null, address: string | null) {
   const direct = cityId ? cities.find((c) => c.id === cityId) : undefined;
-  const found = townIn(address);
-  if (direct || !found) return direct;
-  const keys = townKeys(found.state, found.town);
-  return keys.map((k) => cities.find((c) => `${c.stateSlug}:${norm(c.name)}` === k)).find(Boolean);
+  return resolveCity(direct, address, (key) => cities.find((c) => `${c.stateSlug}:${norm(c.name)}` === key));
+}
+
+// Practices found by scripts/practice-crawler in government records and OpenStreetMap.
+export type Extra = { i: string; s: string; n: string; a: string; p?: string; t?: string[]; h?: DayHours[]; w?: string; g?: number[] };
+export const EXTRAS = [extraCa, extraMa, extraCt, extraNj].flat() as unknown as Extra[];
+const extraById = new Map(EXTRAS.map((e) => [e.i, e]));
+const extraBySlug = new Map(EXTRAS.map((e) => [e.s, e]));
+export const findExtra = (slug: string) => extraBySlug.get(slug);
+
+export const fromExtra = (e: Extra, cityId: string | null): ClinicRow => ({
+  id: e.i, name: e.n, slug: e.s, cityId, address: e.a, phone: e.p ?? null, image: null,
+  claimed: false, verified: false, lat: e.g?.[0] ?? null, lng: e.g?.[1] ?? null,
+  focus: (e.t ?? []) as SpecialtyKey[], record: true,
+});
+
+export function extraClinics(cities: CityRow[]): ClinicRow[] {
+  const byName = new Map(cities.map((c) => [`${c.stateSlug}:${norm(c.name)}`, c.id]));
+  return EXTRAS.flatMap((e) => {
+    const found = townIn(e.a);
+    const cityId = found && townKeys(found.state, found.town).map((k) => byName.get(k)).find(Boolean);
+    return cityId && isDentalListing(e.n) ? [fromExtra(e, cityId)] : [];
+  });
 }
 
 export function getIndex(): Promise<Index> {
@@ -121,12 +160,12 @@ export function getIndex(): Promise<Index> {
     const cities = source.map((c) => ({ ...c }));
     const cityByName = new Map(cities.map((c) => [`${c.stateSlug}:${norm(c.name)}`, c]));
 
-    const clinics: ClinicRow[] = rawClinics.filter((c: any) => c.slug).map((c: any) => {
-      let cityId: string | null = c.city_id && cityById.has(c.city_id) ? c.city_id : null;
-      const found = cityId ? null : townIn(c.address);
-      if (found) cityId = townKeys(found.state, found.town).map((k) => cityByName.get(k)?.id).find(Boolean) ?? null;
-      return toClinic(c, cityId);
+    const listed: ClinicRow[] = rawClinics.filter((c: any) => c.slug && isDentalListing(c.name)).map((c: any) => {
+      return toClinic(c, resolveCity(cityById.get(c.city_id), c.address, (key) => cityByName.get(key))?.id ?? null);
     });
+    // A database listing wins over a public record that uses the same page address.
+    const taken = new Set(listed.map((c) => c.slug));
+    const clinics = listed.concat(extraClinics(cities).filter((c) => !taken.has(c.slug)));
 
     const byCity = new Map<string, ClinicRow[]>();
     for (const clinic of clinics) {
@@ -166,14 +205,24 @@ function toWeeks(rows: any[]): Map<string, Week> {
 
 const HOURS = 'clinic_hours?select=clinic_id,day_of_week,open_time,close_time,is_closed';
 
+const addExtraHours = (map: Map<string, Week>, ids: Iterable<string>) => {
+  for (const id of ids) {
+    const week = extraById.get(id)?.h;
+    if (week) map.set(id, week);
+  }
+  return map;
+};
+
 export async function getHoursFor(ids: string[]): Promise<Map<string, Week>> {
+  const stored = ids.filter((id) => !extraById.has(id));
   const chunks: string[][] = [];
-  for (let i = 0; i < ids.length; i += 100) chunks.push(ids.slice(i, i + 100));
+  for (let i = 0; i < stored.length; i += 100) chunks.push(stored.slice(i, i + 100));
   const rows = await Promise.all(chunks.map((c) => db(`${HOURS}&clinic_id=in.(${c.join(',')})&limit=1000`)));
-  return toWeeks(rows.flat());
+  return addExtraHours(toWeeks(rows.flat()), ids);
 }
 
-export const getAllHours = () => cached('hours', async () => toWeeks(await allRows(`${HOURS}&is_closed=eq.false&order=clinic_id,day_of_week`)));
+export const getAllHours = () =>
+  cached('hours', async () => addExtraHours(toWeeks(await allRows(`${HOURS}&is_closed=eq.false&order=clinic_id,day_of_week`)), extraById.keys()));
 
 // ---- summaries computed from real listings ----
 
@@ -191,7 +240,7 @@ export function statsFor(clinics: ClinicRow[], hours: Map<string, Week>): Stats 
   };
   for (const c of clinics) {
     if (c.claimed) s.claimed++;
-    for (const key of specialtyOf(c.name)) s.specialties.find((x) => x.key === key)!.count++;
+    for (const key of focusOf(c)) s.specialties.find((x) => x.key === key)!.count++;
     const week = hours.get(c.id);
     if (!week) continue;
     s.withHours++;

@@ -3,7 +3,7 @@
     "county": "New Haven County",
     "intro": "Small and hilly, Ansonia lines the Naugatuck River between Derby and Seymour, with brass-era factory buildings still visible downtown. Residents often cross into neighboring Valley towns for everyday errands. It makes sense to widen a dentist search to those neighbors, since the distances involved are short.",
     "areas": [],
-    "around": "Route 8 runs through the Valley beside the river. Metro-North's Waterbury Branch stops downtown, and local buses connect with Derby and Seymour."
+    "around": "Route 8 runs through the Valley beside the river. The downtown station is on Metro-North's Waterbury Branch, where buses replace trains through May 2027. Local buses also run in the Valley."
   },
   "bridgeport": {
     "county": "Fairfield County",
@@ -21,7 +21,7 @@
     "county": "New Haven County",
     "intro": "Known for gardens, greenhouses and a rail trail along the old canal route, Cheshire is a predominantly residential town between Waterbury, Meriden and Hamden. Households here tend to drive everywhere. Parents may find it convenient to book siblings back to back at a practice near the schools or along Route 10.",
     "areas": [],
-    "around": "Route 10 is the central spine, with Routes 42 and 70 crossing it. I-84 and I-691 are within easy reach."
+    "around": "Route 10 is the central spine, with Route 70 crossing it and Route 42 coming in from the west. I-84 and I-691 are within easy reach."
   },
   "cromwell": {
     "county": "Middlesex County",
@@ -39,7 +39,7 @@
     "county": "New Haven County",
     "intro": "Squeezed around the point where the Naugatuck River meets the Housatonic, Derby covers very little ground. That compactness means a dental office on the far side of town is still not far away, and patients can reasonably include Shelton, Ansonia or Orange in their search.",
     "areas": [],
-    "around": "Route 8 and Route 34 pass through. The Derby-Shelton station on Metro-North's Waterbury Branch and local buses offer alternatives to driving."
+    "around": "Route 8 and Route 34 pass through. Local buses and Derby-Shelton station on Metro-North's Waterbury Branch offer alternatives to driving, though substitute buses cover the trains through May 2027."
   },
   "east-hartford": {
     "county": "Hartford County",
@@ -111,13 +111,13 @@
     "county": "New Haven County",
     "intro": "An extended shoreline strings together beach neighborhoods on one side of town, while the Post Road carries a nearly continuous run of businesses inland. New Haven and Bridgeport are both within commuting range. Beach-area residents may want to account for summer traffic and the crawl along US 1 when booking.",
     "areas": ["Devon", "Woodmont", "Walnut Beach"],
-    "around": "I-95, the Merritt Parkway and US 1 cross the city. Metro-North stops downtown, and local buses run along the Post Road."
+    "around": "I-95, US 1 and the Route 15 parkway (Merritt becoming Wilbur Cross) cross the city. Metro-North stops downtown, and local buses run along the Post Road."
   },
   "naugatuck": {
     "county": "New Haven County",
     "intro": "Rubber manufacturing left its mark on this borough just south of Waterbury, where steep neighborhoods look down on the river valley. Naugatuck is mainly residential, with many people working in nearby cities. Evening hours, and whether a hillside office has convenient parking, are worth checking before the first visit.",
     "areas": ["Union City", "Millville", "Straitsville"],
-    "around": "Route 8 is the main highway, with Routes 63 and 68. Waterbury Branch trains stop downtown, and local buses connect to Waterbury."
+    "around": "Route 8 is the main highway, with Routes 63 and 68. The borough is on the Waterbury Branch rail line, with buses standing in for trains through May 2027, and local buses connect to Waterbury."
   },
   "new-britain": {
     "county": "Hartford County",
@@ -165,7 +165,7 @@
     "county": "Fairfield County",
     "intro": "Facing Derby across the Housatonic, Shelton has an old riverfront downtown, corporate office buildings along Bridgeport Avenue and open land out in White Hills. It is very much a driving city. Employees in the office corridor might choose a nearby weekday appointment, whereas residents farther out may prefer something around Huntington.",
     "areas": ["Huntington", "White Hills", "Pine Rock Park", "Downtown Shelton"],
-    "around": "Route 8 is the main highway, with Route 110 following the river. The closest rail stop is Derby-Shelton across the bridge."
+    "around": "Route 8 is the main highway, with Route 110 following the river. Derby-Shelton rail station is across the bridge, though buses replace its trains through May 2027."
   },
   "southington": {
     "county": "Hartford County",
@@ -213,7 +213,7 @@
     "county": "New Haven County",
     "intro": "Brass once poured out of the Naugatuck Valley's largest city, whose neighborhoods climb steep hills on every side of the highway interchange. Each has its own character, from Town Plot to Bunker Hill. Getting across the center can be slow, particularly during roadwork, so a neighborhood dentist has obvious appeal.",
     "areas": ["Town Plot", "Bunker Hill", "East End", "Brooklyn", "Overlook"],
-    "around": "I-84 and Route 8 intersect downtown. CTtransit buses fan out from the Green, and Metro-North's Waterbury Branch ends at the station."
+    "around": "I-84 and Route 8 intersect downtown. CTtransit buses fan out from the Green. Metro-North's Waterbury Branch ends here, with substitute buses in place of trains through May 2027."
   },
   "west-hartford": {
     "county": "Hartford County",

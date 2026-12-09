@@ -31,9 +31,9 @@
   },
   "bloomfield": {
     "county": "Essex County",
-    "intro": "A long township running from the Newark line up past the Garden State Parkway, Bloomfield has a traditional green near its center and a growing set of apartments by the train. Brookdale, in the north, feels more suburban. Pick your end first, then look at which dentists are convenient.",
+    "intro": "A long township running north from the Newark line, with the Garden State Parkway threading through it, Bloomfield has a traditional green near its center and a growing set of apartments by the train. Brookdale, in the north, feels more suburban. Pick your end first, then look at which dentists are convenient.",
     "areas": ["Brookdale", "Watsessing", "Halcyon Park"],
-    "around": "The Montclair-Boonton Line stops at Bloomfield and Watsessing Avenue, Newark Light Rail reaches Grove Street, and the Garden State Parkway crosses town."
+    "around": "The Montclair-Boonton Line stops at Bloomfield and Watsessing Avenue, Newark Light Rail reaches Grove Street, and the Garden State Parkway runs through town."
   },
   "brick": {
     "county": "Ocean County",
@@ -109,7 +109,7 @@
   },
   "franklin": {
     "county": "Sussex County",
-    "intro": "Old zinc mines made this Sussex County borough famous among collectors for rocks that glow under ultraviolet light. Surrounded by the ridges and lakes of the state's northwest, it is small and car-dependent. Patients may reasonably include neighboring towns such as Hamburg or Sparta when comparing dental offices.",
+    "intro": "Old zinc mines made this Sussex County borough famous among collectors for rocks that glow under ultraviolet light. It is small and car-dependent, so Hamburg or Sparta offices are worth comparing. Franklin Lakes, Franklin Park and Franklinville are separate places far from here, so check the town on any address.",
     "areas": [],
     "around": "Route 23 and County Route 517 are the main roads. Public transit is sparse, so plan on driving and allow for winter conditions."
   },
@@ -157,7 +157,7 @@
   },
   "kearny": {
     "county": "Hudson County",
-    "intro": "Scottish soccer heritage and a Portuguese and Latin American presence mingle along Kearny Avenue, on a ridge between the Passaic and Hackensack rivers. Most homes are in the uptown strip; meadowland and industry fill the south. In practice, residents look along the avenue or across into neighboring towns.",
+    "intro": "Scottish soccer heritage and a Portuguese and Latin American presence mingle along Kearny Avenue, on a ridge between the Passaic and Hackensack rivers. Most homes are in the uptown strip; meadowland and industry fill much of the east and south. In practice, residents look along the avenue or across into neighboring towns.",
     "areas": [],
     "around": "NJ Transit buses run along Kearny Avenue to Newark and the Harrison PATH area. Route 7 and I-280 are the nearby highways."
   },
@@ -231,7 +231,7 @@
     "county": "Essex County",
     "intro": "Leafy blocks and a Franklin Avenue shopping strip give Nutley a small-town air despite Newark and Clifton being close at hand. Many families have stayed for generations and value continuity. A practice that can look after grandparents and grandchildren alike may be worth seeking out.",
     "areas": [],
-    "around": "Route 3 and Route 21 run along the edges, with the Parkway nearby. NJ Transit and commuter buses serve Franklin Avenue and New York."
+    "around": "Route 3 and Route 21 run along the edges, with the Parkway nearby. NJ Transit buses serve Franklin Avenue, and commuter service to New York is available."
   },
   "old-bridge": {
     "county": "Middlesex County",
@@ -241,7 +241,7 @@
   },
   "paramus": {
     "county": "Bergen County",
-    "intro": "Retail dominates the image, with large malls along Routes 4 and 17 that famously close their stores on Sundays under local blue laws. Residential streets sit tucked behind them. Weekend and holiday-season congestion can be intense on Saturdays, so weekday dental appointments are often the calmer choice.",
+    "intro": "Retail dominates the image, with large malls along Routes 4 and 17 that famously close their stores on Sundays under local blue laws. Residential streets sit tucked behind them. Congestion can be intense on Saturdays and in the holiday season, so weekday dental appointments are often the calmer choice.",
     "areas": [],
     "around": "Route 4, Route 17 and the Garden State Parkway cross the borough. NJ Transit buses serve the malls and Bergen Community College."
   },
@@ -321,7 +321,7 @@
     "county": "Hudson County",
     "intro": "Surrounded by the Meadowlands and the Hackensack River, Secaucus mixes outlet stores and warehouses with a modest hometown center. Thousands pass through its rail junction without stepping outside. Residents have a fairly compact area to search, while people working in the business parks may book a dentist near the job.",
     "areas": [],
-    "around": "Route 3 and the New Jersey Turnpike border the town. Secaucus Junction connects NJ Transit rail lines, and buses run to Midtown Manhattan."
+    "around": "Route 3 and the New Jersey Turnpike cross the town. Secaucus Junction connects NJ Transit rail lines, and buses run to Midtown Manhattan."
   },
   "south-orange": {
     "county": "Essex County",
@@ -343,13 +343,13 @@
   },
   "trenton": {
     "county": "Mercer County",
-    "intro": "State offices fill the capital on weekdays, while neighborhoods such as Chambersburg and Hiltonia carry on with their own very different routines along the Delaware. State employees often live elsewhere and book around lunch. City residents may care more about bus access and which public plans an office takes.",
+    "intro": "State offices fill this capital on the Delaware on weekdays, while neighborhoods such as Chambersburg and Hiltonia carry on with their own very different routines. State employees often live elsewhere and book around lunch. City residents may care more about bus access and which public plans an office takes.",
     "areas": ["Chambersburg", "Mill Hill", "Hiltonia", "Glen Afton"],
     "around": "The Trenton Transit Center joins NJ Transit, SEPTA, Amtrak and the River Line. US 1, Route 29 and local buses serve the city."
   },
   "union": {
     "county": "Union County",
-    "intro": "Kean University, Route 22 commerce and block after block of family homes characterize Union Township, next door to Hillside and Irvington. The divided highway can make a short crossing awkward. Pay attention to which side of Route 22 a dental office is on before you commit.",
+    "intro": "Kean University, Route 22 commerce and block after block of family homes characterize Union Township, next door to Hillside and Irvington. The divided highway can make a short crossing awkward, so note which side of Route 22 an office is on. Union City, in Hudson County, is a different place.",
     "areas": ["Vauxhall", "Connecticut Farms", "Battle Hill", "Putnam Manor"],
     "around": "Route 22, the Garden State Parkway and I-78 pass through. Raritan Valley Line trains stop at Union station, and NJ Transit buses run widely."
   },

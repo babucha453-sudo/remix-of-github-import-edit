@@ -1,6 +1,6 @@
 // Server-only helpers that turn directory data into page props.
 import type { ClinicRow, Index, Week } from './data';
-import { specialtyOf, SPECIALTIES } from './specialty';
+import { focusOf, SPECIALTIES } from './specialty';
 import type { RowClinic } from './parts';
 
 export const DAY = 86400;
@@ -16,10 +16,10 @@ function openSummary(week: Week | undefined | null) {
 }
 
 export function row(c: ClinicRow, extra: string[] = [], week?: Week | null): RowClinic {
-  const focus = specialtyOf(c.name).map((k) => SPECIALTIES.find((s) => s.key === k)!.label);
+  const focus = focusOf(c).map((k) => SPECIALTIES.find((s) => s.key === k)!.label);
   return {
     id: c.id, open: openSummary(week), name: c.name, slug: c.slug, address: c.address, phone: c.phone, image: c.image,
-    claimed: c.claimed, verified: c.verified, tags: [...focus, ...extra].slice(0, 3),
+    claimed: c.claimed, verified: c.verified, record: Boolean(c.record), tags: [...focus, ...extra].slice(0, 3),
   };
 }
 

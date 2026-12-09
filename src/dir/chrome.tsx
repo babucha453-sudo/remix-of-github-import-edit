@@ -102,7 +102,7 @@ export function SiteFooter() {
         </div>
         <div className="x-giantfoot" aria-hidden="true">AppointPanda</div>
         <div className="x-legal">
-          <span>© {new Date().getFullYear()} AppointPanda, Quick Commerce LLC. A dental directory; not medical advice.</span>
+          <span>© {new Date().getFullYear()} AppointPanda, Quick Commerce LLC. A dental directory; not medical advice. Some practice details © OpenStreetMap contributors.</span>
           <span style={{ display: 'flex', gap: 16 }}><A href="/privacy">Privacy</A><A href="/terms">Terms</A></span>
         </div>
       </div>

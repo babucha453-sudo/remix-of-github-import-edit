@@ -153,7 +153,7 @@ export default function Home({ stats, cities, treatments, states, popular, lanes
         </section>
 
         <Faq heading="About this directory" items={[
-          { q: 'Where do the listings come from?', a: 'They are compiled from public business information. Practices can claim a listing to correct and manage it. A listing that says "Not yet claimed" has not been confirmed by the practice.' },
+          { q: 'Where do the listings come from?', a: 'They are compiled from public business information, including the US national provider registry and OpenStreetMap. Practices can claim a listing to correct and manage it. A listing that says "Not yet claimed" has not been confirmed by the practice.' },
           { q: 'Does it cost anything to search?', a: 'No. Searching and contacting a practice are free for patients.' },
           { q: 'How are practices ordered?', a: 'Claimed practices appear first, then everything is listed A to Z. Position on a city page is not sold.' },
           { q: 'How current are the opening hours?', a: `Hours come from the listing and can be out of date, especially around holidays. This page was last rebuilt on ${updated}. Call before you travel.` },

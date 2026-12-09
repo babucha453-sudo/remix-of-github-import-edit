@@ -14,6 +14,9 @@ export const SPECIALTIES: { key: SpecialtyKey; label: string; plural: string; ma
 
 export const specialtyOf = (name: string): SpecialtyKey[] => SPECIALTIES.filter((s) => s.match.test(name)).map((s) => s.key);
 
+/** Specialty from the practice's registration (public records) and from its name. */
+export const focusOf = (c: { name: string; focus?: SpecialtyKey[] }): SpecialtyKey[] => [...new Set([...(c.focus ?? []), ...specialtyOf(c.name)])];
+
 /** Which kind of practice name is relevant to each treatment. Treatments not listed have no name signal. */
 export const TREATMENT_SPECIALTY: Record<string, SpecialtyKey> = {
   'braces': 'orthodontics', 'invisalign': 'orthodontics',

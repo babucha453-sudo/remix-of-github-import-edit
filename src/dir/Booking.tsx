@@ -120,6 +120,8 @@ export function Booking({ clinic, week, treatments }: BookingProps) {
         notes: clean(note) || null,
         status: 'pending',
         source: 'website',
+        // Requests for unclaimed practices go to the team's "unassigned" queue.
+        ...(clinic.claimed ? {} : { is_assigned: false }),
       });
       if (error) throw error;
       supabase.functions.invoke('send-booking-email', { body: { appointmentId: id, type: 'new_booking', newStatus: 'pending' } }).catch(() => {});

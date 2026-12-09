@@ -88,6 +88,18 @@
   ],
   "around": "Interstate 95, Interstate 395, Route 156 and Route 161 serve the town. Summer traffic builds around Niantic's Main Street and the road to Rocky Neck State Park."
  },
+ "east-windsor": {
+  "county": "Hartford County",
+  "intro": "Connecticut's East Windsor is a town on the east bank of the Connecticut River, between South Windsor and Enfield. It is made up of villages, among them Warehouse Point and Broad Brook, so mail often carries a village name instead of East Windsor itself. Treat those addresses as part of the same town.",
+  "areas": [
+   "Warehouse Point",
+   "Broad Brook",
+   "Windsorville",
+   "Melrose",
+   "Scantic"
+  ],
+  "around": "Interstate 91, U.S. 5, Route 140 and Route 191 are the main roads. Getting between the villages and to nearby towns generally calls for a car."
+ },
  "farmington": {
   "county": "Hartford County",
   "intro": "Farmington is known for its historic village, Hill-Stead Museum, Miss Porter's School and the UConn Health campus. The town also includes the separate mill village of Unionville, so check which end an office is on before booking.",
@@ -140,6 +152,24 @@
   "intro": "New Canaan is an affluent residential town known for mid-century modern architecture, including Philip Johnson's Glass House. Elm Street and its neighboring blocks make a compact downtown where many professional services are within a few minutes' walk of each other.",
   "areas": [],
   "around": "The New Canaan Branch of Metro-North ends downtown and also stops at Talmadge Hill. The Merritt Parkway and Routes 106, 123 and 124 serve drivers."
+ },
+ "new-fairfield": {
+  "county": "Fairfield County",
+  "intro": "New Fairfield is a small town north of Danbury along the New York line, with Candlewood Lake on its eastern side and Squantz Pond to the north. The center has a cluster of shops, and many residents also travel into Danbury or across to New York for services.",
+  "areas": [
+   "Ball Pond"
+  ],
+  "around": "Routes 37 and 39 are the main ways in and out. There is no train station in town, and winding lake roads can make trips slower than the mileage suggests."
+ },
+ "new-milford": {
+  "county": "Litchfield County",
+  "intro": "New Milford is a Litchfield County town covering a large area along the Housatonic River. A long town green anchors the center, shopping lines Route 7 to the south, and villages such as Gaylordsville and Northville are well out in the hills. Which side of town you live on affects the drive.",
+  "areas": [
+   "Gaylordsville",
+   "Northville",
+   "Merryall"
+  ],
+  "around": "U.S. 7, U.S. 202, Route 67 and Route 109 serve the town. Regional buses connect with Danbury, but most people drive, especially from the outlying sections."
  },
  "newtown": {
   "county": "Fairfield County",
@@ -226,6 +256,14 @@
   ],
   "around": "Routes 10, 185 and 315 are the roads to know. CTtransit offers limited bus service, and cyclists use the Farmington Valley trails, though most drive."
  },
+ "south-windsor": {
+  "county": "Hartford County",
+  "intro": "South Windsor is a suburb northeast of Hartford on the east side of the Connecticut River. Farmland remains near the river and historic Main Street, while newer shopping, including the Evergreen Walk center on Buckland Road, sits toward the Manchester side. The two ends of town suit different daily routes.",
+  "areas": [
+   "Wapping"
+  ],
+  "around": "Interstate 291, U.S. 5, Route 30 and Route 194 cross the town. CTtransit service reaches parts of it, though a car is the usual choice."
+ },
  "southbury": {
   "county": "New Haven County",
   "intro": "Southbury has a large retirement community at Heritage Village alongside family neighborhoods and Housatonic River valley countryside. Shops and offices cluster near the highway exits and Main Street South, a familiar area for residents of surrounding hill towns as well.",
@@ -269,6 +307,18 @@
    "Compo Beach"
   ],
   "around": "Metro-North stops at Westport and Greens Farms. Interstate 95, the Merritt Parkway and U.S. 1 handle drivers, and downtown relies on shared public lots."
+ },
+ "willimantic": {
+  "county": "Windham County",
+  "intro": "Willimantic is the urban center within the town of Windham, not a separate town. This former thread-mill community has a compact Main Street, hillside streets of Victorian houses and Eastern Connecticut State University, and it serves as a hub for the rural towns around it.",
+  "areas": [],
+  "around": "U.S. 6 and Routes 32, 66 and 195 meet in the area. Local buses are run by the regional transit district, and the Frog Bridge is a handy downtown landmark."
+ },
+ "windsor-locks": {
+  "county": "Hartford County",
+  "intro": "Windsor Locks is a Connecticut River town between Hartford and Springfield, best known as home to much of Bradley International Airport. Residential streets and Main Street lie toward the river, while hotels and airport businesses are concentrated on the western side, nearer the airport. East Windsor lies just across the river.",
+  "areas": [],
+  "around": "Interstate 91 and Routes 20, 75 and 159 serve the town. Hartford Line and Amtrak trains stop at the downtown station on Main Street, which opened in 2026."
  },
  "winsted": {
   "county": "Litchfield County",

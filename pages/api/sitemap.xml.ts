@@ -2,7 +2,7 @@ import type { NextApiRequest, NextApiResponse } from 'next';
 import { createClient } from '@supabase/supabase-js';
 
 import { getAllHours, getIndex } from '@/dir/data';
-import { isRankingList, MIN_CITY_CLINICS, MIN_LOCAL_MATCHES, MIN_WEEKEND_FOR_EMERGENCY, PRIMARY_TREATMENT, specialtyOf, type SpecialtyKey } from '@/dir/specialty';
+import { isRankingList, MIN_CITY_CLINICS, MIN_LOCAL_MATCHES, MIN_WEEKEND_FOR_EMERGENCY, PRIMARY_TREATMENT, focusOf, type SpecialtyKey } from '@/dir/specialty';
 
 // Sitemap index and child sitemaps. /sitemap.xml is rewritten to this route (next.config.mjs).
 // The rules here match the noindex rules on the pages themselves.
@@ -37,7 +37,7 @@ async function localTreatmentEntries(): Promise<Entry[]> {
     const clinics = index.byCity.get(city.id) ?? [];
     if (!clinics.length) continue;
     const counts = new Map<string, number>();
-    for (const c of clinics) for (const key of specialtyOf(c.name)) counts.set(key, (counts.get(key) ?? 0) + 1);
+    for (const c of clinics) for (const key of focusOf(c)) counts.set(key, (counts.get(key) ?? 0) + 1);
     for (const [key, slug] of Object.entries(PRIMARY_TREATMENT) as [SpecialtyKey, string][]) {
       if ((counts.get(key) ?? 0) >= MIN_LOCAL_MATCHES) out.push({ path: `/${city.stateSlug}/${city.slug}/${slug}` });
     }
@@ -45,6 +45,12 @@ async function localTreatmentEntries(): Promise<Entry[]> {
     if (weekend >= MIN_WEEKEND_FOR_EMERGENCY) out.push({ path: `/${city.stateSlug}/${city.slug}/emergency-dental-care` });
   }
   return out;
+}
+
+// A record with nothing but a name, address and phone is too thin to offer to search engines.
+async function clinicPages() {
+  const [index, hours] = await Promise.all([getIndex(), getAllHours()]);
+  return index.clinics.filter((c) => !c.record || hours.has(c.id));
 }
 
 async function entries(type: string, page: number): Promise<Entry[] | null> {
@@ -72,8 +78,7 @@ async function entries(type: string, page: number): Promise<Entry[] | null> {
       return (data ?? []).filter((r) => !isRankingList(r.title)).map((r) => ({ path: `/blog/${r.slug}`, lastmod: r.updated_at }));
     }
     case 'clinics': {
-      const { clinics } = await getIndex();
-      return clinics.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE).map((c) => ({ path: `/clinic/${c.slug}` }));
+      return (await clinicPages()).slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE).map((c) => ({ path: `/clinic/${c.slug}` }));
     }
     default:
       return null;
@@ -81,10 +86,9 @@ async function entries(type: string, page: number): Promise<Entry[] | null> {
 }
 
 async function index(): Promise<string[]> {
-  const { clinics } = await getIndex();
-  const clinicPages = Math.max(1, Math.ceil(clinics.length / PAGE_SIZE));
+  const pages = Math.max(1, Math.ceil((await clinicPages()).length / PAGE_SIZE));
   const children = ['static', 'states', 'cities', 'services', 'city-treatments', 'blog'].map((t) => `type=${t}`);
-  for (let page = 1; page <= clinicPages; page++) children.push(`type=clinics&page=${page}`);
+  for (let page = 1; page <= pages; page++) children.push(`type=clinics&page=${page}`);
   return children.map((query) => urlTag('sitemap', `${BASE_URL}/api/sitemap.xml?${query}`));
 }
 

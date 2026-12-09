@@ -19,7 +19,7 @@
       "Midwick",
       "Emery Park"
     ],
-    "around": "Interstate 10 runs along the southern side and the short northern stub of Interstate 710 ends here. Metro buses and Alhambra Community Transit handle local trips."
+    "around": "Interstate 10 runs along the southern side and Interstate 710 comes to an end at Valley Boulevard on the western edge. Metro buses and Alhambra Community Transit handle local trips."
   },
   "anaheim": {
     "county": "Orange County",
@@ -55,7 +55,7 @@
       "Seven Oaks",
       "East Bakersfield"
     ],
-    "around": "State Route 99, State Route 58, State Route 178 and the Westside Parkway carry most drivers. Golden Empire Transit operates the local buses."
+    "around": "State Routes 99 and 178, plus State Route 58 with its Westside Parkway stretch, carry most drivers. Golden Empire Transit operates the local buses."
   },
   "baldwin-park": {
     "county": "Los Angeles County",
@@ -271,7 +271,7 @@
     "county": "Los Angeles County",
     "intro": "Bus riders have an unusual advantage in El Monte, home to one of the busiest transit hubs in the San Gabriel Valley. The city itself is dense and residential, bordered by South El Monte, Rosemead and Baldwin Park. Choosing an office along a frequent line can make it simple to attend visits without borrowing a car.",
     "areas": [],
-    "around": "Interstate 10 crosses the city and Interstate 605 runs to the east. El Monte Station links Metro and Foothill Transit buses, and Metrolink stops nearby."
+    "around": "Interstate 10 crosses the city and Interstate 605 runs to the east. El Monte Station links Metro and Foothill Transit buses, and Metrolink has its own El Monte stop."
   },
   "elk-grove": {
     "county": "Sacramento County",
@@ -552,7 +552,7 @@
     "county": "Merced County",
     "intro": "Travelers know Merced as a jumping-off point for Yosemite; residents know it as a county seat in the middle of farm country with a growing University of California campus to the northeast. It also serves smaller nearby towns, so book ahead if your preferred dentist draws patients from a wide area.",
     "areas": [],
-    "around": "State Route 99 passes through, meeting State Routes 59 and 140. The county's The Bus system provides local routes, and Amtrak's San Joaquins stop in town."
+    "around": "State Route 99 passes through, meeting State Routes 59 and 140. The county's The Bus system provides local routes, and Amtrak's Gold Runner, formerly the San Joaquins, stops in town."
   },
   "milpitas": {
     "county": "Santa Clara County",
@@ -574,7 +574,7 @@
       "College Area",
       "Village One"
     ],
-    "around": "State Route 99 is the main north-south freeway, joined by State Routes 108 and 132. Stanislaus Regional Transit buses and Amtrak's San Joaquins serve the city."
+    "around": "State Route 99 is the main north-south freeway, joined by State Routes 108 and 132. Stanislaus Regional Transit buses and Amtrak's Gold Runner trains serve the city."
   },
   "moreno-valley": {
     "county": "Riverside County",
@@ -634,7 +634,7 @@
   },
   "norwalk-ca": {
     "county": "Los Angeles County",
-    "intro": "Norwalk occupies a well-connected spot near the Orange County line, bordering Downey, Santa Fe Springs, Cerritos and Bellflower. Cerritos College sits close by. Since residents travel in every direction for work, it helps to decide whether a dentist near home or one on the way to the freeway fits your week.",
+    "intro": "Norwalk occupies a well-connected spot near the Orange County line, bordering Downey, Santa Fe Springs, Cerritos and Bellflower. Cerritos College has its campus here. Since residents travel in every direction for work, it helps to decide whether a dentist near home or one on the way to the freeway fits your week.",
     "areas": [],
     "around": "Interstates 5, 605 and 105 all reach the city. The Metro C Line ends here, Metrolink stops at Norwalk/Santa Fe Springs, and Norwalk Transit runs buses."
   },
@@ -678,8 +678,7 @@
     "intro": "Antique shops circle the historic Plaza in the city of Orange, where Chapman University students share Old Towne with longtime homeowners. Toward the east the setting turns semi-rural and hilly. Street parking near the Plaza fills quickly, so check whether a downtown dentist has its own lot.",
     "areas": [
       "Old Towne",
-      "El Modena",
-      "Orange Park Acres"
+      "El Modena"
     ],
     "around": "State Routes 55, 57 and 22 and Interstate 5 surround the city. Metrolink stops in Old Towne, and OCTA buses run along Chapman Avenue and other streets."
   },
@@ -765,14 +764,14 @@
   },
   "redondo-beach": {
     "county": "Los Angeles County",
-    "intro": "Locals speak of North and South Redondo almost as separate places, one closer to aerospace and tech offices, the other to the sand, King Harbor and Riviera Village. A narrow strip of Hermosa and Manhattan Beach influences how you get between them. Choose a dental office on your half when possible.",
+    "intro": "Locals speak of North and South Redondo almost as separate places, one closer to aerospace and tech offices, the other to the sand, King Harbor and Riviera Village. Hermosa and Manhattan Beach wedge in between, which influences how you get across. Choose a dental office on your half when possible.",
     "areas": [
       "North Redondo",
       "South Redondo",
       "Riviera Village",
       "King Harbor"
     ],
-    "around": "Pacific Coast Highway serves the south, and Interstate 405 passes east of the north side. Beach Cities Transit buses and the Metro C Line help without a car."
+    "around": "Pacific Coast Highway serves the south, and Interstate 405 passes east of the north side. Beach Cities Transit buses and the Metro K Line help without a car."
   },
   "redwood-city": {
     "county": "San Mateo County",
@@ -1022,7 +1021,7 @@
     "county": "Ventura County",
     "intro": "Mountains enclose Simi Valley on all sides, which gives it a self-contained suburban feel just over the pass from the San Fernando Valley. Home to the Reagan Library, it has many residents who commute out of the valley daily. Local appointments on non-commute days often prove simplest.",
     "areas": [],
-    "around": "State Route 118 runs across the valley and State Route 23 heads toward Thousand Oaks. Metrolink's Ventura County Line stops here, with city buses locally."
+    "around": "State Route 118 runs across the valley, meeting State Route 23 in Moorpark for Thousand Oaks. Metrolink's Ventura County Line stops here, with city buses locally."
   },
   "south-gate": {
     "county": "Los Angeles County",
@@ -1096,7 +1095,7 @@
     "county": "Stanislaus County",
     "intro": "Dairies, almond orchards and food processors ring Turlock, while Cal State Stanislaus adds a student population to this Central Valley city. It is compact enough that most trips are short. Students and rural neighbors alike should ask about payment arrangements if they are without dental coverage.",
     "areas": [],
-    "around": "State Route 99 runs through town and State Route 165 lies to the west. Stanislaus Regional Transit provides buses, and Amtrak stops in nearby Denair."
+    "around": "State Route 99 runs through town and State Route 165 heads south toward Los Banos. Turlock Transit provides local buses, and Amtrak stops in nearby Denair."
   },
   "tustin": {
     "county": "Orange County",

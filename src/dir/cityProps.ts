@@ -1,7 +1,7 @@
 // Server-only: gathers everything a city page shows.
 import { getHoursFor, getIndex, getTreatments, nearbyCities, placesIn, statsFor, type ClinicRow } from './data';
 import { findCity, row, searchCities } from './server';
-import { PER_PAGE, SPECIALTIES, specialtyOf } from './specialty';
+import { PER_PAGE, SPECIALTIES, focusOf } from './specialty';
 import type { CityNote, CityProps } from './CityView';
 import ca from './content/cities/ca.json';
 import caTowns from './content/cities/towns-ca.json';
@@ -47,7 +47,7 @@ export async function cityProps(stateSlug: string, citySlug: string, page: numbe
       evening: named(clinics.filter((c) => hours.get(c.id)?.slice(1, 6).some((d) => d && d[1] >= '18:00'))).slice(0, 8),
     },
     focus: SPECIALTIES.map((s) => {
-      const matches = clinics.filter((c) => specialtyOf(c.name).includes(s.key));
+      const matches = clinics.filter((c) => focusOf(c).includes(s.key));
       return { label: s.label, plural: s.plural, total: matches.length, names: named(matches.slice(0, 6)) };
     }).filter((f) => f.total > 0),
     nearby: nearbyCities(index, city, 12),

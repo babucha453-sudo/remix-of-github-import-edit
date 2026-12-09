@@ -6,7 +6,7 @@ import { getHoursFor, getIndex, getInsurers, getTreatments, nearbyCities, places
 import { DAY, findCity, row } from '@/dir/server';
 import { GUIDES } from '@/dir/content/guides';
 import { CITY_NOTES } from '@/dir/cityProps';
-import { MIN_LOCAL_MATCHES, MIN_WEEKEND_FOR_EMERGENCY, PRIMARY_TREATMENT, SPECIALTIES, specialtyOf, TREATMENT_ALIASES, TREATMENT_SPECIALTY } from '@/dir/specialty';
+import { MIN_LOCAL_MATCHES, MIN_WEEKEND_FOR_EMERGENCY, PRIMARY_TREATMENT, SPECIALTIES, focusOf, TREATMENT_ALIASES, TREATMENT_SPECIALTY } from '@/dir/specialty';
 
 type Props = {
   kind: 'treatment' | 'insurance';
@@ -40,7 +40,7 @@ export default function CityServicePage(p: Props) {
         ? `${p.stats.saturday} ${p.cityName} practices list Saturday hours and ${p.stats.sunday} list Sunday hours. Phone before travelling, and describe your symptoms.`
         : `No ${p.cityName} practice lists weekend hours. Call a weekday office early, or try a nearby city below.`
       : focused
-        ? `Going by their names, ${p.cityName} has ${p.featured.length === 1 ? `one of the ${p.focusPlural} to ask` : `${p.featured.length} ${p.focusPlural}`}: ${join(p.featured.slice(0, 3).map((c) => c.name))}${p.featured.length > 3 ? ', among others' : ''}.`
+        ? `Going by name or registered specialty, ${p.cityName} has ${p.featured.length === 1 ? `one of the ${p.focusPlural} to ask` : `${p.featured.length} ${p.focusPlural}`}: ${join(p.featured.slice(0, 3).map((c) => c.name))}${p.featured.length > 3 ? ', among others' : ''}.`
         : `Ask any of ${p.stats.total} listed ${p.cityName} practices whether they provide ${lower}, or whether they refer it out.`;
 
   const description = insurance
@@ -184,14 +184,14 @@ export const getStaticProps: GetStaticProps<Props> = async ({ params }) => {
   let featured: ClinicRow[] = [];
   if (kind === 'treatment') {
     if (emergency) featured = clinics.filter((c) => weekend(c, hours));
-    else if (key) featured = clinics.filter((c) => specialtyOf(c.name).includes(key));
+    else if (key) featured = clinics.filter((c) => focusOf(c).includes(key));
   }
   const rest = clinics.filter((c) => !featured.includes(c));
   const indexable = kind === 'treatment' && featured.length >= (emergency ? MIN_WEEKEND_FOR_EMERGENCY : MIN_LOCAL_MATCHES) && (emergency || (Boolean(key) && PRIMARY_TREATMENT[key!] === slug));
 
   const shown = featured.length ? featured : clinics;
   const day = emergency ? 6 : 2;
-  const nearbyFilter = (list: ClinicRow[]) => (key ? list.filter((c) => specialtyOf(c.name).includes(key)).length >= MIN_LOCAL_MATCHES : true);
+  const nearbyFilter = (list: ClinicRow[]) => (key ? list.filter((c) => focusOf(c).includes(key)).length >= MIN_LOCAL_MATCHES : true);
 
   return {
     props: {

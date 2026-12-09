@@ -5,7 +5,7 @@ import { A, Card, Columns, Crumbs, Faq, LinkCloud, Meters, Radar, SearchBar, Wee
 import { getAllHours, getIndex, getTreatments, statsFor, topCities, cityLink, type CityLink, type Stats } from '@/dir/data';
 import { DAY, searchCities } from '@/dir/server';
 import { STATE_GUIDES, type StateGuide } from '@/dir/content/states';
-import { SPECIALTIES, MIN_LOCAL_MATCHES, specialtyOf, type SpecialtyKey } from '@/dir/specialty';
+import { SPECIALTIES, MIN_LOCAL_MATCHES, focusOf, type SpecialtyKey } from '@/dir/specialty';
 
 type Props = {
   slug: string; name: string; abbr: string; guide: StateGuide; stats: Stats;
@@ -118,7 +118,7 @@ export const getStaticProps: GetStaticProps<Props> = async ({ params }) => {
   const focus = (['orthodontics', 'pediatric', 'surgery'] as SpecialtyKey[]).map((key) => {
     const s = SPECIALTIES.find((x) => x.key === key)!;
     const list = inState
-      .map((c) => ({ c, count: (index.byCity.get(c.id) ?? []).filter((k) => specialtyOf(k.name).includes(key)).length }))
+      .map((c) => ({ c, count: (index.byCity.get(c.id) ?? []).filter((k) => focusOf(k).includes(key)).length }))
       .filter((x) => x.count >= MIN_LOCAL_MATCHES)
       .sort((a, b) => b.count - a.count)
       .slice(0, 6)

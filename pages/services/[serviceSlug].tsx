@@ -5,7 +5,7 @@ import { A, Card, Crumbs, Faq, JsonLd, LinkCloud, SearchBar, SITE } from '@/dir/
 import { cityLink, getIndex, getTreatments, topCities, type CityLink } from '@/dir/data';
 import { DAY, searchCities } from '@/dir/server';
 import { GUIDES, type Guide } from '@/dir/content/guides';
-import { MIN_LOCAL_MATCHES, SPECIALTIES, specialtyOf, TREATMENT_ALIASES, TREATMENT_SPECIALTY } from '@/dir/specialty';
+import { MIN_LOCAL_MATCHES, SPECIALTIES, focusOf, TREATMENT_ALIASES, TREATMENT_SPECIALTY } from '@/dir/specialty';
 
 type Props = {
   slug: string; guide: Guide;
@@ -123,7 +123,7 @@ export const getStaticProps: GetStaticProps<Props> = async ({ params }) => {
   if (key) {
     const s = SPECIALTIES.find((x) => x.key === key)!;
     const list = index.cities
-      .map((c) => ({ c, count: (index.byCity.get(c.id) ?? []).filter((k) => specialtyOf(k.name).includes(key)).length }))
+      .map((c) => ({ c, count: (index.byCity.get(c.id) ?? []).filter((k) => focusOf(k).includes(key)).length }))
       .filter((x) => x.count >= MIN_LOCAL_MATCHES)
       .sort((a, b) => b.count - a.count)
       .slice(0, 24)
