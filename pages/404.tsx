@@ -21,7 +21,7 @@ export default function Custom404() {
         
         {/* Action Buttons */}
         <div className="flex flex-col sm:flex-row gap-3 justify-center">
-          <Link 
+          <Link prefetch={false} 
             href="/" 
             className="inline-flex items-center justify-center gap-2 px-4 py-2 rounded-md bg-primary text-primary-foreground hover:bg-primary/90 transition-colors"
           >
@@ -31,7 +31,7 @@ export default function Custom404() {
             Go to Homepage
           </Link>
           
-          <Link 
+          <Link prefetch={false} 
             href="/search/" 
             className="inline-flex items-center justify-center gap-2 px-4 py-2 rounded-md border border-input bg-background hover:bg-accent hover:text-accent-foreground transition-colors"
           >
@@ -46,13 +46,13 @@ export default function Custom404() {
         <div className="mt-8 pt-6 border-t border-border/50">
           <p className="text-xs text-muted-foreground mb-3">Popular destinations:</p>
           <div className="flex flex-wrap justify-center gap-2">
-            <Link href="/ca/" className="text-xs text-primary hover:underline">California</Link>
+            <Link prefetch={false} href="/ca/" className="text-xs text-primary hover:underline">California</Link>
             <span className="text-muted-foreground/30">•</span>
-            <Link href="/nj/" className="text-xs text-primary hover:underline">New Jersey</Link>
+            <Link prefetch={false} href="/nj/" className="text-xs text-primary hover:underline">New Jersey</Link>
             <span className="text-muted-foreground/30">•</span>
-            <Link href="/ma/" className="text-xs text-primary hover:underline">Massachusetts</Link>
+            <Link prefetch={false} href="/ma/" className="text-xs text-primary hover:underline">Massachusetts</Link>
             <span className="text-muted-foreground/30">•</span>
-            <Link href="/ct/" className="text-xs text-primary hover:underline">Connecticut</Link>
+            <Link prefetch={false} href="/ct/" className="text-xs text-primary hover:underline">Connecticut</Link>
           </div>
         </div>
       </div>

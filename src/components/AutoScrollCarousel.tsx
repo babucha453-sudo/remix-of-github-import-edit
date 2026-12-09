@@ -64,7 +64,7 @@ export function AutoScrollCarousel({ doctors }: AutoScrollCarouselProps) {
           ))}
 
           {/* End card - View all */}
-          <Link
+          <Link prefetch={false}
             href="/search"
             className="shrink-0 min-w-[280px] max-w-[280px] rounded-[2.5rem] bg-card/10 border border-card/20 flex flex-col items-center justify-center p-6 hover:bg-card/20 transition-colors group"
           >
@@ -82,7 +82,7 @@ export function AutoScrollCarousel({ doctors }: AutoScrollCarouselProps) {
 
       {/* Navigation controls */}
       <div className="absolute -top-16 right-0 flex items-center gap-2">
-        <Link href="/search" className="text-interface text-card/80 hover:text-primary transition-colors flex items-center gap-1 mr-4">
+        <Link prefetch={false} href="/search" className="text-interface text-card/80 hover:text-primary transition-colors flex items-center gap-1 mr-4">
           VIEW ALL
           <ArrowRight className="h-4 w-4" />
         </Link>

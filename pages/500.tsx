@@ -19,7 +19,7 @@ export default function Custom500() {
         </p>
         
         <div className="flex flex-col sm:flex-row gap-3 justify-center">
-          <Link 
+          <Link prefetch={false} 
             href="/" 
             className="inline-flex items-center justify-center gap-2 px-4 py-2 rounded-md bg-primary text-primary-foreground hover:bg-primary/90 transition-colors"
           >
