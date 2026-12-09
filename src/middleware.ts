@@ -347,7 +347,9 @@ export async function middleware(request: NextRequest) {
 }
 
 export const config = {
+  // Skip static files, images and Next.js internals so middleware doesn't run
+  // on every JS/CSS/image request (it was running ~70x per page view).
   matcher: [
-    '/:path*',
+    '/((?!_next/static|_next/image|_next/data|favicon\\.ico|.*\\.(?:js|css|map|png|jpg|jpeg|gif|svg|ico|webp|avif|woff|woff2|ttf|otf|txt|xml|json|webmanifest)$).*)',
   ],
 };

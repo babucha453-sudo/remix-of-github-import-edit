@@ -246,7 +246,7 @@ export const getStaticProps: GetStaticProps<Props> = async ({ params }) => {
         citySlug,
         serviceSlug,
       },
-      revalidate: 60,
+      revalidate: 3600,
     };
   } catch (error) {
     console.error('[ISR] Error fetching service location:', error);
@@ -259,7 +259,7 @@ export const getStaticProps: GetStaticProps<Props> = async ({ params }) => {
           citySlug,
           serviceSlug,
         },
-        revalidate: 60,
+        revalidate: 3600,
       };
     }
     return { notFound: true };

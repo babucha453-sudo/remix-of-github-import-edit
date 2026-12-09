@@ -168,10 +168,8 @@ export function useSiteSettings() {
         },
       };
     },
-    staleTime: 0, // Always consider data stale to force refetch
-    gcTime: 5 * 60 * 1000, // Keep in cache for 5 minutes
-    refetchOnMount: 'always', // Always refetch when component mounts
-    refetchOnWindowFocus: true, // Refetch when window gains focus
-    refetchInterval: 30 * 1000, // Refetch every 30 seconds in background
+    staleTime: 10 * 60 * 1000, // Site settings rarely change; avoid refetch storms
+    gcTime: 30 * 60 * 1000,
+    refetchOnWindowFocus: false,
   });
 }

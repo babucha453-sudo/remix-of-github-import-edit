@@ -67,7 +67,7 @@ export const getStaticProps: GetStaticProps<Props> = async ({ params }) => {
         dehydratedState: dehydrate(queryClient),
         clinicSlug,
       },
-      revalidate: 60,
+      revalidate: 3600,
     };
   } catch (error) {
     return { notFound: true };

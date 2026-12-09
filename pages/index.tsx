@@ -184,7 +184,7 @@ export const getStaticProps: GetStaticProps<Props> = async () => {
     props: {
       dehydratedState: dehydrate(queryClient),
     },
-    revalidate: 60,
+    revalidate: 3600,
   };
 };
 

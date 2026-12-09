@@ -144,7 +144,7 @@ export const getStaticProps: GetStaticProps<Props> = async ({ params }) => {
         stateData,
         citiesData: cities,
       },
-      revalidate: 60,
+      revalidate: 3600,
     };
   } catch (error) {
     console.error(`[ISR] Error fetching state ${stateSlug}:`, error);
@@ -174,7 +174,7 @@ export const getStaticProps: GetStaticProps<Props> = async ({ params }) => {
           stateData: fallbackState,
           citiesData: [],
         },
-        revalidate: 60,
+        revalidate: 3600,
       };
     }
     

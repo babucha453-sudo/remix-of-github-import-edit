@@ -19,9 +19,12 @@ const nextConfig = {
   
   // Enable image optimization for better LCP
   images: {
-    formats: ['image/avif', 'image/webp'],
-    deviceSizes: [640, 750, 828, 1080, 1200, 1920, 2048, 3840],
-    imageSizes: [16, 32, 48, 64, 96, 128, 256, 384],
+    // Serve images straight from Supabase/Unsplash instead of through Vercel's
+    // /_next/image optimizer (was ~32K uncached requests in 12h on Hobby).
+    unoptimized: true,
+    formats: ['image/webp'],
+    deviceSizes: [640, 828, 1200, 1920],
+    imageSizes: [32, 64, 128, 256],
     minimumCacheTTL: 60 * 60 * 24 * 30,
     remotePatterns: [
       { protocol: "https", hostname: "images.unsplash.com" },
@@ -72,40 +75,10 @@ const nextConfig = {
       "react-router-dom": path.resolve(__dirname, "src/compat/react-router-dom.tsx"),
     };
     
-    // Optimize bundle splitting
-    if (!isServer) {
-      config.optimization = {
-        ...config.optimization,
-        splitChunks: {
-          chunks: 'all',
-          minSize: 20000,
-          maxSize: 244000,
-          cacheGroups: {
-            default: false,
-            vendors: false,
-            framework: {
-              name: 'framework',
-              chunks: 'all',
-              test: /[\\/]node_modules[\\/](react|react-dom|scheduler|next|swr|inferno)[\\/]/,
-              priority: 40,
-              enforce: true,
-            },
-            lib: {
-              test: /[\\/]node_modules[\\/]/,
-              name(module) {
-                const match = module.context.match(/[\\/]node_modules[\\/](.*?)([\\/]|$)/);
-                const packageName = match ? match[1] : 'vendors';
-                return `npm.${packageName.replace('@', '')}`;
-              },
-              priority: 30,
-              minChunks: 1,
-              reuseExistingChunk: true,
-            },
-          },
-        },
-      };
-    }
-    
+    // NOTE: custom splitChunks removed. It created one JS file per npm package
+    // (~70 requests per page view), which exhausted Vercel's request quota.
+    // Next.js default chunking ships far fewer, well-cached files.
+
     return config;
   },
 };

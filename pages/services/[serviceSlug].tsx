@@ -104,7 +104,7 @@ export const getStaticProps: GetStaticProps<Props> = async ({ params }) => {
         dehydratedState: dehydrate(queryClient),
         serviceSlug,
       },
-      revalidate: 60,
+      revalidate: 3600,
     };
   } catch (error) {
     console.error('[ISR] Error fetching service:', error);
@@ -121,7 +121,7 @@ export const getStaticProps: GetStaticProps<Props> = async ({ params }) => {
           dehydratedState: dehydrate(queryClient),
           serviceSlug,
         },
-        revalidate: 60,
+        revalidate: 3600,
       };
     }
     return { notFound: true };
