@@ -1,0 +1,127 @@
+{
+  "name": "Full Mouth Reconstruction",
+  "tagline": "A staged plan to rebuild many damaged or missing teeth",
+  "summary": "Full mouth reconstruction restores most or all teeth in both jaws so you can chew comfortably again. It combines several treatments in a planned order.",
+  "metaTitle": "Full Mouth Reconstruction: Stages and Planning",
+  "metaDescription": "What full mouth rebuilding involves, who may need it, how stages are ordered, how long it can take and how to compare treatment plans.",
+  "intro": [
+    "Sometimes problems pile up across the whole mouth. Teeth may be worn flat, broken, decayed or gone, and the bite may no longer meet properly. Fixing one tooth at a time can fail when the system as a whole is off. Chewing may be limited to one side, and the jaw muscles can feel strained.",
+    "Reconstruction treats the mouth as one project. The goals are health, comfortable function and a stable bite, with appearance improved along the way. The finished plan should reflect what matters most to you."
+  ],
+  "facts": [
+    {
+      "value": "Many visits",
+      "label": "Spread across stages"
+    },
+    {
+      "value": "Months or more",
+      "label": "Often over a year"
+    },
+    {
+      "value": "Custom plan",
+      "label": "No two cases match"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Situations that lead here",
+      "body": [
+        "People arrive at this point for different reasons, and the cause matters because it can damage new work too."
+      ],
+      "list": [
+        "Widespread decay or advanced gum disease",
+        "Severe wear from grinding or acid reflux",
+        "Facial trauma",
+        "Conditions present from birth, such as missing or poorly formed teeth",
+        "Years of dental care put off by cost, illness or fear"
+      ]
+    },
+    {
+      "h2": "Building blocks of a plan",
+      "body": [
+        "A plan may draw on gum therapy, root canals, extractions, bone grafts, implants, crowns, onlays, bridges, dentures or orthodontics. Not everyone needs surgery. A smile makeover is different, since it focuses mainly on looks rather than repairing disease and lost function."
+      ]
+    },
+    {
+      "h2": "Order of work",
+      "body": [
+        "Urgent pain and infection come first. Gum health and decay control follow, because new restorations cannot succeed on an unstable base. Temporary teeth are often used to try a new bite for weeks or months. Only when it feels comfortable are the lasting pieces made.",
+        "A plan should have pause points. These let healing happen and give you room to spread out the expense or revise a choice."
+      ]
+    },
+    {
+      "h2": "Preparing for a long course",
+      "body": [
+        "Think about daily life before you start. Surgical visits may mean time off work and a ride home after sedation. You may eat softer food for stretches, so plan meals that still give you enough protein.",
+        "Share your full medical picture. Diabetes, heart disease, bone medicines, tobacco use and sleep apnea can all affect timing or anesthesia. Dental fear is worth naming too. Sedation, shorter visits and a clear stop signal can make a long plan easier to finish."
+      ]
+    },
+    {
+      "h2": "Comparing proposals",
+      "body": [
+        "Ask for each phase in writing, with what it includes and what could change. Cost turns on the number of teeth, implants, materials, specialists, sedation and lab work. Insurance annual limits are often reached quickly, and a medical plan may help in some injury or birth-condition cases. A second opinion is sensible for work this large, especially if many natural teeth are slated for removal."
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Records",
+      "text": "A long first appointment gathers X-rays, scans, photos, bite measurements and health history."
+    },
+    {
+      "title": "Diagnosis and design",
+      "text": "The dentist and any specialists agree on goals and map the phases."
+    },
+    {
+      "title": "Control disease",
+      "text": "Infections, decay and gum problems are treated and hopeless teeth removed."
+    },
+    {
+      "title": "Rebuild the foundation",
+      "text": "Grafts, implants or tooth movement are completed where needed."
+    },
+    {
+      "title": "Test the bite",
+      "text": "Temporary restorations let you try the new height and shape of your teeth."
+    },
+    {
+      "title": "Final restorations",
+      "text": "Permanent work is fitted, often with a guard to protect it."
+    }
+  ],
+  "questions": [
+    "What caused the damage, and how will we keep it from happening again?",
+    "Which teeth have a doubtful outlook, and why?",
+    "Who coordinates the specialists and answers my questions?",
+    "What would a simpler, lower-cost version of this plan look like?",
+    "If I stop after one phase, will my mouth be stable?"
+  ],
+  "faqs": [
+    {
+      "q": "Can it be done in one visit?",
+      "a": "Rarely, and not safely for complex cases. Tissues need to heal and the bite needs testing. Some surgical and temporary steps can be grouped under sedation. Be cautious of any promise that skips healing time."
+    },
+    {
+      "q": "Will I be without teeth during treatment?",
+      "a": "Planners usually arrange temporary teeth for visible areas. Ask exactly what you will wear at each stage. Temporary pieces are weaker than final ones and need gentle use."
+    },
+    {
+      "q": "Am I too old for this?",
+      "a": "Age alone seldom decides it. Overall health, medicines, healing ability and your own priorities matter more. A medical clearance may be requested before surgery or sedation."
+    },
+    {
+      "q": "How long will the results hold?",
+      "a": "That depends on home care, regular maintenance, grinding and health changes. Expect that individual parts may need repair or replacement over time. Cleanings are often scheduled more often than before, and X-rays help track the supporting bone."
+    },
+    {
+      "q": "What should I report between stages?",
+      "a": "Call about loose or broken temporaries, jaw pain or a changing bite. Fever with facial swelling needs same-day care, and swelling that blocks swallowing needs an emergency room."
+    }
+  ],
+  "provider": "A prosthodontist or an experienced general dentist usually leads. Periodontists, oral surgeons, endodontists and orthodontists may handle particular phases.",
+  "related": [
+    "dental-implants",
+    "smile-makeover",
+    "dental-crowns"
+  ]
+}

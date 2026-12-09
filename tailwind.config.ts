@@ -69,9 +69,15 @@ export default {
           ring: "hsl(var(--sidebar-ring))",
         },
         teal: {
+          50: "#f3f5fe", 100: "#e3e9fd", 200: "#cbd6fa", 300: "#a9bbf5", 400: "#8da3ee",
+          500: "#6c83de", 600: "#5268c4", 700: "#4154a0", 800: "#384781", 900: "#303c68", 950: "#1f2642",
           DEFAULT: "hsl(var(--teal))",
           light: "hsl(var(--teal-light))",
           dark: "hsl(var(--teal-dark))",
+        },
+        cyan: {
+          50: "#f3f5fe", 100: "#e3e9fd", 200: "#cbd6fa", 300: "#a9bbf5", 400: "#8da3ee",
+          500: "#6c83de", 600: "#5268c4", 700: "#4154a0", 800: "#384781", 900: "#303c68", 950: "#1f2642",
         },
         coral: {
           DEFAULT: "hsl(var(--coral))",
@@ -87,6 +93,8 @@ export default {
           foreground: "hsl(var(--gold-foreground))",
         },
         emerald: {
+          50: "#f3f5fe", 100: "#e3e9fd", 200: "#cbd6fa", 300: "#a9bbf5", 400: "#8da3ee",
+          500: "#6c83de", 600: "#5268c4", 700: "#4154a0", 800: "#384781", 900: "#303c68", 950: "#1f2642",
           DEFAULT: "hsl(var(--emerald))",
           light: "hsl(var(--emerald-light))",
           foreground: "hsl(var(--emerald-foreground))",

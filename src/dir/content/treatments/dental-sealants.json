@@ -1,0 +1,118 @@
+{
+  "name": "Dental Sealants",
+  "tagline": "A thin shield for the grooves of back teeth",
+  "summary": "Sealants are coatings painted onto the chewing surfaces of molars and premolars. They block food and bacteria from settling into deep grooves where cavities often start.",
+  "metaTitle": "Dental Sealants for Kids, Teens and Adults",
+  "metaDescription": "Learn how sealants help prevent cavities, when children should get them, how quick the visit is and how long the coating tends to last.",
+  "intro": [
+    "Run your tongue over a back tooth and you will feel ridges and pits. Some of those grooves are narrower than a single toothbrush bristle. Plaque can hide there even in people who brush well.",
+    "A sealant flows into those crevices and hardens into a smooth surface. Nothing is drilled and no shot is given. For many children it is an easy first experience with having something done to a tooth."
+  ],
+  "facts": [
+    {
+      "value": "No drilling",
+      "label": "Applied on the surface"
+    },
+    {
+      "value": "A few minutes",
+      "label": "Per tooth"
+    },
+    {
+      "value": "Ages 6 and 12",
+      "label": "When molars usually arrive"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Timing around new molars",
+      "body": [
+        "First permanent molars tend to come in around age six, and second molars around twelve. Sealing them soon after they break through protects them during the years when cavities often begin.",
+        "A tooth must be far enough out of the gum to stay dry during the procedure. Your dentist may ask to wait a few months or use a temporary material in the meantime. Baby molars are sometimes sealed too when grooves are deep or risk is high."
+      ]
+    },
+    {
+      "h2": "Getting a wiggly kid through it",
+      "body": [
+        "Simple words work well. You might say the dentist will brush the tooth, rinse it and paint on a raincoat. Avoid words like needle or drill, since neither is part of the visit.",
+        "The hardest job for a young child is holding still with an open mouth so the tooth stays dry. If saliva reaches the prepared surface, the sealant may not grip and the step has to be repeated. Practicing a big, steady open mouth at home can help. So can booking at a time of day when your child is rested and fed."
+      ]
+    },
+    {
+      "h2": "Not only for children",
+      "body": [
+        "Adults with deep, undecayed grooves can benefit. Sealants can also be placed over very early enamel changes that have not become holes. A tooth with a filling or an established cavity needs a different plan."
+      ]
+    },
+    {
+      "h2": "What a sealant does not do",
+      "body": [
+        "It protects only the surface it covers. Cavities can still form between teeth and along the gum line. Brushing with fluoride toothpaste, daily flossing, fluoride treatments and limits on sugary snacks and drinks are still needed.",
+        "Coatings can wear or chip. Your dentist can check them with a quick look and add material where it has been lost."
+      ]
+    },
+    {
+      "h2": "Safety and cost",
+      "body": [
+        "Some sealant materials can release trace amounts of BPA right after placement. The American Dental Association considers this exposure very small. Wiping and rinsing the surface lowers it further, and you can ask about the product used.",
+        "The fee is usually per tooth. Many dental plans, Medicaid and CHIP cover sealants for children, often with limits by age or tooth. Some schools run sealant programs."
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Clean",
+      "text": "The grooves are brushed free of plaque and food."
+    },
+    {
+      "title": "Keep dry",
+      "text": "Cotton rolls or a small shield hold saliva away from the tooth."
+    },
+    {
+      "title": "Roughen",
+      "text": "A mild acid gel is applied briefly, then rinsed off and dried. This helps the coating grip."
+    },
+    {
+      "title": "Paint and set",
+      "text": "Liquid sealant is brushed into the pits and hardened with a curing light."
+    },
+    {
+      "title": "Check the bite",
+      "text": "The dentist or hygienist tests the seal and removes any excess."
+    }
+  ],
+  "questions": [
+    "Which of my child's teeth are ready to be sealed now?",
+    "Are there early signs of decay in any of the grooves?",
+    "What material do you use?",
+    "How will you check that the coating is still intact?",
+    "Does our plan cover resealing if part of it wears away?"
+  ],
+  "faqs": [
+    {
+      "q": "How long do sealants last?",
+      "a": "They can protect for several years. Chewing ice or hard candy may chip them sooner, which is why regular checks help. If a section wears away, new material can usually be added over what is left after the tooth is cleaned and dried again."
+    },
+    {
+      "q": "Will my child feel anything?",
+      "a": "The process should not hurt. The gel may taste sour, and the cotton can feel bulky. A bite that seems a bit different usually settles within a day or two."
+    },
+    {
+      "q": "Can sealants trap decay underneath?",
+      "a": "When a sealant stays intact over early decay, it tends to stop it from advancing by cutting off the food supply. Deeper decay should be treated first. Your dentist may use X-rays and a close look to judge how deep a spot goes before choosing."
+    },
+    {
+      "q": "Can we eat right away?",
+      "a": "Usually yes, since the material is hard before you leave. Follow any short waiting time your office gives."
+    },
+    {
+      "q": "Should I worry if a piece comes off?",
+      "a": "It is not an emergency. Mention it at the next visit, or call sooner if the edge feels rough or the tooth hurts."
+    }
+  ],
+  "provider": "Dental hygienists, general dentists and pediatric dentists apply sealants. In many states, trained dental assistants can place them under supervision.",
+  "related": [
+    "fluoride-treatment",
+    "pediatric-dentistry",
+    "dental-checkup"
+  ]
+}

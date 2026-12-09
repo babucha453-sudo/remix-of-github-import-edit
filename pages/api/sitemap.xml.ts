@@ -1,10 +1,13 @@
 import type { NextApiRequest, NextApiResponse } from 'next';
 import { createClient } from '@supabase/supabase-js';
 
+import { getAllHours, getIndex } from '@/dir/data';
+import { isRankingList, MIN_CITY_CLINICS, MIN_LOCAL_MATCHES, MIN_WEEKEND_FOR_EMERGENCY, PRIMARY_TREATMENT, specialtyOf, type SpecialtyKey } from '@/dir/specialty';
+
 // Sitemap index and child sitemaps. /sitemap.xml is rewritten to this route (next.config.mjs).
+// The rules here match the noindex rules on the pages themselves.
 const BASE_URL = 'https://www.appointpanda.com';
-const PAGE_SIZE = 1000; // Supabase returns at most 1000 rows per request
-const MIN_CITY_CLINICS = 2; // matches the noindex rule on city pages
+const PAGE_SIZE = 5000;
 
 const STATIC_PATHS = [
   '', '/services', '/insurance', '/blog', '/emergency-dentist', '/how-it-works',
@@ -27,94 +30,60 @@ function urlTag(tag: 'url' | 'sitemap', loc: string, lastmod?: string | null) {
   return `<${tag}><loc>${xml(loc)}</loc>${date}</${tag}>`;
 }
 
-function unwrap<T>(result: { data: T | null; error: { message: string } | null }): T {
-  if (result.error) throw new Error(result.error.message);
-  return result.data as T;
+async function localTreatmentEntries(): Promise<Entry[]> {
+  const [index, hours] = await Promise.all([getIndex(), getAllHours()]);
+  const out: Entry[] = [];
+  for (const city of index.cities) {
+    const clinics = index.byCity.get(city.id) ?? [];
+    if (!clinics.length) continue;
+    const counts = new Map<string, number>();
+    for (const c of clinics) for (const key of specialtyOf(c.name)) counts.set(key, (counts.get(key) ?? 0) + 1);
+    for (const [key, slug] of Object.entries(PRIMARY_TREATMENT) as [SpecialtyKey, string][]) {
+      if ((counts.get(key) ?? 0) >= MIN_LOCAL_MATCHES) out.push({ path: `/${city.stateSlug}/${city.slug}/${slug}` });
+    }
+    const weekend = clinics.filter((c) => hours.get(c.id)?.[6] || hours.get(c.id)?.[0]).length;
+    if (weekend >= MIN_WEEKEND_FOR_EMERGENCY) out.push({ path: `/${city.stateSlug}/${city.slug}/emergency-dental-care` });
+  }
+  return out;
 }
 
 async function entries(type: string, page: number): Promise<Entry[] | null> {
-  if (type === 'static') return STATIC_PATHS.map((path) => ({ path: path || '/' }));
-
-  const db = client();
   switch (type) {
-    case 'states': {
-      const rows = unwrap<any[]>(await db.from('states').select('slug, updated_at').eq('is_active', true));
-      return rows.map((r) => ({ path: `/${r.slug}`, lastmod: r.updated_at }));
-    }
+    case 'static':
+      return STATIC_PATHS.map((path) => ({ path: path || '/' }));
+    case 'states':
+      return (await getIndex()).states.map((s) => ({ path: `/${s.slug}` }));
     case 'cities': {
-      // Count listings here: asking the database to count per city times out.
-      const total = await clinicCount();
-      const pages = Array.from({ length: Math.ceil(total / PAGE_SIZE) }, (_, i) => i * PAGE_SIZE);
-      const batches = await Promise.all(
-        pages.map(async (from) =>
-          unwrap<any[]>(
-            await db
-              .from('clinics')
-              .select('city_id')
-              .eq('is_active', true)
-              .eq('is_duplicate', false)
-              .order('id')
-              .range(from, from + PAGE_SIZE - 1),
-          ),
-        ),
-      );
-      const perCity = new Map<string, number>();
-      for (const row of batches.flat()) {
-        if (row.city_id) perCity.set(row.city_id, (perCity.get(row.city_id) ?? 0) + 1);
-      }
-      const rows = unwrap<any[]>(
-        await db
-          .from('cities')
-          .select('id, slug, updated_at, states!inner(slug)')
-          .eq('is_active', true)
-          .order('slug')
-          .range(0, PAGE_SIZE - 1),
-      );
-      return rows
-        .filter((r) => (perCity.get(r.id) ?? 0) >= MIN_CITY_CLINICS)
-        .map((r) => ({ path: `/${r.states.slug}/${r.slug}`, lastmod: r.updated_at }));
+      const index = await getIndex();
+      return index.cities
+        .filter((c) => (index.byCity.get(c.id)?.length ?? 0) >= MIN_CITY_CLINICS)
+        .map((c) => ({ path: `/${c.stateSlug}/${c.slug}` }));
     }
     case 'services': {
-      const rows = unwrap<any[]>(await db.from('treatments').select('slug, updated_at').eq('is_active', true));
-      return rows.map((r) => ({ path: `/services/${r.slug}`, lastmod: r.updated_at }));
+      const { data, error } = await client().from('treatments').select('slug').eq('is_active', true);
+      if (error) throw new Error(error.message);
+      return (data ?? []).map((r) => ({ path: `/services/${r.slug}` }));
     }
+    case 'city-treatments':
+      return localTreatmentEntries();
     case 'blog': {
-      const rows = unwrap<any[]>(
-        await db.from('blog_posts').select('slug, updated_at').eq('status', 'published').range(0, PAGE_SIZE - 1),
-      );
-      return rows.map((r) => ({ path: `/blog/${r.slug}`, lastmod: r.updated_at }));
+      const { data, error } = await client().from('blog_posts').select('slug, title, updated_at').eq('status', 'published');
+      if (error) throw new Error(error.message);
+      return (data ?? []).filter((r) => !isRankingList(r.title)).map((r) => ({ path: `/blog/${r.slug}`, lastmod: r.updated_at }));
     }
     case 'clinics': {
-      const from = (page - 1) * PAGE_SIZE;
-      const rows = unwrap<any[]>(
-        await db
-          .from('clinics')
-          .select('slug, updated_at')
-          .eq('is_active', true)
-          .eq('is_duplicate', false)
-          .order('id')
-          .range(from, from + PAGE_SIZE - 1),
-      );
-      return rows.filter((r) => r.slug).map((r) => ({ path: `/clinic/${r.slug}`, lastmod: r.updated_at }));
+      const { clinics } = await getIndex();
+      return clinics.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE).map((c) => ({ path: `/clinic/${c.slug}` }));
     }
     default:
       return null;
   }
 }
 
-async function clinicCount(): Promise<number> {
-  const { count, error } = await client()
-    .from('clinics')
-    .select('id', { count: 'exact', head: true })
-    .eq('is_active', true)
-    .eq('is_duplicate', false);
-  if (error) throw new Error(error.message);
-  return count ?? 0;
-}
-
 async function index(): Promise<string[]> {
-  const clinicPages = Math.max(1, Math.ceil((await clinicCount()) / PAGE_SIZE));
-  const children = ['static', 'states', 'cities', 'services', 'blog'].map((t) => `type=${t}`);
+  const { clinics } = await getIndex();
+  const clinicPages = Math.max(1, Math.ceil(clinics.length / PAGE_SIZE));
+  const children = ['static', 'states', 'cities', 'services', 'city-treatments', 'blog'].map((t) => `type=${t}`);
   for (let page = 1; page <= clinicPages; page++) children.push(`type=clinics&page=${page}`);
   return children.map((query) => urlTag('sitemap', `${BASE_URL}/api/sitemap.xml?${query}`));
 }

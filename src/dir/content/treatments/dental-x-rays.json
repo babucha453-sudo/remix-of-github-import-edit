@@ -1,0 +1,120 @@
+{
+  "name": "Dental X-Rays",
+  "tagline": "Seeing what the eye cannot in teeth and bone",
+  "summary": "Dental X-rays show decay between teeth, bone levels, infections and teeth still under the gum. They use a low dose of radiation and are taken based on your needs.",
+  "metaTitle": "Dental X-Rays: Types, Safety and Frequency",
+  "metaDescription": "Compare bitewing, periapical, panoramic and 3D images, understand radiation safety and learn how often dental X-rays are usually needed.",
+  "intro": [
+    "A visual exam covers only the surfaces a dentist can see. Much of what matters sits between teeth, under fillings or inside the jaw. X-ray images fill in that picture. They also give a baseline, so later pictures can show what has changed.",
+    "Digital sensors are now widely used. They show results on a screen within moments and generally need less radiation than older film."
+  ],
+  "facts": [
+    {
+      "value": "Seconds",
+      "label": "Exposure per image"
+    },
+    {
+      "value": "Low dose",
+      "label": "Digital imaging"
+    },
+    {
+      "value": "6 to 36 months",
+      "label": "Usual bitewing spacing"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Which picture shows what",
+      "body": [
+        "Each view answers a different question, so you may not need the same set every time."
+      ],
+      "list": [
+        "Bitewing: upper and lower back teeth together, mainly for decay between them and bone height",
+        "Periapical: one or two teeth from crown to root tip, useful for pain or injury",
+        "Full-mouth series: a set of small images covering every tooth",
+        "Panoramic: one wide view of both jaws, often for wisdom teeth and growth",
+        "Cone beam CT: a 3D scan for implants, complex surgery or some root problems"
+      ]
+    },
+    {
+      "h2": "About radiation",
+      "body": [
+        "A few bitewings deliver a very small dose, in the range of what people absorb from natural background sources in about a day or so. A cone beam scan delivers more, so it should be used only when flat images are not enough.",
+        "In 2024, an American Dental Association expert panel advised against routine use of lead aprons and thyroid collars with modern equipment. Some offices still offer them, and state rules differ. You may ask what your office does."
+      ]
+    },
+    {
+      "h2": "How often is reasonable",
+      "body": [
+        "There is no single schedule. A child or adult who gets frequent cavities may need bitewings every six to eighteen months. A low-risk adult may go two or three years. New symptoms, trauma or planned treatment can justify extra images. If you had recent films elsewhere, ask for them to be sent so they are not repeated."
+      ]
+    },
+    {
+      "h2": "What can and cannot be seen",
+      "body": [
+        "On an image, dense things such as enamel and metal fillings look light. Softer areas, including the pulp, decay and some infections, look darker. Your dentist reads these shades along with what the exam shows.",
+        "Images have limits. Very early decay may not appear yet. A flat picture squeezes a three-dimensional tooth into two dimensions, so a hairline crack can stay hidden. Gum swelling and bleeding also do not show. That is why pictures support an exam instead of replacing it."
+      ]
+    },
+    {
+      "h2": "Pregnancy, children and cost",
+      "body": [
+        "Tell the team if you are or might be pregnant. Needed dental images can be taken during pregnancy, while elective ones may be put off. Children's settings should be adjusted for their size.",
+        "What you pay depends on the number and type of images. Many plans cover bitewings and panoramic views only at set intervals, and 3D scans may be billed differently."
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Decide what is needed",
+      "text": "The dentist reviews your history and exam before ordering images."
+    },
+    {
+      "title": "Position the sensor",
+      "text": "You bite gently on a holder, or stand still for a machine that circles your head."
+    },
+    {
+      "title": "Take the image",
+      "text": "The operator steps out of range and makes a brief exposure."
+    },
+    {
+      "title": "Review together",
+      "text": "The dentist reads the images and can point out findings on the screen."
+    }
+  ],
+  "questions": [
+    "What are you hoping these images will show?",
+    "Can you use films from my previous dentist instead of retaking them?",
+    "Why is a 3D scan needed rather than a flat picture?",
+    "How is the machine set for a child's size?",
+    "Can I get a copy of my images for my records?"
+  ],
+  "faqs": [
+    {
+      "q": "Can I decline X-rays?",
+      "a": "You can ask questions and discuss timing. Without needed images, though, a dentist may miss disease or be unable to treat you safely. Offices may ask you to sign a form noting that you declined, and what that could mean for your care."
+    },
+    {
+      "q": "I have a strong gag reflex. What helps?",
+      "a": "Say so first. Smaller sensors, breathing through your nose, numbing spray or a panoramic view can make it easier. Raising a hand to pause between images is also fine."
+    },
+    {
+      "q": "Do X-rays find oral cancer?",
+      "a": "They can reveal some changes in bone. Most early mouth cancers start in soft tissue and are found by looking and feeling during an exam."
+    },
+    {
+      "q": "Why X-ray baby teeth?",
+      "a": "Images can show decay between tight baby teeth and whether adult teeth are developing in place. The results can help time orthodontic or other care."
+    },
+    {
+      "q": "Should I get an X-ray for sudden pain?",
+      "a": "Call a dentist, who will decide after hearing your symptoms. Swelling, fever or a blow to the face should be seen the same day, and a suspected broken jaw belongs in an emergency room."
+    }
+  ],
+  "provider": "General dentists order and read most images, which hygienists or trained assistants take. An oral and maxillofacial radiologist may be consulted on complex scans.",
+  "related": [
+    "dental-checkup",
+    "wisdom-teeth-removal",
+    "root-canal-treatment"
+  ]
+}

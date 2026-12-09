@@ -101,7 +101,7 @@ const ContactPage = () => {
 
       toast({
         title: "Message Sent!",
-        description: "Thank you for contacting us. We'll get back to you within 24 hours.",
+        description: "Thank you for contacting us. We have your message and will reply.",
       });
 
       setFormData({ name: "", email: "", phone: "", subject: "", message: "", practiceName: "" });
@@ -164,17 +164,17 @@ const ContactPage = () => {
   ];
 
   const features = [
-    "24-hour response time",
-    "Dedicated support team",
-    "Multi-channel assistance",
-    "Expert guidance"
+    "Listing corrections",
+    "Removal requests",
+    "Help for practices",
+    "Phone or email"
   ];
 
   return (
     <PageLayout>
       <SEOHead
-        title={seoContent?.meta_title || "Contact Us | Get in Touch with AppointPanda"}
-        description={seoContent?.meta_description || "Have questions about finding a dentist or listing your practice? Contact the AppointPanda team. We're here to help with dental appointments and practice listings."}
+        title={"Contact Us | Get in Touch with AppointPanda"}
+        description={"Have questions about finding a dentist or listing your practice? Contact the AppointPanda team. We're here to help with dental appointments and practice listings."}
         canonical="/contact/"
         keywords={['contact appointpanda', 'dental help', 'dentist questions', 'dental support']}
       />

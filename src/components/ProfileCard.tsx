@@ -74,10 +74,12 @@ export function ProfileCard({ profile, variant = "list" }: ProfileCardProps) {
                   </Badge>
                 )}
                 <span className="text-xs font-bold text-primary uppercase tracking-wide">{profile.specialty}</span>
-                <div className="flex items-center gap-0.5 text-gold">
-                  <Star className="h-3 w-3 fill-current" />
-                  <span className="text-xs font-bold">{profile.rating.toFixed(1)}</span>
-                </div>
+                {profile.rating > 0 && (
+                  <div className="flex items-center gap-0.5 text-gold">
+                    <Star className="h-3 w-3 fill-current" />
+                    <span className="text-xs font-bold">{profile.rating.toFixed(1)}</span>
+                  </div>
+                )}
               </div>
               
               <h3 className="font-bold text-foreground text-base leading-tight mb-1 line-clamp-1">{profile.name}</h3>
@@ -136,13 +138,15 @@ export function ProfileCard({ profile, variant = "list" }: ProfileCardProps) {
                 </Badge>
               )}
               <span className="badge-brand">{profile.specialty}</span>
-              <div className="badge-amber">
-                <Star className="h-3.5 w-3.5 fill-current" />
-                <span className="text-data">{profile.rating.toFixed(1)}</span>
-                {profile.reviewCount > 0 && (
-                  <span className="font-medium">({profile.reviewCount} reviews)</span>
-                )}
-              </div>
+              {profile.rating > 0 && (
+                <div className="badge-amber">
+                  <Star className="h-3.5 w-3.5 fill-current" />
+                  <span className="text-data">{profile.rating.toFixed(1)}</span>
+                  {profile.reviewCount > 0 && (
+                    <span className="font-medium">({profile.reviewCount} reviews)</span>
+                  )}
+                </div>
+              )}
             </div>
             
             <h3 className="text-data text-xl md:text-2xl text-foreground mb-2 tracking-tight">{profile.name}</h3>
@@ -225,10 +229,12 @@ export function ProfileCard({ profile, variant = "list" }: ProfileCardProps) {
             />
             {/* Top badges */}
             <div className="absolute top-3 left-3 right-3 flex items-center justify-between">
-              <div className="badge-amber">
-                <Star className="h-3.5 w-3.5 fill-current" />
-                <span className="text-data text-sm">{profile.rating.toFixed(1)}</span>
-              </div>
+              {profile.rating > 0 && (
+                <div className="badge-amber">
+                  <Star className="h-3.5 w-3.5 fill-current" />
+                  <span className="text-data text-sm">{profile.rating.toFixed(1)}</span>
+                </div>
+              )}
               {profile.isVerified && (
                 <div className="badge-verified">
                   <CheckCircle className="h-3 w-3" />
@@ -290,10 +296,12 @@ export function ProfileCard({ profile, variant = "list" }: ProfileCardProps) {
             className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110"
           />
           <div className="absolute top-3 left-3 flex items-center gap-2">
-            <div className="badge-amber">
-              <Star className="h-3.5 w-3.5 fill-current" />
-              <span className="text-data text-sm">{profile.rating.toFixed(1)}</span>
-            </div>
+            {profile.rating > 0 && (
+              <div className="badge-amber">
+                <Star className="h-3.5 w-3.5 fill-current" />
+                <span className="text-data text-sm">{profile.rating.toFixed(1)}</span>
+              </div>
+            )}
             {profile.isVerified && (
               <div className="badge-verified">
                 <CheckCircle className="h-3 w-3" />

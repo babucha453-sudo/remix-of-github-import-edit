@@ -1,0 +1,120 @@
+{
+  "name": "General Dentistry",
+  "tagline": "Your home base for everyday tooth and gum care",
+  "summary": "General dentists check, clean and repair teeth for children and adults. They also spot problems early and send you to a specialist when a case calls for one.",
+  "metaTitle": "General Dentistry: What a General Dentist Does",
+  "metaDescription": "Learn what general dentists treat, what happens at a visit, when to see a specialist and which dental problems need care right away.",
+  "intro": [
+    "Think of a general dentist as the family doctor for your mouth. This is the person who gets to know your teeth over time, keeps records of changes and handles most of the care you will ever need.",
+    "That ongoing view matters. Tooth decay and gum disease often start without pain. A dentist who has seen your mouth before can notice a small shift while it is still simple to manage."
+  ],
+  "facts": [
+    {
+      "value": "All ages",
+      "label": "Many offices see whole families"
+    },
+    {
+      "value": "DDS or DMD",
+      "label": "Two degrees, same training"
+    },
+    {
+      "value": "Set for you",
+      "label": "Visit schedule depends on risk"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Care that falls under one roof",
+      "body": [
+        "Most offices cover a wide range of routine services. The exact list differs from one dentist to another, so ask before you book if you need something specific."
+      ],
+      "list": [
+        "Exams, cleanings and X-rays",
+        "Fillings and repairs for chipped teeth",
+        "Crowns, bridges and dentures",
+        "Fluoride and sealants to lower the risk of cavities",
+        "Screening for gum disease and signs of oral cancer"
+      ]
+    },
+    {
+      "h2": "When you may be referred elsewhere",
+      "body": [
+        "Some problems need extra training or equipment. Your dentist might send you to an endodontist for a hard root canal, a periodontist for advanced gum disease or an oral surgeon for a deeply buried tooth. Orthodontists straighten teeth, and pediatric dentists focus on children.",
+        "A referral is not a bad sign. It usually means your dentist wants the right pair of hands on a certain step. Afterward, you often return to your regular office for follow-up care.",
+        "Before you leave for a specialist, ask which records will be sent and who will place the final filling or crown. Clear handoffs save repeat visits and repeat X-rays."
+      ]
+    },
+    {
+      "h2": "Choosing an office that suits you",
+      "body": [
+        "Practical details shape whether you will actually keep going. Check the office hours, the location and how same-day problems are handled. If you have dental insurance, confirm with both the office and your plan that the dentist is in network.",
+        "Comfort counts too. A good fit is a place where you can ask why a treatment is advised, see your X-rays and hear what happens if you wait. If you feel nervous, say so when you call.",
+        "Cost depends on the services you need, the materials used, your insurance plan and where you live. Ask for a written estimate before larger work."
+      ]
+    },
+    {
+      "h2": "Problems that should not wait",
+      "body": [
+        "Call a dentist promptly for a severe toothache, a broken tooth, a lost filling that hurts or a bump on the gum that drains. A knocked-out adult tooth is time-sensitive, so seek care right away and ideally within an hour.",
+        "Go to an emergency room or call 911 if swelling makes it hard to breathe or swallow, if bleeding will not stop or if you have a serious blow to the face or head."
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Share your history",
+      "text": "You fill out forms about health conditions, medicines, allergies and past dental care. Bring a current medicine list."
+    },
+    {
+      "title": "Take images if needed",
+      "text": "The team may take X-rays to see between teeth and below the gums. How often depends on your age, risk and symptoms."
+    },
+    {
+      "title": "Examine your mouth",
+      "text": "The dentist checks each tooth, your gums, your bite and the soft tissues, including the tongue and cheeks."
+    },
+    {
+      "title": "Clean your teeth",
+      "text": "A hygienist or dentist removes plaque and tartar. If your gums need more than a routine cleaning, you will hear about that first."
+    },
+    {
+      "title": "Agree on a plan",
+      "text": "You review the findings, sort urgent items from ones that can wait and set the next visit."
+    }
+  ],
+  "questions": [
+    "How often should I come in, based on what you see today?",
+    "Which of these findings is most urgent, and why?",
+    "Which treatments do you do here, and which do you refer out?",
+    "What can I change at home to lower my risk of new cavities?",
+    "How do you handle emergencies when the office is closed?"
+  ],
+  "faqs": [
+    {
+      "q": "Do I need a visit if nothing hurts?",
+      "a": "Yes. Many dental problems cause no pain in their early stages. A checkup is how they get found while the fix may still be small."
+    },
+    {
+      "q": "Is a DMD different from a DDS?",
+      "a": "No. The two degrees stand for the same level of dental education. Schools simply use different names for them."
+    },
+    {
+      "q": "I have not been in years. What should I expect?",
+      "a": "Expect questions, X-rays and a full exam. You may need more than one visit to catch up. Say that it has been a while so the office can plan enough time."
+    },
+    {
+      "q": "Why does my dentist ask about my medical history?",
+      "a": "Health conditions and medicines can affect your mouth and your treatment. Diabetes, blood thinners and drugs that cause dry mouth are common examples."
+    },
+    {
+      "q": "Can I get a second opinion?",
+      "a": "You can. Ask for copies of your X-rays and treatment plan, and take them with you. This is a normal request, especially before major work."
+    }
+  ],
+  "provider": "A general dentist with a DDS or DMD degree provides this care, often working with a dental hygienist and dental assistants. Specialists join in for complex cases.",
+  "related": [
+    "dental-checkup",
+    "teeth-cleaning",
+    "dental-fillings"
+  ]
+}

@@ -1,0 +1,392 @@
+{
+  "asbury-park": {
+    "county": "Monmouth County",
+    "intro": "Music venues and a revived boardwalk make this small shore city far busier in July than in February. Year-round residents live mostly inland from the beachfront. For routine dental visits, they may find summer weekends the worst time to cross town and weekday mornings the easiest.",
+    "areas": [],
+    "around": "NJ Transit's North Jersey Coast Line stops downtown, with buses to nearby shore towns. Routes 35, 66 and 71 serve drivers."
+  },
+  "atlantic-city": {
+    "county": "Atlantic County",
+    "intro": "Behind the casino hotels is a barrier-island city of ordinary neighborhoods, where much of the workforce keeps evening, overnight and weekend shifts. That makes opening hours a central question when picking a dentist. Some residents also look to mainland towns, which means a causeway trip each way.",
+    "areas": ["Chelsea", "Ducktown", "Venice Park", "Marina District", "South Inlet"],
+    "around": "The Atlantic City Expressway, US 30 and US 40/322 lead onto the island. Jitneys run along the main avenues, and the Atlantic City Rail Line connects with Philadelphia."
+  },
+  "bayonne": {
+    "county": "Hudson County",
+    "intro": "Water surrounds three sides of this peninsula south of Jersey City, giving it a self-contained feel unusual so close to Manhattan. Broadway carries most of the shops and offices. Many patients can find care a short walk or bus ride from home, without ever leaving town.",
+    "areas": ["Bergen Point", "Constable Hook", "Uptown"],
+    "around": "Hudson-Bergen Light Rail stops at 45th, 34th, 22nd and 8th Streets. Route 440 and Turnpike Exit 14A serve drivers, and buses run along Broadway."
+  },
+  "belleville": {
+    "county": "Essex County",
+    "intro": "Between Newark and Nutley on the Passaic River, Belleville borders Branch Brook Park, famous for its spring cherry blossoms. It is a dense, mixed township of two-family houses and apartments. Residents often compare offices here with those just over the line, since neighboring towns are only minutes away.",
+    "areas": [],
+    "around": "NJ Transit buses cover the main avenues, and Newark Light Rail reaches the Silver Lake side. Route 21 runs along the river."
+  },
+  "bergenfield": {
+    "county": "Bergen County",
+    "intro": "Washington Avenue is the everyday main street of this compact borough, which has a prominent Filipino community and neighbors Teaneck, Dumont and Tenafly. Almost any address is a quick drive from the center. When choosing a dental office, Saturday or Sunday closures may be worth checking against your household's weekly observances.",
+    "areas": [],
+    "around": "NJ Transit buses serve Washington Avenue and connect toward New York. Route 4 and I-95 are a short drive south."
+  },
+  "bloomfield": {
+    "county": "Essex County",
+    "intro": "A long township running from the Newark line up past the Garden State Parkway, Bloomfield has a traditional green near its center and a growing set of apartments by the train. Brookdale, in the north, feels more suburban. Pick your end first, then look at which dentists are convenient.",
+    "areas": ["Brookdale", "Watsessing", "Halcyon Park"],
+    "around": "The Montclair-Boonton Line stops at Bloomfield and Watsessing Avenue, Newark Light Rail reaches Grove Street, and the Garden State Parkway crosses town."
+  },
+  "brick": {
+    "county": "Ocean County",
+    "intro": "Lagoons off Barnegat Bay, retirement communities and large family subdivisions are all part of this spread-out township. Public transportation plays a small role. Older residents who no longer drive should think about who will bring them and look for an office with level access and simple parking.",
+    "areas": ["Herbertsville", "Laurelton", "Breton Woods", "Cedarwood Park"],
+    "around": "The Garden State Parkway, Route 70 and Route 88 are the main roads. NJ Transit and county transportation services are limited, so most patients drive."
+  },
+  "camden": {
+    "county": "Camden County",
+    "intro": "Directly across the Delaware from Philadelphia, Camden has a waterfront of museums and campus buildings backed by long-established residential neighborhoods. Many residents depend on transit. Finding a dentist along a familiar bus or rail route, and asking up front about public insurance, can prevent wasted trips.",
+    "areas": ["Cooper Grant", "Parkside", "Fairview", "East Camden", "Cramer Hill", "Whitman Park"],
+    "around": "PATCO trains run to Philadelphia and the inner suburbs, the River Line heads to Trenton, and NJ Transit buses use the Walter Rand Transportation Center."
+  },
+  "cherry-hill": {
+    "county": "Camden County",
+    "intro": "Highways and shopping centers organize this large Philadelphia suburb more than any single downtown does. Neighborhoods sit in clusters between Route 70, Route 38 and the interstate. Families usually get the best fit by choosing a practice on the same side of those roads as home or school.",
+    "areas": ["Erlton", "Barclay Farm", "Kingston Estates"],
+    "around": "I-295, Route 70 and Route 38 carry most trips. PATCO's Woodcrest station and the Cherry Hill stop on the Atlantic City Line offer rail options."
+  },
+  "cliffside-park": {
+    "county": "Bergen County",
+    "intro": "Perched on the Palisades with Manhattan across the river, this tightly built borough is filled with apartments and two-family homes. Parking on side streets can be scarce. Residents often value a dental office they can walk to along Anderson Avenue over one that requires moving the car.",
+    "areas": [],
+    "around": "NJ Transit buses and private jitneys run toward the Port Authority and the George Washington Bridge. Anderson Avenue and Palisade Avenue are the local spines."
+  },
+  "clifton": {
+    "county": "Passaic County",
+    "intro": "Few places in North Jersey are sliced by as many highways as Clifton, which borders both Paterson and Passaic. Its sections, from Allwood to Botany Village, behave like separate small towns. Check that an office is easy to reach from your section without a tangle of ramps.",
+    "areas": ["Allwood", "Athenia", "Delawanna", "Botany Village", "Richfield"],
+    "around": "Route 3, Route 46, Route 21 and the Garden State Parkway all pass through. Main Line trains stop at Clifton and Delawanna."
+  },
+  "east-brunswick": {
+    "county": "Middlesex County",
+    "intro": "Route 18 forms the commercial backbone of this suburban township south of New Brunswick, with quiet developments branching off it. Plenty of adults ride express buses to New York and return in the evening. Late or weekend dental appointments can matter a lot for households on that schedule.",
+    "areas": [],
+    "around": "Route 18 and the New Jersey Turnpike at Exit 9 are the main arteries. Park-and-ride lots serve commuter buses to Manhattan."
+  },
+  "east-orange": {
+    "county": "Essex County",
+    "intro": "High-rise apartments and grand older houses share the streets of this city wedged between Newark and Orange. It is dense, and many residents travel by train or bus. An office near Brick Church or along a main avenue can be reached without worrying about where to leave a car.",
+    "areas": ["Ampere", "Elmwood", "Doddtown", "Greenwood"],
+    "around": "Morris and Essex trains stop at East Orange and Brick Church. NJ Transit buses are frequent, and the Garden State Parkway and I-280 cross the city."
+  },
+  "edison": {
+    "county": "Middlesex County",
+    "intro": "Named for the inventor whose Menlo Park laboratory stood here, this large township has strong South Asian and East Asian communities and several quite separate sections. Oak Tree Road is a well-known shopping corridor. Distance across Edison is significant, so filter dentists by your section and by languages spoken.",
+    "areas": ["Menlo Park", "Clara Barton", "Stelton", "Nixon", "Oak Tree"],
+    "around": "Route 1, Route 27, I-287, the Turnpike and the Parkway all serve the township. Northeast Corridor trains stop at Edison and nearby Metuchen and Metropark."
+  },
+  "elizabeth": {
+    "county": "Union County",
+    "intro": "Port cranes, the airport next door and a busy downtown give the Union County seat a constant sense of movement. Households come from across Latin America and beyond. Workers on port or airport shifts may need unusual appointment times, and it is worth checking for a Spanish-speaking front desk.",
+    "areas": ["Elmora", "Elizabethport", "Peterstown", "North End"],
+    "around": "Trains stop at Elizabeth and North Elizabeth stations. US 1 and 9, the Turnpike and many NJ Transit bus routes cross the city."
+  },
+  "englewood": {
+    "county": "Bergen County",
+    "intro": "Palisade Avenue gives Englewood a downtown with more of a city feel than many of its Bergen neighbors, while the East Hill is known for large homes and trees. People from surrounding boroughs come here for services. Expect to pay attention to metered parking if you book near the center.",
+    "areas": [],
+    "around": "Route 4 and I-95 pass along the southern end. NJ Transit buses connect with the George Washington Bridge, Hackensack and Manhattan."
+  },
+  "fair-lawn": {
+    "county": "Bergen County",
+    "intro": "Radburn, a pioneering planned community designed around the automobile age, is Fair Lawn's best-known corner, though most of the borough is conventional suburban streets near the Passaic River. It draws many families. Parents might look for a practice that sees both adults and children to cut down on separate trips.",
+    "areas": ["Radburn", "Warren Point", "Columbia Heights"],
+    "around": "Bergen County Line trains stop at Radburn and Broadway stations. Route 208 and Route 4 serve drivers, with local bus routes along the main roads."
+  },
+  "fort-lee": {
+    "county": "Bergen County",
+    "intro": "The George Washington Bridge lands here, so traffic shapes nearly every plan. High-rise towers house many people who work in New York, and Korean shops and services are prominent. Schedule dental visits away from bridge rush where possible, or choose an office within walking distance of your building.",
+    "areas": [],
+    "around": "I-95, Route 4 and the Palisades Interstate Parkway converge at the bridge. NJ Transit buses and jitneys run to upper Manhattan and Midtown."
+  },
+  "franklin": {
+    "county": "Sussex County",
+    "intro": "Old zinc mines made this Sussex County borough famous among collectors for rocks that glow under ultraviolet light. Surrounded by the ridges and lakes of the state's northwest, it is small and car-dependent. Patients may reasonably include neighboring towns such as Hamburg or Sparta when comparing dental offices.",
+    "areas": [],
+    "around": "Route 23 and County Route 517 are the main roads. Public transit is sparse, so plan on driving and allow for winter conditions."
+  },
+  "garfield": {
+    "county": "Bergen County",
+    "intro": "Across the Passaic River from the city of Passaic, Garfield is a closely packed working community with long Polish ties and newer arrivals from many places. Blocks are residential and shops local. Language comfort and affordable payment arrangements are sensible points to raise when calling an office.",
+    "areas": [],
+    "around": "Bergen County Line trains stop at Garfield and Plauderville. Route 46 and I-80 are close, and NJ Transit buses run local routes."
+  },
+  "gloucester": {
+    "county": "Camden County",
+    "intro": "Two Camden County neighbors share this name and are easy to confuse: Gloucester City, a tight riverfront grid on the Delaware, and Gloucester Township, a much larger suburban area around Blackwood. Confirm which one an address is in before booking, because the dentist you pick could be a fair drive from the other.",
+    "areas": ["Blackwood", "Glendora", "Chews Landing", "Erial"],
+    "around": "Route 42 and the Atlantic City Expressway serve the township, while I-76 and I-295 pass near Gloucester City. NJ Transit buses run toward Camden and Philadelphia."
+  },
+  "hackensack": {
+    "county": "Bergen County",
+    "intro": "Courthouses, a major hospital campus and new downtown apartments make the Bergen County seat busy on weekdays. Many people who see a dentist here actually live in surrounding towns and fit visits around work. Residents can often walk, while drivers should check whether an office provides its own parking.",
+    "areas": [],
+    "around": "Pascack Valley Line trains stop at Anderson Street and Essex Street. I-80, Route 4 and Route 17 are nearby, and many bus routes converge downtown."
+  },
+  "hamilton": {
+    "county": "Mercer County",
+    "intro": "Wrapping around the east and south of Trenton, Hamilton Township is a collection of older villages and postwar developments covering a lot of ground. Mercerville and Yardville have little in common beyond the township name. Shortlist dentists by village, particularly if children need to get there after school.",
+    "areas": ["Hamilton Square", "Mercerville", "Yardville", "White Horse", "Groveville"],
+    "around": "I-295, I-195 and the New Jersey Turnpike provide highway access. Northeast Corridor trains stop at Hamilton station, and NJ Transit buses link to Trenton."
+  },
+  "hoboken": {
+    "county": "Hudson County",
+    "intro": "Roughly a square mile of brownstones and new mid-rises, Hoboken is walked far more than it is driven. A large share of residents are young professionals commuting to Manhattan. Early-morning cleanings near the PATH can fit before work, and moving a car for an appointment is rarely worth it.",
+    "areas": ["Uptown", "Midtown", "Downtown"],
+    "around": "PATH, NJ Transit trains, ferries and Hudson-Bergen Light Rail meet at Hoboken Terminal. Buses run along Washington Street and to the Port Authority."
+  },
+  "irvington": {
+    "county": "Essex County",
+    "intro": "Springfield Avenue and a hub bus terminal anchor this dense township on Newark's southwestern border. Haitian and Caribbean communities are well represented. For households relying on buses, an office near the center is often the simplest to reach, and it helps to ask about coverage before the first visit.",
+    "areas": [],
+    "around": "The Irvington Bus Terminal links NJ Transit routes to Newark and neighboring towns. The Garden State Parkway and I-78 are close by."
+  },
+  "jersey-city": {
+    "county": "Hudson County",
+    "intro": "Glass towers on the waterfront give way to rowhouse neighborhoods up the hill and south toward Greenville, in a city where an enormous range of languages is spoken. Cross-town travel can be slower than a PATH ride to Manhattan. Search around your own station or bus corridor for dental care.",
+    "areas": ["Downtown", "Journal Square", "The Heights", "Greenville", "Bergen-Lafayette", "West Side"],
+    "around": "PATH serves Journal Square, Grove Street, Exchange Place and Newport. Hudson-Bergen Light Rail, NJ Transit buses and the Turnpike extension cover the rest."
+  },
+  "kearny": {
+    "county": "Hudson County",
+    "intro": "Scottish soccer heritage and a Portuguese and Latin American presence mingle along Kearny Avenue, on a ridge between the Passaic and Hackensack rivers. Most homes are in the uptown strip; meadowland and industry fill the south. In practice, residents look along the avenue or across into neighboring towns.",
+    "areas": [],
+    "around": "NJ Transit buses run along Kearny Avenue to Newark and the Harrison PATH area. Route 7 and I-280 are the nearby highways."
+  },
+  "lakewood-nj": {
+    "county": "Ocean County",
+    "intro": "A large Orthodox Jewish community centered on one of the country's major yeshivas has made Lakewood a fast-changing place with many young children, alongside a substantial Latino population. Pediatric availability is a common need. Families may also want offices whose weekly schedule and holiday closures suit their own.",
+    "areas": [],
+    "around": "Route 9, Route 88 and Route 70 carry most traffic, which can be heavy, and the Garden State Parkway is nearby. Buses provide the transit service."
+  },
+  "linden": {
+    "county": "Union County",
+    "intro": "Industry lines the Arthur Kill side of this Union County city, while neat residential blocks and a walkable stretch of Wood Avenue lie inland. The city sits between Elizabeth and Rahway. Residents working rotating industrial or logistics shifts might ask dental offices about early openings.",
+    "areas": [],
+    "around": "NJ Transit trains stop at Linden station. US 1 and 9 passes through, the Parkway and Turnpike are close, and buses serve St. Georges Avenue."
+  },
+  "lodi": {
+    "county": "Bergen County",
+    "intro": "Saddle River marks one edge of this small, busy borough south of Hackensack, which has a strong Italian-American history and a Felician University campus. Very little of Lodi is far from anything else. That leaves room to choose a dentist on fit, hours and insurance instead of mileage.",
+    "areas": [],
+    "around": "Route 17, Route 46 and I-80 are all close. NJ Transit buses serve Main Street; trains are found in neighboring towns."
+  },
+  "long-branch": {
+    "county": "Monmouth County",
+    "intro": "Oceanfront redevelopment at Pier Village contrasts with year-round neighborhoods a few blocks inland, where Portuguese, Brazilian and Latin American families have settled. Several U.S. presidents once spent summers here. Seasonal crowds still matter, so anyone booking a beach-side appointment should keep summer parking in mind.",
+    "areas": ["Elberon", "West End", "North Long Branch", "Pier Village"],
+    "around": "North Jersey Coast Line trains stop at Long Branch and Elberon. Routes 36 and 71 serve drivers, along with NJ Transit buses."
+  },
+  "maplewood": {
+    "county": "Essex County",
+    "intro": "A small village center by the train station sets the tone in this hilly, tree-covered township, popular with families who moved out from New York. Springfield Avenue provides a second, busier commercial strip. Parents who commute often split duties, so an office near the school or station helps whoever is on duty.",
+    "areas": ["Maplewood Village", "Hilton", "College Hill"],
+    "around": "Morris and Essex trains stop at Maplewood. NJ Transit buses run on Springfield Avenue, and I-78 is a short drive south."
+  },
+  "middletown-nj": {
+    "county": "Monmouth County",
+    "intro": "Bayshore fishing hamlets, horse country and commuter subdivisions all fall within one very large Monmouth County township. Port Monmouth and Lincroft are a real drive apart. Before booking, look at the section an office is in, and for weekday visits consider how congested Route 35 gets.",
+    "areas": ["Lincroft", "Belford", "Port Monmouth", "Leonardo", "Navesink", "River Plaza"],
+    "around": "The Garden State Parkway, Route 35 and Route 36 are the principal roads. North Jersey Coast Line trains stop at Middletown station."
+  },
+  "montclair": {
+    "county": "Essex County",
+    "intro": "Arts venues, restaurant blocks and a string of train stops along its length distinguish this hillside township near Montclair State University. The business districts in town each draw their own regulars. Choosing a dentist near the one you already frequent makes it easier to keep six-month visits.",
+    "areas": ["Upper Montclair", "Watchung Plaza", "South End"],
+    "around": "The Montclair-Boonton Line has several stations, including Bay Street, Watchung Avenue and Upper Montclair. NJ Transit buses and the nearby Parkway add options."
+  },
+  "morristown": {
+    "county": "Morris County",
+    "intro": "Life circles around the Green in this county seat, where Revolutionary War sites meet offices, courts and a regional medical center. Daytime numbers swell with workers from elsewhere in Morris County. If you live outside town, allow for downtown parking when picking an appointment time.",
+    "areas": [],
+    "around": "Morristown Line trains serve the station near downtown. I-287, Route 24 and Route 124 lead in, with local bus service."
+  },
+  "new-brunswick": {
+    "county": "Middlesex County",
+    "intro": "Rutgers students, hospital employees and a sizable Mexican and Central American community share this compact city on the Raritan. Each group tends to have its own constraints, whether a semester calendar, a clinical shift or a preference for Spanish. Say what yours are when you first contact a dental office.",
+    "areas": [],
+    "around": "Northeast Corridor trains stop downtown. Route 18, Route 27, nearby US 1 and the Turnpike serve drivers, and buses link neighborhoods and campuses."
+  },
+  "newark": {
+    "county": "Essex County",
+    "intro": "This major port and rail city is a set of distinct wards and neighborhoods, from the Portuguese and Brazilian restaurants of the Ironbound to the park-side streets of Weequahic. Universities and corporate offices bring in many more people daily. Begin with your neighborhood or workplace to narrow the dental choices.",
+    "areas": ["Ironbound", "Forest Hill", "Weequahic", "Vailsburg", "University Heights", "North Broadway"],
+    "around": "Newark Penn Station and Broad Street connect trains, PATH, light rail and buses. I-78, I-280, Route 21 and the Turnpike surround the city."
+  },
+  "north-bergen": {
+    "county": "Hudson County",
+    "intro": "Long and narrow, this township climbs from the Meadowlands up to the Palisades, with crowded avenues on top and highway commerce down along Tonnelle Avenue. Spanish is widely spoken. Moving between the two levels takes longer than the map suggests, which favors a dentist on your own one.",
+    "areas": ["Woodcliff", "Bulls Ferry", "Transfer Station"],
+    "around": "Buses and jitneys on Bergenline Avenue and Kennedy Boulevard are frequent. Light rail stops at Tonnelle Avenue, and Routes 3, 495 and 1 and 9 cross the area."
+  },
+  "nutley": {
+    "county": "Essex County",
+    "intro": "Leafy blocks and a Franklin Avenue shopping strip give Nutley a small-town air despite Newark and Clifton being close at hand. Many families have stayed for generations and value continuity. A practice that can look after grandparents and grandchildren alike may be worth seeking out.",
+    "areas": [],
+    "around": "Route 3 and Route 21 run along the edges, with the Parkway nearby. NJ Transit and commuter buses serve Franklin Avenue and New York."
+  },
+  "old-bridge": {
+    "county": "Middlesex County",
+    "intro": "Stretching from Raritan Bay deep inland, this township is split into sections that often use different mailing names. Highways, not a town center, connect them. When searching, check the actual street location instead of relying on the postal town, which might place a nearby office under another name.",
+    "areas": ["Laurence Harbor", "Cliffwood Beach", "Madison Park", "Brownville"],
+    "around": "Route 9, Route 18 and the Garden State Parkway are the main roads. Commuter buses run on Route 9, and rail is available at Aberdeen-Matawan."
+  },
+  "paramus": {
+    "county": "Bergen County",
+    "intro": "Retail dominates the image, with large malls along Routes 4 and 17 that famously close their stores on Sundays under local blue laws. Residential streets sit tucked behind them. Weekend and holiday-season congestion can be intense on Saturdays, so weekday dental appointments are often the calmer choice.",
+    "areas": [],
+    "around": "Route 4, Route 17 and the Garden State Parkway cross the borough. NJ Transit buses serve the malls and Bergen Community College."
+  },
+  "parsippany": {
+    "county": "Morris County",
+    "intro": "Corporate parks beside I-80 and I-287 sit next to old lake communities in the township formally called Parsippany-Troy Hills. Some visitors are only here for the workday. Employees may prefer an office near the business campuses, while families around Lake Hiawatha will likely want something closer to home.",
+    "areas": ["Lake Hiawatha", "Lake Parsippany", "Mount Tabor", "Troy Hills"],
+    "around": "I-80, I-287, Route 46 and Route 10 make driving the usual choice. Commuter buses also run from the township to New York."
+  },
+  "passaic": {
+    "county": "Passaic County",
+    "intro": "Packed into a bend of the river between Clifton and Garfield, Passaic has a largely Latino population and a notable Orthodox Jewish neighborhood in Passaic Park. Streets are busy and walkable. Language, weekly closing days and proximity on foot tend to guide people toward one dental office over another.",
+    "areas": [],
+    "around": "Main Line trains stop at Passaic station. Route 21 runs along the river, and NJ Transit buses and jitneys serve Main Avenue."
+  },
+  "paterson": {
+    "county": "Passaic County",
+    "intro": "The Great Falls powered one of America's early industrial cities, now home to communities with roots in the Middle East, Peru, the Dominican Republic, Bangladesh and beyond. Neighborhood commercial streets serve distinct groups. Many patients choose care where staff share their language, close to a familiar bus line.",
+    "areas": ["Eastside", "South Paterson", "Hillcrest", "Riverside", "Wrigley Park"],
+    "around": "I-80 and Route 19 lead into the city. Main Line trains stop downtown, and the Broadway Bus Terminal links many NJ Transit routes."
+  },
+  "perth-amboy": {
+    "county": "Middlesex County",
+    "intro": "A waterfront walk looks across to Staten Island from this old port where the Raritan River meets the Arthur Kill. Today the city is predominantly Hispanic and densely settled. Spanish-language service is a common priority, and many residents can reach a downtown dental office without a car.",
+    "areas": [],
+    "around": "North Jersey Coast Line trains stop at Perth Amboy. Routes 35 and 440 and the Outerbridge Crossing serve drivers, with buses along Smith Street."
+  },
+  "piscataway": {
+    "county": "Middlesex County",
+    "intro": "Rutgers has major campuses inside this township, yet most of its area is suburban neighborhoods and research and warehouse parks along I-287. The population is varied and includes many graduate students and young families. Without a central downtown, plan on choosing a dentist by cross street and drive time.",
+    "areas": ["New Market", "Possumtown", "Society Hill"],
+    "around": "I-287, River Road and Stelton Road are key routes. Campus and NJ Transit buses help students, and nearby stations include Dunellen and Edison."
+  },
+  "plainfield": {
+    "county": "Union County",
+    "intro": "Victorian houses in several historic districts surround a downtown with a strong Central American presence. Plainfield sits at the western end of Union County, bordering both Somerset and Middlesex communities. Patients can find options in neighboring boroughs too, though staying central may be easier for those without a car.",
+    "areas": ["Netherwood", "Sleepy Hollow", "Van Wyck Brooks"],
+    "around": "Raritan Valley Line trains stop at Plainfield and Netherwood. Route 28 and local buses connect downtown with the neighboring towns and boroughs."
+  },
+  "point-pleasant": {
+    "county": "Ocean County",
+    "intro": "Set along the Manasquan River, the borough of Point Pleasant is mainly year-round homes and is separate from Point Pleasant Beach next door, with its boardwalk crowds. The distinction is worth noting when searching addresses. Summer bridge and shore traffic can also stretch an otherwise quick trip to the dentist.",
+    "areas": [],
+    "around": "Route 88 and Route 35 are the main approaches. The North Jersey Coast Line stops in neighboring Point Pleasant Beach."
+  },
+  "princeton": {
+    "county": "Mercer County",
+    "intro": "The university gives the town its stone-arched core on Nassau Street, with quieter residential streets and preserved land beyond. Visiting scholars and international families pass through regularly. Newcomers should sort out whether they hold a student, employee or private plan before narrowing the list of dental practices.",
+    "areas": ["Palmer Square", "Witherspoon-Jackson", "Riverside", "Littlebrook"],
+    "around": "A shuttle train known as the Dinky links to Princeton Junction on the Northeast Corridor. Routes 206 and 27 serve the town, with US 1 nearby."
+  },
+  "rahway": {
+    "county": "Union County",
+    "intro": "Two rail lines part ways at Rahway, and apartments have risen near the station for people who ride into Newark or New York. Older single-family blocks extend toward the river and Clark. Commuters often like an appointment within a few minutes of the platform, before or after the train.",
+    "areas": [],
+    "around": "Northeast Corridor and North Jersey Coast Line trains stop downtown. US 1 and 9, Route 27 and Route 35 serve drivers."
+  },
+  "red-bank": {
+    "county": "Monmouth County",
+    "intro": "Broad Street's shops and theaters draw people from all over eastern Monmouth County to this small Navesink River borough. Its reach as a destination means parking is the recurring complaint. If you are coming from a neighboring town for dental work, ask where patients usually leave their cars.",
+    "areas": [],
+    "around": "North Jersey Coast Line trains stop at Red Bank. Route 35 and the Garden State Parkway provide access, and several bus routes meet near the station."
+  },
+  "ridgewood": {
+    "county": "Bergen County",
+    "intro": "An old village center with sidewalk dining surrounds the train station, and handsome residential streets climb away from it. Ridgewood attracts families with school-age children, many with a parent commuting to New York. After-school slots are in demand in towns like this, so plan orthodontic and checkup visits early.",
+    "areas": [],
+    "around": "Main Line and Bergen County Line trains meet at Ridgewood station. Route 17 runs along the eastern side, with some bus service."
+  },
+  "sayreville": {
+    "county": "Middlesex County",
+    "intro": "On the south bank of the Raritan, this borough covers more ground than the word suggests, taking in former clay and brick works now being redeveloped. Parlin and Morgan function almost as separate places. Residents should confirm an office's section, since a Sayreville listing may not be near them.",
+    "areas": ["Parlin", "Morgan", "Melrose"],
+    "around": "The Garden State Parkway, Route 9 and Route 35 carry most traffic. Commuter buses serve the area, and rail is available in South Amboy."
+  },
+  "secaucus": {
+    "county": "Hudson County",
+    "intro": "Surrounded by the Meadowlands and the Hackensack River, Secaucus mixes outlet stores and warehouses with a modest hometown center. Thousands pass through its rail junction without stepping outside. Residents have a fairly compact area to search, while people working in the business parks may book a dentist near the job.",
+    "areas": [],
+    "around": "Route 3 and the New Jersey Turnpike border the town. Secaucus Junction connects NJ Transit rail lines, and buses run to Midtown Manhattan."
+  },
+  "south-orange": {
+    "county": "Essex County",
+    "intro": "Gas lamps still light streets in this village beneath South Mountain Reservation, where Seton Hall University adds a student population to a family-oriented community. The center clusters around the station. Students without cars will do best near there, while hillside residents usually drive down for appointments.",
+    "areas": ["Montrose", "Newstead", "Tuxedo Park"],
+    "around": "Morris and Essex trains stop at South Orange and Mountain Station. South Orange Avenue is the main road, with buses toward Newark."
+  },
+  "summit": {
+    "county": "Union County",
+    "intro": "True to its name, the city sits high on the Watchung ridge, with a walkable downtown beside one of the busier suburban rail stations. Many residents commute to Manhattan. Offices that open early close to the platforms help those riders, and families may prefer to stack children's visits on school half days.",
+    "areas": [],
+    "around": "Morristown Line and Gladstone Branch trains stop downtown. Route 24, I-78 and Route 124 are close, and buses serve neighboring towns."
+  },
+  "toms-river": {
+    "county": "Ocean County",
+    "intro": "County government, sprawling subdivisions and a slice of barrier beach make the Ocean County seat much bigger in practice than its downtown implies. Active-adult communities nearby add many older patients. Those needing dentures or implants might ask about the number of visits involved, given the drives across town.",
+    "areas": ["Silverton", "North Dover", "Ortley Beach"],
+    "around": "The Garden State Parkway, Route 37, Route 9 and Hooper Avenue handle most trips. Bus service is limited, and Route 37 slows in beach season."
+  },
+  "trenton": {
+    "county": "Mercer County",
+    "intro": "State offices fill the capital on weekdays, while neighborhoods such as Chambersburg and Hiltonia carry on with their own very different routines along the Delaware. State employees often live elsewhere and book around lunch. City residents may care more about bus access and which public plans an office takes.",
+    "areas": ["Chambersburg", "Mill Hill", "Hiltonia", "Glen Afton"],
+    "around": "The Trenton Transit Center joins NJ Transit, SEPTA, Amtrak and the River Line. US 1, Route 29 and local buses serve the city."
+  },
+  "union": {
+    "county": "Union County",
+    "intro": "Kean University, Route 22 commerce and block after block of family homes characterize Union Township, next door to Hillside and Irvington. The divided highway can make a short crossing awkward. Pay attention to which side of Route 22 a dental office is on before you commit.",
+    "areas": ["Vauxhall", "Connecticut Farms", "Battle Hill", "Putnam Manor"],
+    "around": "Route 22, the Garden State Parkway and I-78 pass through. Raritan Valley Line trains stop at Union station, and NJ Transit buses run widely."
+  },
+  "union-city": {
+    "county": "Hudson County",
+    "intro": "Among the most tightly built places in the country, Union City runs its daily life along Bergenline Avenue, where Spanish is the common language. Cuban roots are joined by many other Latin American communities. Walking to a dentist is entirely normal, and driving there can be the harder option.",
+    "areas": [],
+    "around": "Buses and jitneys run constantly on Bergenline Avenue and Summit Avenue. Light rail stops at Bergenline Avenue, and Route 495 leads to the Lincoln Tunnel."
+  },
+  "vineland": {
+    "county": "Cumberland County",
+    "intro": "Farm fields still surround much of this South Jersey city, which spreads over an unusually wide area far from the state's big metros. Agricultural work follows the seasons. Patients often time larger treatment plans for quieter months and weigh the drive from outlying roads when selecting an office.",
+    "areas": ["East Vineland", "South Vineland", "North Vineland"],
+    "around": "Route 55 is the main highway, with Routes 47 and 56 for local travel. NJ Transit bus service exists but is thinner than in North Jersey."
+  },
+  "west-new-york": {
+    "county": "Hudson County",
+    "intro": "Despite the name, this is a New Jersey town, set atop and below the Palisades facing Midtown Manhattan. Apartment blocks stand close together and Bergenline Avenue supplies most daily needs. Search results can mix it up with New York addresses, so check the state and ZIP code before heading to an appointment.",
+    "areas": [],
+    "around": "Jitneys and NJ Transit buses serve Bergenline Avenue and Boulevard East. Ferries leave from the nearby Port Imperial terminal in Weehawken."
+  },
+  "west-orange": {
+    "county": "Essex County",
+    "intro": "Thomas Edison's laboratory complex anchors the lower town, and from there the streets rise over the Watchung ridges to roomier neighborhoods. That topography separates communities more than distance does. A practice on your side of the mountain will usually be simpler to reach, especially in icy weather.",
+    "areas": ["Pleasantdale", "St. Cloud", "Gregory", "Llewellyn Park"],
+    "around": "I-280 crosses the township, with Northfield Avenue and Pleasant Valley Way as local routes. NJ Transit buses connect with Newark and rail stations nearby."
+  },
+  "westfield": {
+    "county": "Union County",
+    "intro": "A sizable, well-kept downtown by the railroad station is the social center of this Union County town of mostly single-family homes. Children's activities fill the afternoons. Parents commonly look for a dentist near downtown or the schools so a checkup does not derail the rest of the evening.",
+    "areas": [],
+    "around": "Raritan Valley Line trains stop downtown. Route 28 passes through, the Garden State Parkway is nearby, and a few bus routes serve the town."
+  },
+  "woodbridge": {
+    "county": "Middlesex County",
+    "intro": "Several distinct communities, among them Iselin, Colonia and Fords, share one township at a crossroads of the state's biggest highways. Residents tend to name their section before they name Woodbridge. Do the same when searching: it narrows the dental offices to those actually near your door.",
+    "areas": ["Iselin", "Avenel", "Colonia", "Fords", "Port Reading", "Sewaren"],
+    "around": "The Parkway, Turnpike, Route 1 and Route 9 intersect here. Trains stop at Metropark, Woodbridge and Avenel stations, supplemented by NJ Transit buses."
+  }
+}

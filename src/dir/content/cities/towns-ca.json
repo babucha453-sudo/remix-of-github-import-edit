@@ -1,0 +1,160 @@
+{
+ "albany": {
+  "county": "Alameda County",
+  "intro": "Albany is a small East Bay city tucked between Berkeley and El Cerrito, easy to place by Albany Hill. Solano Avenue provides a walkable strip of shops and offices, and many families choose care there so a visit fits around school pickup.",
+  "areas": [
+   "Solano Avenue",
+   "Albany Hill",
+   "University Village"
+  ],
+  "around": "Interstates 80 and 580 pass the western side, and AC Transit buses run along Solano and San Pablo avenues. BART stations sit just outside the city."
+ },
+ "brentwood": {
+  "county": "Contra Costa County",
+  "intro": "This Brentwood is the East Contra Costa city, not the Los Angeles neighborhood, known for U-pick orchards and farm stands around newer subdivisions. Many residents commute west, so evening or weekend availability can matter when comparing dental offices.",
+  "areas": [],
+  "around": "State Route 4 is the main link toward Antioch and the Bay Area. Tri Delta Transit buses connect with BART at Antioch, though most local trips are driven."
+ },
+ "cerritos": {
+  "county": "Los Angeles County",
+  "intro": "Cerritos is a planned, mostly residential city near the Orange County line, recognized for the Los Cerritos Center mall, its auto dealerships and performing arts center. Medical and dental offices often sit in shopping plazas at the major intersections.",
+  "areas": [],
+  "around": "State Route 91 and Interstate 605 give freeway access. Wide arterials such as South Street and 183rd Street carry local traffic, and plaza parking is usually free."
+ },
+ "danville": {
+  "county": "Contra Costa County",
+  "intro": "Danville lies in the San Ramon Valley beneath Mount Diablo, with a preserved downtown along Hartz Avenue. Addresses carrying the Danville name can reach east to Blackhawk and Diablo, which are a noticeably longer drive from the center.",
+  "areas": [
+   "Downtown",
+   "Blackhawk",
+   "Diablo",
+   "Sycamore Valley"
+  ],
+  "around": "Interstate 680 runs through town, and County Connection provides bus service. The Iron Horse Regional Trail suits cyclists, while downtown has public lots with posted limits."
+ },
+ "el-cerrito": {
+  "county": "Contra Costa County",
+  "intro": "Hillside homes with views across the bay rise above El Cerrito's flatter commercial spine on San Pablo Avenue. The city is compact and well linked by transit, which helps residents who prefer not to drive to checkups.",
+  "areas": [],
+  "around": "Two BART stations, El Cerrito Plaza and El Cerrito del Norte, serve the city, along with AC Transit. Interstate 80 runs along the western edge."
+ },
+ "emeryville": {
+  "county": "Alameda County",
+  "intro": "Emeryville is a tiny city squeezed between Oakland, Berkeley and the bay, where former industrial blocks became offices, lofts and shopping such as Bay Street. Pixar's campus is here, and the daytime population leans heavily toward people who work nearby.",
+  "areas": [],
+  "around": "Interstates 80 and 580 are adjacent, and an Amtrak station serves the city. The Emery Go-Round shuttle links with MacArthur BART; expect paid parking in busier spots."
+ },
+ "irwindale": {
+  "county": "Los Angeles County",
+  "intro": "Irwindale is mainly an industrial city of rock quarries, warehouses and manufacturing sites, with very few residents. People looking for a dentist here are often employees on a work break, or neighbors in Baldwin Park, Azusa or Duarte.",
+  "areas": [],
+  "around": "Interstates 210 and 605 border the city, and Metro's A Line stops at Irwindale station. Truck traffic is common on the arterials during business hours."
+ },
+ "la-puente": {
+  "county": "Los Angeles County",
+  "intro": "La Puente is a small San Gabriel Valley city whose mailing name also covers nearby unincorporated communities such as Valinda and Bassett. Check an office's exact location, since two La Puente addresses may fall on quite different sides of the area.",
+  "areas": [],
+  "around": "Interstate 10, Interstate 605 and State Route 60 surround the area. Foothill Transit buses travel the main avenues, and strip-center lots are the typical parking."
+ },
+ "lafayette": {
+  "county": "Contra Costa County",
+  "intro": "Lafayette sits among oak-covered hills between Orinda and Walnut Creek, with its businesses strung along Mount Diablo Boulevard. The reservoir loop is a favorite local walk, and neighborhoods up the valleys involve a short drive down to appointments.",
+  "areas": [
+   "Happy Valley",
+   "Burton Valley",
+   "Reliez Valley"
+  ],
+  "around": "State Route 24 runs through the middle of town, and Lafayette BART station is near downtown. Parking along Mount Diablo Boulevard is a mix of lots and street spaces."
+ },
+ "lodi": {
+  "county": "San Joaquin County",
+  "intro": "Lodi is a Central Valley city surrounded by wine grape vineyards, recognized by the mission-style arch downtown. School Street forms a walkable center, and people from smaller communities and farms nearby often come into town for appointments.",
+  "areas": [],
+  "around": "State Route 99 and State Route 12 are the main highways. Amtrak San Joaquins trains stop downtown, and GrapeLine buses cover local routes."
+ },
+ "montclair": {
+  "county": "San Bernardino County",
+  "intro": "Montclair is a compact Inland Empire city on the Los Angeles County line, between Pomona and Upland, known for its mall district. Central Avenue is the familiar commercial corridor, and neighboring cities are close enough to include in any search.",
+  "areas": [],
+  "around": "Interstate 10 crosses the city. Metrolink's San Bernardino Line stops at the Montclair Transit Center, where Foothill Transit and Omnitrans buses also connect."
+ },
+ "montebello": {
+  "county": "Los Angeles County",
+  "intro": "Montebello is an established city just east of Los Angeles, with a large Latino community, an Armenian presence and hillside neighborhoods to the north. Whittier and Beverly boulevards are everyday landmarks where many neighborhood businesses and offices are found.",
+  "areas": [],
+  "around": "State Route 60 and Interstate 5 are close by. Montebello Bus Lines serves the city, and Metrolink's Montebello/Commerce station lies toward the south."
+ },
+ "monterey-park": {
+  "county": "Los Angeles County",
+  "intro": "Monterey Park, in the western San Gabriel Valley, is widely known for its Chinese American community and restaurants along Atlantic and Garvey boulevards. Many local businesses serve patients in more than one language, which is worth asking about when calling.",
+  "areas": [],
+  "around": "Interstate 10, State Route 60 and Interstate 710 frame the city. Spirit Bus and Metro buses run locally, and busy plazas can have crowded lots at mealtimes."
+ },
+ "oakley": {
+  "county": "Contra Costa County",
+  "intro": "Oakley is a Delta city east of Antioch where new housing tracts sit beside old vineyards and orchards. Its commercial base is still growing, so residents sometimes look to Brentwood or Antioch when they want a different appointment slot.",
+  "areas": [],
+  "around": "State Routes 4 and 160 are the highway links, with Main Street and Laurel Road carrying local traffic. Tri Delta Transit runs buses, but driving is typical."
+ },
+ "paramount": {
+  "county": "Los Angeles County",
+  "intro": "Paramount is a densely built city in southeast Los Angeles County, bordered by Long Beach, Downey, Bellflower and Compton. Paramount Boulevard is its main street, and its swap meet is a landmark many people in the region know.",
+  "areas": [],
+  "around": "Interstates 710 and 105 and State Route 91 are all nearby. Metro and local buses serve the boulevards, and offices generally rely on small shared lots."
+ },
+ "piedmont": {
+  "county": "Alameda County",
+  "intro": "Piedmont is a small, residential city entirely surrounded by Oakland, with large older homes on winding hill streets. It has very little commercial space, so households commonly choose dentists on Oakland's Piedmont Avenue, Grand Avenue or in Montclair Village.",
+  "areas": [],
+  "around": "Interstate 580 and State Route 13 are the nearest freeways. AC Transit connects with downtown Oakland, and steep streets make driving the usual choice."
+ },
+ "pittsburg": {
+  "county": "Contra Costa County",
+  "intro": "Pittsburg began as a waterfront industrial and fishing town on Suisun Bay, and its Old Town district and marina still reflect that. Newer neighborhoods climb south of the freeway, some distance from the historic streets by the water.",
+  "areas": [],
+  "around": "State Route 4 is the main corridor. BART serves Pittsburg Center and Pittsburg/Bay Point stations, and Tri Delta Transit buses fill in local trips."
+ },
+ "placentia": {
+  "county": "Orange County",
+  "intro": "Placentia is a north Orange County city with citrus-grove roots, a revitalizing Old Town and homes close to Cal State Fullerton. Residents move easily into Fullerton, Brea, Anaheim or Yorba Linda, so those neighbors often figure in a dentist search.",
+  "areas": [
+   "Old Town",
+   "Atwood",
+   "La Jolla"
+  ],
+  "around": "State Route 57 runs along the west, with State Route 91 to the south. OCTA buses use major streets, and shopping-center parking is plentiful."
+ },
+ "san-gabriel": {
+  "county": "Los Angeles County",
+  "intro": "San Gabriel grew up around its eighteenth-century mission, and its Valley Boulevard is now a well-known destination for Chinese and other Asian dining. The historic Mission District has a slower pace than the boulevard's busy plazas.",
+  "areas": [],
+  "around": "Interstate 10 is just south, and Las Tunas Drive, Del Mar Avenue and San Gabriel Boulevard are common routes. Plaza parking on Valley fills up on weekends."
+ },
+ "union-city": {
+  "county": "Alameda County",
+  "intro": "Union City, between Hayward and Fremont, grew from the older communities of Alvarado and Decoto into a diverse suburban city. This is the California city, not the New Jersey one, and its two historic districts still anchor opposite ends.",
+  "areas": [],
+  "around": "BART's Union City station sits near Decoto, and Interstate 880 runs along the western side. Union City Transit buses connect neighborhoods with the station."
+ },
+ "walnut-creek": {
+  "county": "Contra Costa County",
+  "intro": "Walnut Creek is a central Contra Costa hub with the Broadway Plaza shopping district, a busy downtown and the Rossmoor retirement community. Patients come in from neighboring suburbs, so downtown appointments can coincide with sizeable shopping and lunchtime crowds.",
+  "areas": [
+   "Downtown",
+   "Rossmoor",
+   "Northgate",
+   "Shadelands"
+  ],
+  "around": "Interstate 680 and State Route 24 meet here. BART serves Walnut Creek and Pleasant Hill stations, County Connection runs buses, and downtown garages ease parking."
+ },
+ "yorba-linda": {
+  "county": "Orange County",
+  "intro": "Yorba Linda is a hilly, largely residential city in northeast Orange County, known as Richard Nixon's birthplace and site of his presidential library. Horse trails and larger lots give parts of it a semi-rural feel, with services gathered in shopping centers.",
+  "areas": [
+   "East Lake Village",
+   "Vista del Verde",
+   "Bryant Ranch"
+  ],
+  "around": "State Route 91 and Imperial Highway are the main approaches, with Yorba Linda Boulevard crossing town. Expect to drive; centers generally have generous free parking."
+ }
+}

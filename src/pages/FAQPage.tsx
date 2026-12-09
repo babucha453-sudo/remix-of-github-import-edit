@@ -361,8 +361,8 @@ const FAQPage = () => {
   return (
     <PageLayout>
       <SEOHead
-        title={seoContent?.meta_title || "FAQ | Frequently Asked Questions About AppointPanda"}
-        description={seoContent?.meta_description || "Find answers to common questions about AppointPanda. Learn how to find dentists, book appointments, list your practice, and manage your dental profile."}
+        title={"FAQ | Frequently Asked Questions About AppointPanda"}
+        description={"Find answers to common questions about AppointPanda. Learn how to find dentists, book appointments, list your practice, and manage your dental profile."}
         canonical="/faq/"
         keywords={['dental FAQ', 'appointpanda help', 'find dentist questions', 'dental booking help']}
       />

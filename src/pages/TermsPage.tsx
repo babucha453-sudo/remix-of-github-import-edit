@@ -142,8 +142,8 @@ Email: ${supportEmail}`
   return (
     <PageLayout>
       <SEOHead
-        title={seoContent?.meta_title || "Terms and Conditions | AppointPanda Service Agreement"}
-        description={seoContent?.meta_description || "Read AppointPanda's terms and conditions. Understand the rules, policies, and guidelines for using our dental directory platform for patients and professionals."}
+        title={"Terms and Conditions | AppointPanda Service Agreement"}
+        description={"Read AppointPanda's terms and conditions. Understand the rules, policies, and guidelines for using our dental directory platform for patients and professionals."}
         canonical="/terms/"
         keywords={['terms and conditions', 'service agreement', 'dental directory terms', 'appointpanda terms']}
       />

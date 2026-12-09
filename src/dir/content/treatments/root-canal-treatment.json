@@ -1,0 +1,122 @@
+{
+  "name": "Root Canal Treatment",
+  "tagline": "Saving a tooth with an inflamed or infected nerve",
+  "summary": "A root canal removes damaged pulp from inside a tooth, then cleans and seals the space. The goal is to clear the infection and let you keep your natural tooth.",
+  "metaTitle": "Root Canal Treatment: Steps, Recovery and Care",
+  "metaDescription": "Why a tooth may need a root canal, what happens during treatment, how recovery usually goes and which symptoms call for urgent care.",
+  "intro": [
+    "Inside every tooth is a soft core called the pulp, made of nerves and blood vessels. Deep decay, a crack, repeated dental work or a blow can injure it. A damaged pulp often cannot heal, and bacteria may spread past the root tip.",
+    "The treatment has a scary reputation. With modern numbing, the visit commonly feels much like getting a large filling, and the aim is to relieve the source of pain.",
+    "The tooth stays in your mouth. Only the tissue inside it is removed, and a fully grown tooth can keep working without that tissue because the surrounding gum and bone nourish its outer surfaces."
+  ],
+  "facts": [
+    {
+      "value": "1-2 visits",
+      "label": "Common for treatment"
+    },
+    {
+      "value": "Local numbing",
+      "label": "You stay awake"
+    },
+    {
+      "value": "Crown likely",
+      "label": "Especially for back teeth"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Signals from a troubled tooth",
+      "body": [
+        "Symptoms can be loud or completely absent. Sometimes the problem is first seen on an X-ray."
+      ],
+      "list": [
+        "Pain from heat or cold that lingers after the trigger is gone",
+        "Tenderness when chewing or tapping the tooth",
+        "A tooth turning gray or dark",
+        "A small pimple on the gum that may drain",
+        "Swelling near the root"
+      ]
+    },
+    {
+      "h2": "Keeping the tooth versus removing it",
+      "body": [
+        "The main alternative is extraction. Pulling a tooth may seem simpler, but the gap can let neighbors shift, and replacing it takes further treatment such as an implant or bridge. Still, removal can be the wiser choice when a tooth is split down the root, badly broken or lacking bone support.",
+        "Antibiotics alone do not cure the problem, because they cannot reach well into dead pulp. Pain that fades by itself is not proof of healing either.",
+        "Ask the dentist to show you the X-ray and describe how much sound tooth is left above the gum. That often tells you whether saving it is a solid plan or a long shot."
+      ]
+    },
+    {
+      "h2": "Recovery and finishing the job",
+      "body": [
+        "Expect some soreness for a few days, mostly when biting. Over-the-counter pain relievers often help if they are safe for you. Chew on the other side until the final restoration is in place.",
+        "A temporary filling is not meant to last. Delaying the permanent filling or crown raises the chance of a fracture or new infection.",
+        "Cost varies with the tooth, since molars have more canals, whether this is a repeat treatment, the provider's specialty and the crown or filling needed afterward.",
+        "Keep brushing and flossing around the tooth. A treated tooth can still get decay, and without its nerve you may not feel an early warning."
+      ]
+    },
+    {
+      "h2": "When to get help fast",
+      "body": [
+        "Phone the dentist if pain or swelling builds after treatment, your bite feels uneven, the temporary filling falls out or you develop a rash from medicine.",
+        "Swelling that spreads toward the eye or neck, fever with facial swelling, or any difficulty breathing or swallowing is an emergency. Call 911 or go to the nearest emergency room."
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Test and image",
+      "text": "The dentist checks the tooth's response to temperature and pressure and takes X-rays to see the roots."
+    },
+    {
+      "title": "Numb and isolate",
+      "text": "After anesthetic, a thin rubber sheet is placed around the tooth to keep it clean and dry."
+    },
+    {
+      "title": "Clean the canals",
+      "text": "Through a small opening, the pulp is removed and each canal is shaped and rinsed."
+    },
+    {
+      "title": "Seal the space",
+      "text": "The canals are filled, usually with a rubbery material called gutta-percha, and the opening is closed."
+    },
+    {
+      "title": "Restore the tooth",
+      "text": "Later, a permanent filling or crown rebuilds strength for chewing."
+    }
+  ],
+  "questions": [
+    "How sure are you that this tooth is the source of my pain?",
+    "What is the outlook for saving it, given the cracks or bone you see?",
+    "Would an endodontist be a better choice for this one?",
+    "Does it need a crown, and by what date?",
+    "Which pain medicine fits with my health history?"
+  ],
+  "faqs": [
+    {
+      "q": "Is a root canal painful?",
+      "a": "The area is numbed, so most people feel pressure and not sharp pain. A badly inflamed tooth can be harder to numb. Speak up, because more anesthetic or another technique may help."
+    },
+    {
+      "q": "Why would a treated tooth hurt again?",
+      "a": "Possible reasons include a hidden canal, new decay, a crack or a leaking restoration. Retreatment or a small surgery at the root tip may be options."
+    },
+    {
+      "q": "Is the tooth dead afterward?",
+      "a": "The pulp is gone, so the tooth will not sense hot or cold the same way. The tissues around the root still support it and can feel pressure."
+    },
+    {
+      "q": "Can I go back to work the same day?",
+      "a": "Many people do. Wait for numbness to wear off before eating so you do not bite your lip or cheek."
+    },
+    {
+      "q": "Do root canals cause illness elsewhere in the body?",
+      "a": "Reliable scientific evidence does not show that root canal treatment causes disease in other parts of the body."
+    }
+  ],
+  "provider": "General dentists perform many root canals. An endodontist, a specialist in the inside of the tooth, often treats molars, curved roots and repeat cases.",
+  "related": [
+    "dental-crowns",
+    "emergency-dental-care",
+    "tooth-extraction"
+  ]
+}

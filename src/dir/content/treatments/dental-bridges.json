@@ -1,0 +1,123 @@
+{
+  "name": "Dental Bridges",
+  "tagline": "Filling a gap by anchoring to the teeth beside it",
+  "summary": "A bridge replaces one or more missing teeth with false teeth joined to supports on either side. It is cemented or screwed in place and is not removed at home.",
+  "metaTitle": "Dental Bridges: Types, Process and Care",
+  "metaDescription": "See how bridges replace missing teeth, the difference between bridge types, what happens at each visit and how to clean underneath.",
+  "intro": [
+    "A gap can make chewing awkward and may let nearby teeth tip or drift into the space. A bridge spans that gap. The replacement tooth, called a pontic, is connected to crowns or wings that attach to support teeth or implants.",
+    "Once fitted, it looks and works much like a short row of teeth. Because the pieces are joined, the health of each support matters. If one anchor fails, the whole bridge is usually in trouble."
+  ],
+  "facts": [
+    {
+      "value": "2+ visits",
+      "label": "For a tooth-supported bridge"
+    },
+    {
+      "value": "Fixed",
+      "label": "Stays in while you sleep"
+    },
+    {
+      "value": "Daily",
+      "label": "Cleaning under the false tooth"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Four designs you may hear about",
+      "body": [
+        "The right design depends on where the gap is and what stands next to it."
+      ],
+      "list": [
+        "Traditional: crowns on teeth at both ends hold the replacement between them",
+        "Cantilever: support comes from one side only, used in limited spots",
+        "Resin-bonded or Maryland: thin wings are glued behind neighboring teeth with little trimming",
+        "Implant-supported: implants carry the bridge so natural teeth are not used"
+      ]
+    },
+    {
+      "h2": "The trade-off with your neighbor teeth",
+      "body": [
+        "A traditional bridge asks the support teeth to give up enamel so crowns can fit over them. That makes sense when those teeth already have large fillings or cracks. It is harder to justify when they are untouched.",
+        "An implant avoids that trimming but involves surgery and a longer wait. A removable partial denture costs the least tooth structure and can be changed more easily. Leaving the space is sometimes reasonable, especially far back in the mouth."
+      ]
+    },
+    {
+      "h2": "Threading under the span",
+      "body": [
+        "Plaque gathers beneath the false tooth and around the edges of the crowns. Ordinary floss cannot snap down between joined teeth, so you thread it underneath with a floss threader or use floss with a stiff end. Small interdental brushes and water flossers help too. Decay at a crown edge is a common reason bridges need replacement."
+      ]
+    },
+    {
+      "h2": "Eating and speaking with a new bridge",
+      "body": [
+        "Your tongue will notice the new shape right away. Some sounds may feel different for a few days. Reading out loud can speed things along.",
+        "While the anchor teeth settle, they may react to heat or cold. This usually calms down. Avoid chewing ice and very hard candy, which can crack porcelain. Very sticky sweets can tug at a temporary bridge in particular.",
+        "Keep regular exams even when everything feels fine. Decay under a crown often causes no pain at first, and a dentist can check the edges and take X-rays when needed."
+      ]
+    },
+    {
+      "h2": "What makes one bridge cost more than another",
+      "body": [
+        "The number of units, the material, the lab and the condition of the support teeth all count. Root canal treatment, gum care or a build-up may be needed first. Some plans limit coverage for teeth lost before the policy began or set a waiting period."
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Evaluation",
+      "text": "X-rays and an exam confirm that the anchor teeth and bone can handle the load."
+    },
+    {
+      "title": "Preparing the anchors",
+      "text": "Under local anesthetic, the support teeth are reshaped to receive crowns."
+    },
+    {
+      "title": "Scan and temporary",
+      "text": "A digital scan or impression goes to the lab, and a temporary bridge protects the teeth."
+    },
+    {
+      "title": "Try-in",
+      "text": "At a later visit the dentist checks fit, color, bite and room for cleaning."
+    },
+    {
+      "title": "Cementing",
+      "text": "The finished bridge is fixed in place, and you learn how to clean it."
+    }
+  ],
+  "questions": [
+    "How healthy are the teeth that would hold the bridge?",
+    "Why this design instead of a single implant?",
+    "What material suits the place in my mouth where the gap is?",
+    "Can you show me how to thread floss before I leave?",
+    "What happens to the bridge if one support tooth develops decay?"
+  ],
+  "faqs": [
+    {
+      "q": "How soon will I get used to it?",
+      "a": "Many people adjust within a couple of weeks. Chew softer foods at first. A bite that feels tall or uneven should be corrected, not endured. Cut food into small pieces while you learn how the new teeth meet."
+    },
+    {
+      "q": "How long do bridges last?",
+      "a": "Many last for years, and some well over a decade. Gum health, decay control, grinding and the strength of the anchors decide how long. Replacement is a normal part of owning one, so ask how the next bridge would be planned."
+    },
+    {
+      "q": "My temporary bridge came loose. What now?",
+      "a": "Call the office soon. Keep the piece, and do not use household glue. The prepared teeth need protection so they do not shift or become sore."
+    },
+    {
+      "q": "Can a bridge be repaired?",
+      "a": "Small chips may be smoothed or patched. Decay under a crown or a cracked frame usually means making a new one."
+    },
+    {
+      "q": "Which signs need prompt care?",
+      "a": "Pain on biting, a loose or rocking bridge, swelling, a bad taste or bleeding in one spot are reasons to be seen. Facial swelling with fever is urgent."
+    }
+  ],
+  "provider": "General dentists make many bridges. A prosthodontist, who specializes in replacing and restoring teeth, may handle long spans or complex bites.",
+  "related": [
+    "dental-implants",
+    "dental-crowns",
+    "dentures"
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "name": "Night Guards",
+  "tagline": "A barrier against nighttime grinding and clenching",
+  "summary": "A night guard is a removable appliance worn over one row of teeth during sleep. It cushions them from grinding and clenching, though it may not stop the habit itself.",
+  "metaTitle": "Night Guards for Teeth Grinding: What to Know",
+  "metaDescription": "Signs of teeth grinding, custom versus store-bought night guards, how fitting works, daily cleaning and when jaw symptoms need a closer look.",
+  "intro": [
+    "Many people grind or clench while asleep and have no idea. The medical word is bruxism. A partner may hear it, or a dentist may spot flattened, chipped teeth.",
+    "A night guard places a layer of acrylic or firm plastic between the upper and lower teeth. The guard takes the wear so your enamel does not.",
+    "Grinding can happen during the day too, often as quiet clenching while driving or working at a screen. Noticing it and letting the jaw relax is a useful habit alongside any appliance."
+  ],
+  "facts": [
+    {
+      "value": "Usually 2",
+      "label": "Visits for a custom guard"
+    },
+    {
+      "value": "One arch",
+      "label": "Fits upper or lower teeth"
+    },
+    {
+      "value": "Nightly",
+      "label": "Typical wear for grinders"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Clues that you may be grinding",
+      "body": [
+        "None of these proves it on its own, but together they are worth raising at your next visit."
+      ],
+      "list": [
+        "Waking with a sore or tight jaw",
+        "Dull headaches near the temples in the morning",
+        "Teeth that look shorter or have worn edges",
+        "Cracked fillings or new sensitivity",
+        "Dents along the sides of the tongue or ridges inside the cheeks"
+      ]
+    },
+    {
+      "h2": "Store-bought or made for you",
+      "body": [
+        "Drugstore guards come ready to wear or soften in hot water so you can bite them into shape. They are easy to get, but they can be bulky, loose or short-lived. A poor fit may shift your teeth or bother your jaw if used for a long time.",
+        "A custom guard is built from a scan or impression of your teeth. The dentist can choose a soft, hard or layered design and adjust how your bite lands on it. It costs more up front. The price depends on the design, lab work, follow-up adjustments and insurance coverage.",
+        "Guards that cover only the front few teeth are a different kind of device. Worn for long periods without supervision, some can change the bite. Ask a dentist before using one."
+      ]
+    },
+    {
+      "h2": "Look for what is driving it",
+      "body": [
+        "Stress, some medicines, alcohol, caffeine and tobacco have all been linked with grinding. Sleep problems can be too. Tell your dentist if you snore loudly, stop breathing or gasp at night or feel exhausted during the day. These can point to sleep apnea, which needs a medical evaluation. Some flat bite guards may make breathing worse in people who have it.",
+        "Small changes may help. Try a calmer wind-down before bed and cut back on late caffeine and alcohol. If you started a new medicine around the time symptoms began, raise it with the prescriber instead of stopping it yourself."
+      ]
+    },
+    {
+      "h2": "Keeping the guard clean and sound",
+      "body": [
+        "Rinse it each morning and brush it gently, usually without whitening or abrasive paste. Let it dry, then store it in a ventilated case. Heat can warp it, so keep it out of hot water and parked cars. Pets love to chew them.",
+        "Bring the guard to checkups. Replace it when it cracks, develops holes or no longer seats properly. If you have new dental work, the fit should be rechecked."
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Assess the wear",
+      "text": "The dentist looks at your teeth and jaw muscles and asks about sleep, headaches and habits."
+    },
+    {
+      "title": "Capture your teeth",
+      "text": "A digital scan or a tray of impression material records the shape of both rows."
+    },
+    {
+      "title": "Fit the guard",
+      "text": "At the second visit it is seated, trimmed and adjusted until the bite feels even."
+    },
+    {
+      "title": "Follow up",
+      "text": "After a few weeks of use, small pressure points can be smoothed and your symptoms reviewed."
+    }
+  ],
+  "questions": [
+    "What signs of grinding do you see in my mouth?",
+    "Should my guard be hard, soft or layered, and why?",
+    "Upper or lower teeth: which is better for my bite?",
+    "Do my symptoms suggest I should be checked for sleep apnea?",
+    "Are later adjustments included in the fee?"
+  ],
+  "faqs": [
+    {
+      "q": "Will a night guard cure grinding?",
+      "a": "Not usually. It protects teeth and may ease some muscle strain, but the urge to grind can continue. Addressing triggers may help alongside it."
+    },
+    {
+      "q": "How long will it take to get used to it?",
+      "a": "Many people adjust within a week or two. Extra saliva is common early on. Call if it hurts, rubs or keeps falling out."
+    },
+    {
+      "q": "Why does my bite feel odd when I first take the guard out?",
+      "a": "A brief, mild change that fades soon after removal can happen. A change that lasts through the day should be checked promptly."
+    },
+    {
+      "q": "Can I use my sports mouthguard instead?",
+      "a": "No. Sports guards are made to absorb sudden blows, not to be worn all night against steady grinding."
+    },
+    {
+      "q": "Do children need them?",
+      "a": "Grinding is fairly common in children and often fades. Because their mouths keep changing, a dentist should decide whether any appliance is appropriate."
+    }
+  ],
+  "provider": "General dentists fit most night guards. For jaw joint problems or suspected sleep apnea, you may be referred to an orofacial pain specialist or a sleep physician.",
+  "related": [
+    "tmj-treatment",
+    "sports-mouthguards",
+    "dental-bonding"
+  ]
+}

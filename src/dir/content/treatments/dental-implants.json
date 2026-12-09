@@ -1,0 +1,125 @@
+{
+  "name": "Dental Implants",
+  "tagline": "An artificial root that carries a replacement tooth",
+  "summary": "A dental implant is a small post placed in the jawbone to hold a crown, bridge or denture. The full process usually takes several months because bone needs time to heal.",
+  "metaTitle": "Dental Implants: Timeline, Risks and Care",
+  "metaDescription": "How a dental implant is placed, who makes a good candidate, how long healing takes, what can go wrong and what affects the total cost.",
+  "intro": [
+    "Most missing-tooth options sit above the gum. An implant goes into the bone, much like a root. Over time the bone grows tightly against it, a process called osseointegration. Because it stands on its own, a single implant does not rely on the teeth beside it.",
+    "Implants are commonly made of titanium, and some are ceramic. A connector, the abutment, joins the post to the visible tooth. One implant can replace one tooth, while a few can support several."
+  ],
+  "facts": [
+    {
+      "value": "3 to 6 months",
+      "label": "Typical bone healing"
+    },
+    {
+      "value": "3 parts",
+      "label": "Post, abutment and tooth"
+    },
+    {
+      "value": "Lifelong care",
+      "label": "Gums around it can get disease"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Are you a candidate?",
+      "body": [
+        "You need enough bone, healthy gums and the ability to heal from minor surgery. Jaw growth should be complete, so implants are not placed in children.",
+        "Smoking, poorly controlled diabetes, untreated gum disease, radiation to the head or neck and some bone medicines raise the risks. They do not always rule implants out, but they change the planning."
+      ]
+    },
+    {
+      "h2": "Why the timeline stretches",
+      "body": [
+        "Some implants can be placed the day a tooth is removed. Others wait until the socket heals or a bone graft matures. A graft or sinus lift can add many months.",
+        "A temporary tooth can often fill the gap, especially in front. It may be a removable piece or a bonded one. Ask about this before the first appointment."
+      ]
+    },
+    {
+      "h2": "Problems to understand before you agree",
+      "body": [
+        "Surgery carries risks, and implants are not maintenance-free."
+      ],
+      "list": [
+        "Infection or an implant that does not fuse",
+        "Nerve irritation causing numbness or tingling",
+        "Opening into the sinus in the upper jaw",
+        "Peri-implantitis, which is gum infection with bone loss around the post",
+        "Loose screws or a chipped crown later on"
+      ]
+    },
+    {
+      "h2": "Looking after it for the long haul",
+      "body": [
+        "Brush the crown twice a day and clean where it enters the gum. Floss, small brushes or a water flosser can reach the sides. Your hygienist will suggest tools that will not scratch the parts.",
+        "Gum trouble around an implant may be quiet at first. Bleeding, redness, deeper probing readings or bone change on X-rays are clues. Regular checks let these be treated sooner.",
+        "If you clench or grind, ask about a guard. Implants have no cushioning ligament, so heavy force passes straight into the parts and the bone. Chewing ice or hard objects adds to that load."
+      ]
+    },
+    {
+      "h2": "Reading an implant estimate",
+      "body": [
+        "A quoted fee may cover only the post. Check whether it includes the 3D scan, extraction, grafting, sedation, abutment, final crown and follow-ups. Totals differ with the number of implants and the difficulty of the site. Insurance rules for implants vary widely."
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Assessment",
+      "text": "Your history, gums and bite are reviewed, and a 3D scan maps bone and nerves."
+    },
+    {
+      "title": "Site preparation",
+      "text": "A damaged tooth is removed or bone is added if the plan calls for it."
+    },
+    {
+      "title": "Implant placement",
+      "text": "Under local anesthetic, with or without sedation, the post is set into a prepared space in the bone."
+    },
+    {
+      "title": "Healing",
+      "text": "The implant is left to fuse while you eat carefully and keep the area clean."
+    },
+    {
+      "title": "Abutment and crown",
+      "text": "The connector is attached, the tooth is scanned and the finished crown is fixed on."
+    }
+  ],
+  "questions": [
+    "Do I have enough bone, or will I need grafting first?",
+    "Who places the implant and who makes the tooth?",
+    "What will fill the space while I wait?",
+    "Which implant system is used, and will I get a record of it?",
+    "How will you monitor the bone around it in future years?"
+  ],
+  "faqs": [
+    {
+      "q": "Can an implant get a cavity?",
+      "a": "The implant and its crown do not decay. The surrounding gum and bone can still become infected, so daily cleaning matters as much as with natural teeth."
+    },
+    {
+      "q": "How does recovery feel?",
+      "a": "Soreness, swelling and slight bleeding are common for a few days. Many people manage with the pain plan their dentist gives them and return to light routines quickly. Follow the diet and cleaning instructions closely while the site settles."
+    },
+    {
+      "q": "Can I have an MRI with an implant?",
+      "a": "Titanium implants are generally compatible with MRI, though they can blur images nearby. Tell the imaging staff about any dental hardware, especially magnet attachments. Keep a note of the implant maker and size in case a future dentist needs it."
+    },
+    {
+      "q": "What if I lost the tooth long ago?",
+      "a": "An implant may still be possible. The ridge may have shrunk, and the scan will show whether bone needs to be rebuilt."
+    },
+    {
+      "q": "Which signs mean call now?",
+      "a": "A loose implant or crown, pus, fever, growing swelling or numbness that remains the next day should be reported promptly. Go to an emergency room if swelling affects breathing or swallowing, or if bleeding will not stop with firm pressure."
+    }
+  ],
+  "provider": "Oral surgeons and periodontists often place implants, and general dentists or prosthodontists make the teeth. Some general dentists with added training do both.",
+  "related": [
+    "bone-grafting",
+    "dental-bridges",
+    "all-on-4-implants"
+  ]
+}

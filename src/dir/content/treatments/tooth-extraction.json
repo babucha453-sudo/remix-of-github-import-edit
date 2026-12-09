@@ -1,0 +1,121 @@
+{
+  "name": "Tooth Extraction",
+  "tagline": "Removing a tooth and healing the socket well",
+  "summary": "An extraction takes out a tooth that is too damaged, diseased or crowded to keep. Good aftercare protects the blood clot that lets the socket heal.",
+  "metaTitle": "Tooth Extraction: Procedure and Aftercare",
+  "metaDescription": "When a tooth may need to come out, simple versus surgical removal, aftercare to prevent dry socket and options for filling the gap.",
+  "intro": [
+    "Dentists generally try to save natural teeth. Sometimes that is not realistic. Decay may reach too far, a root may be split, gum disease may have destroyed the support or an orthodontic plan may need space.",
+    "Knowing what the day involves, and what to do for the week after, takes much of the worry out of it.",
+    "The decision is worth a real conversation. Once a tooth is out it cannot be put back as it was, so make sure you understand the reason and the alternatives."
+  ],
+  "facts": [
+    {
+      "value": "2 types",
+      "label": "Simple and surgical"
+    },
+    {
+      "value": "30-45 min",
+      "label": "Usual firm pressure on gauze"
+    },
+    {
+      "value": "1-2 weeks",
+      "label": "Early gum healing, often"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Simple or surgical",
+      "body": [
+        "A simple extraction is for a tooth that can be loosened and lifted out in one piece. A surgical extraction is used when a tooth is broken at the gumline, has awkward roots or sits partly under the gum. It may involve a small incision, removing some bone or dividing the tooth, and stitches.",
+        "The label can change partway through. A tooth that looks routine may break, and the dentist may need to switch methods or refer you. Ask how the office handles that."
+      ]
+    },
+    {
+      "h2": "Share these before the appointment",
+      "body": [
+        "Your history affects bleeding, healing and infection risk. Do not stop any prescribed medicine on your own.",
+        "Arrange the day around healing. If you will be sedated, line up a driver and follow fasting directions. Either way, stock soft foods such as yogurt, eggs or smooth soup, and fill any prescriptions early."
+      ],
+      "list": [
+        "Blood thinners, including daily aspirin",
+        "Medicines for osteoporosis or cancer that act on bone",
+        "Diabetes, heart conditions or immune problems",
+        "Radiation treatment to the head or neck",
+        "Any tobacco, nicotine vape or cannabis use"
+      ]
+    },
+    {
+      "h2": "Looking after the socket",
+      "body": [
+        "For the first day, rest and use a cold pack on the cheek in short sessions. Avoid straws, forceful spitting, smoking and hot drinks. Eat soft foods. After about 24 hours, gentle warm salt water rinses are often advised. Keep brushing other teeth.",
+        "Dry socket happens when the clot is lost or breaks down. Pain gets worse a few days after removal instead of better, sometimes with a bad taste. It is treatable, so call.",
+        "Take pain medicine only as directed. Do not place aspirin directly on the gum, since it can burn the tissue. If stitches dissolve or fall out after a few days, that is often expected."
+      ]
+    },
+    {
+      "h2": "Warning signs and the gap",
+      "body": [
+        "Get in touch for fever, pus, growing swelling, numbness that does not wear off or bleeding that continues despite pressure. Go to an emergency room if you cannot control the bleeding or have trouble breathing or swallowing.",
+        "Ask early about replacing the tooth with an implant, bridge or partial denture. Bone shrinks after removal, and neighbors can drift. The overall cost reflects how hard the removal is, sedation, imaging, any bone graft and the replacement you choose."
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Plan with X-rays",
+      "text": "The dentist studies the roots and nearby structures and explains why removal is advised."
+    },
+    {
+      "title": "Block sensation",
+      "text": "Local anesthetic blocks pain. Sedation can be discussed ahead of time if needed."
+    },
+    {
+      "title": "Remove the tooth",
+      "text": "The tooth is gently rocked and lifted, or taken out in sections. Expect pressure and some noise."
+    },
+    {
+      "title": "Close and protect",
+      "text": "The socket is cleaned, stitched if necessary and covered with gauze for you to bite on."
+    },
+    {
+      "title": "Go home with instructions",
+      "text": "You learn about pain control, food, cleaning and when to return."
+    }
+  ],
+  "questions": [
+    "Is there a realistic way to save this tooth?",
+    "Will this be a simple or surgical removal?",
+    "Should anything change with my medicines, and who decides that?",
+    "Would a graft at the time of removal help a future implant?",
+    "Whom do I call after hours if bleeding or pain worries me?"
+  ],
+  "faqs": [
+    {
+      "q": "Will I feel it?",
+      "a": "You should not feel sharp pain once numb, though pushing and pressure are normal. Tell the dentist right away if something hurts."
+    },
+    {
+      "q": "When can I eat normally?",
+      "a": "Many people widen their diet within several days. Return to hard or crunchy food as comfort allows, keeping crumbs out of the socket."
+    },
+    {
+      "q": "Is a little pink saliva normal?",
+      "a": "Light oozing during the first day is common. Bright, steady bleeding is not. Fold clean gauze, bite firmly and call if it persists."
+    },
+    {
+      "q": "Can I exercise the next day?",
+      "a": "Hard exercise can restart bleeding. Many dentists suggest waiting a few days, so follow the advice you are given."
+    },
+    {
+      "q": "Do I need antibiotics?",
+      "a": "Not for every extraction. The dentist decides based on infection, your health and the type of procedure."
+    }
+  ],
+  "provider": "General dentists remove many teeth. An oral and maxillofacial surgeon often handles impacted teeth, difficult roots and medically complex patients.",
+  "related": [
+    "dental-implants",
+    "bone-grafting",
+    "wisdom-teeth-removal"
+  ]
+}

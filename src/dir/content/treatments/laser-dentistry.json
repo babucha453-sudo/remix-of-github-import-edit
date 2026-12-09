@@ -1,0 +1,121 @@
+{
+  "name": "Laser Dentistry",
+  "tagline": "A tool for certain gum and tooth procedures",
+  "summary": "Dental lasers use focused light to cut or reshape soft tissue, and some types can treat tooth decay. They help with specific jobs but do not replace every dental instrument.",
+  "metaTitle": "Laser Dentistry: Uses, Limits and Safety",
+  "metaDescription": "Where dental lasers help, where the drill or scalpel is still needed, how safety works and what to ask a dentist who offers laser treatment.",
+  "intro": [
+    "Laser dentistry is not one treatment. It is a method that can be used during several different procedures. The light delivers energy to a small spot, and the effect depends on the wavelength and the tissue it meets.",
+    "Some lasers are built for gums and other soft tissue. Others can work on enamel and bone. A single office may own one kind and not the other.",
+    "If a laser is suggested, you are still agreeing to a dental procedure, with a diagnosis, choices and risks. The questions you would normally ask all still apply."
+  ],
+  "facts": [
+    {
+      "value": "2 main kinds",
+      "label": "Soft tissue and hard tissue"
+    },
+    {
+      "value": "Eye shields",
+      "label": "Worn by everyone in the room"
+    },
+    {
+      "value": "Case by case",
+      "label": "Not suited to every problem"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Jobs a laser may be used for",
+      "body": [
+        "Availability varies, and so does the strength of research behind each use."
+      ],
+      "list": [
+        "Reshaping or removing excess gum tissue",
+        "Releasing a tight frenum, the small fold under the tongue or lip",
+        "Taking a tissue sample for testing",
+        "Removing some types of cavities",
+        "Easing discomfort from certain mouth sores"
+      ]
+    },
+    {
+      "h2": "Possible upsides, stated carefully",
+      "body": [
+        "On soft tissue, a laser can seal small blood vessels as it works, so bleeding may be lighter and fewer stitches needed. For some small cavities, a patient might need less numbing than with a drill, and there is no drill noise or vibration. None of this is assured. Anesthetic is still used when the situation calls for it.",
+        "For gum disease, research on adding a laser to deep cleaning is mixed. Ask what extra benefit your dentist expects for your mouth.",
+        "Think about what matters most to you. If your main worry is the sound of a drill, say so. If it is healing time after a gum procedure, ask how the two methods compare for that exact site."
+      ]
+    },
+    {
+      "h2": "What still calls for traditional tools",
+      "body": [
+        "Lasers generally cannot remove metal fillings or prepare teeth for every kind of crown. Decay under an old restoration or in hard-to-reach spots may also need a drill, and a drill is often used to shape and polish a filling afterward.",
+        "Fees depend on the underlying procedure, how large the area is and whether the office charges separately for laser use. Insurance usually pays based on the procedure, not the tool, so confirm any added charge."
+      ]
+    },
+    {
+      "h2": "Safety and aftercare",
+      "body": [
+        "Protective eyewear is essential because stray laser light can injure the eyes. Risks to the mouth include burns or damage to nearby tissue and the tooth nerve if settings or technique are wrong. That is why training matters.",
+        "Healing depends on what was done. A treated gum area may look white or yellowish for a few days as it repairs. Report spreading swelling, bleeding that will not settle, fever or pain that gets sharply worse.",
+        "Mention any medicine that makes you sensitive to light, and tell the team if you are pregnant or have a history of poor healing."
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Confirm the diagnosis",
+      "text": "The dentist examines the area and decides whether a laser is a sensible tool or whether another method fits better."
+    },
+    {
+      "title": "Set up protection",
+      "text": "You, the dentist and the assistant put on eyewear matched to that laser."
+    },
+    {
+      "title": "Decide on anesthetic",
+      "text": "A gel or injection may be used, depending on the site and how deep the work goes."
+    },
+    {
+      "title": "Treat the spot",
+      "text": "The tip is guided over the area in short passes. You may hear popping or a hum and notice a faint odor."
+    },
+    {
+      "title": "Finish and instruct",
+      "text": "A cavity gets a filling. A soft tissue site gets care instructions and, if useful, a follow-up check."
+    }
+  ],
+  "questions": [
+    "What does the laser add here compared with the usual method?",
+    "Which type of laser is this, and what training have you had with it?",
+    "How much research supports this use?",
+    "Will I still need an injection or stitches?",
+    "Is there a separate fee for using the laser?"
+  ],
+  "faqs": [
+    {
+      "q": "Is laser treatment free of pain?",
+      "a": "No dentist can promise that. Many people find some laser procedures comfortable, but sensation varies and numbing is available."
+    },
+    {
+      "q": "Can a laser fix any cavity?",
+      "a": "No. Size, location and existing fillings all matter. Your dentist may start with a laser and finish with other instruments."
+    },
+    {
+      "q": "Is it suitable for children?",
+      "a": "It can be, for selected procedures. The child needs to keep protective glasses on and hold fairly still, so ask a dentist who treats children."
+    },
+    {
+      "q": "Does a laser whiten teeth better?",
+      "a": "Whitening comes mainly from the peroxide gel. Shining light or a laser on it has not clearly been shown to improve the lasting result."
+    },
+    {
+      "q": "Should I choose a dentist just because they use lasers?",
+      "a": "A laser is one tool among many. Careful diagnosis, clear explanations and experience with your problem are stronger reasons to choose."
+    }
+  ],
+  "provider": "General dentists, periodontists, pediatric dentists and oral surgeons may use lasers after training on the specific device. Not every office has one.",
+  "related": [
+    "gum-contouring",
+    "gum-treatment",
+    "dental-fillings"
+  ]
+}

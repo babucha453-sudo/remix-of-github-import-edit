@@ -1,0 +1,124 @@
+{
+  "name": "Smile Makeover",
+  "tagline": "A planned mix of treatments to change how teeth look",
+  "summary": "A smile makeover is a custom plan that may combine whitening, bonding, veneers, crowns, aligners or implants. No two plans are alike, and healthy teeth and gums come first.",
+  "metaTitle": "Smile Makeover: How to Plan One Wisely",
+  "metaDescription": "What a smile makeover can include, why the order of treatments matters, what is reversible and how to plan one in stages that fit your budget.",
+  "intro": [
+    "There is no single procedure called a smile makeover. The phrase is a loose label for several treatments chosen to work together. One person may need only whitening and a bit of bonding. Another may spend a year or more on tooth movement and restorations.",
+    "Start by naming what bothers you. Color, shape, spacing, missing teeth and gum display each point toward different solutions.",
+    "Photos online can set expectations that your teeth, gums and bite may not support. A good consultation compares your hopes with what is realistic for your own mouth."
+  ],
+  "facts": [
+    {
+      "value": "Custom",
+      "label": "Built around your goals"
+    },
+    {
+      "value": "Weeks to years",
+      "label": "Range depends on the plan"
+    },
+    {
+      "value": "Health first",
+      "label": "Decay and gums treated early"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Pieces that might go into a plan",
+      "body": [
+        "A dentist picks from options such as these."
+      ],
+      "list": [
+        "Whitening for stained natural enamel",
+        "Bonding to fix chips or close small gaps",
+        "Veneers to change the front surface of teeth",
+        "Crowns for weak or heavily filled teeth",
+        "Clear aligners or braces to move teeth",
+        "Implants or bridges to fill spaces",
+        "Gum reshaping to even the frame around teeth"
+      ]
+    },
+    {
+      "h2": "Why sequence matters",
+      "body": [
+        "Doing things in the wrong order can waste work. Cavities and gum disease are handled before cosmetic steps. Teeth are often moved before they are reshaped, because straighter teeth may need less trimming. Whitening usually comes before matching new restorations, since porcelain and resin do not bleach.",
+        "Missing teeth add another layer. An implant may need months of healing, and sometimes a bone graft first. The visible crowns near it are often matched near the end so the colors agree."
+      ]
+    },
+    {
+      "h2": "Know what cannot be taken back",
+      "body": [
+        "Veneers and crowns often require removing some enamel, which does not grow back. Those teeth will need restorations from then on, and each one may someday need replacement. Whitening, aligners and some bonding are more conservative.",
+        "Ask for the least invasive route that meets your goal. It is reasonable to get a second opinion before shaping healthy teeth.",
+        "Temporary restorations are a useful test drive. Notice how they feel when you speak and bite, and whether you like the length and shape in daylight. Changes are far easier at this stage than after final pieces are bonded."
+      ]
+    },
+    {
+      "h2": "Budgeting in phases",
+      "body": [
+        "The total depends on how many teeth are involved, the materials, lab work, any specialists and how long treatment runs. Insurance often excludes purely cosmetic work but may help with repairs needed for health or function.",
+        "Request a written plan that lists each stage, so you can spread it out. Also ask about upkeep: night guards, retainers, touch-up whitening and future replacements.",
+        "Pause cosmetic work and call your dentist if a treated tooth develops lasting pain, swelling or a loose restoration, or if your bite suddenly feels wrong.",
+        "Before you agree, ask who is responsible if a piece chips soon after placement, and whether repairs are billed separately."
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Set the goal",
+      "text": "Bring a few photos of what you like or dislike. Describe the change you want in plain terms."
+    },
+    {
+      "title": "Rule out health problems",
+      "text": "An exam, X-rays and gum measurements show what must be treated before anything cosmetic."
+    },
+    {
+      "title": "Preview the design",
+      "text": "Digital images, a wax model or a temporary mock-up let you react before permanent changes."
+    },
+    {
+      "title": "Complete the stages",
+      "text": "Treatments happen in a planned order, with healing time where needed."
+    },
+    {
+      "title": "Protect the work",
+      "text": "You follow a maintenance routine and have restorations checked at regular visits."
+    }
+  ],
+  "questions": [
+    "Which parts of this plan are for health, and which are only for looks?",
+    "Is there a more conservative way to get close to the same result?",
+    "Which steps permanently change my natural teeth?",
+    "Can I try a mock-up before committing?",
+    "What will maintenance and replacement involve over the years?"
+  ],
+  "faqs": [
+    {
+      "q": "Can everything be done in one visit?",
+      "a": "Small changes such as bonding may be quick. Plans with orthodontics, implants or lab-made restorations take multiple visits and healing time."
+    },
+    {
+      "q": "Will the result look natural?",
+      "a": "Shade, shape and proportion all affect that. A mock-up and open feedback improve the odds that you like it, though no outcome can be guaranteed."
+    },
+    {
+      "q": "Do I have to treat many teeth?",
+      "a": "No. Fixing the one or two things that bother you is a valid plan. Be wary of pressure to restore teeth that are healthy."
+    },
+    {
+      "q": "I grind my teeth. Does that rule it out?",
+      "a": "Not necessarily, but grinding can crack veneers and bonding. It should be addressed in the design, often with a guard."
+    },
+    {
+      "q": "Is there an age limit?",
+      "a": "Adults of many ages have cosmetic work. Teens whose teeth and gums are still changing are usually advised to wait for permanent restorations."
+    }
+  ],
+  "provider": "A general dentist with a focus on cosmetic work or a prosthodontist often leads the plan. Orthodontists, periodontists and oral surgeons may handle individual stages.",
+  "related": [
+    "cosmetic-dentistry",
+    "dental-veneers",
+    "full-mouth-reconstruction"
+  ]
+}

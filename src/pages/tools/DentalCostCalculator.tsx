@@ -153,8 +153,8 @@ export default function DentalCostCalculator() {
   return (
     <PageLayout>
       <SEOHead
-        title={seoContent?.meta_title || "Dental Cost Calculator | AppointPanda"}
-        description={seoContent?.meta_description || "Estimate costs for implants, crowns, cleanings, and more from price information in AppointPanda listings. Confirm fees with the office."}
+        title={"Dental Cost Calculator | AppointPanda"}
+        description={"Estimate costs for implants, crowns, cleanings, and more from price information in AppointPanda listings. Confirm fees with the office."}
         canonical="/tools/dental-cost-calculator/"
       />
 

@@ -1,0 +1,121 @@
+{
+  "name": "Fluoride Treatment",
+  "tagline": "Extra mineral support against tooth decay",
+  "summary": "A professional fluoride treatment coats the teeth with a stronger dose than toothpaste provides. It helps harden enamel and can slow or reverse very early decay.",
+  "metaTitle": "Fluoride Treatment: Varnish, Gel and Safety",
+  "metaDescription": "How in-office fluoride protects teeth, who tends to benefit, what to do afterward and straightforward answers about safety.",
+  "intro": [
+    "Enamel loses minerals each time mouth bacteria turn sugar into acid. Saliva puts some of those minerals back. Fluoride helps that repair and leaves the surface more resistant to the next acid attack.",
+    "Water and toothpaste supply a steady low level. An office treatment adds a concentrated boost a few times a year for people who need it. It takes only a short part of a routine visit."
+  ],
+  "facts": [
+    {
+      "value": "A few minutes",
+      "label": "Time to apply"
+    },
+    {
+      "value": "2 to 4 a year",
+      "label": "Common for higher risk"
+    },
+    {
+      "value": "No shots",
+      "label": "Painted or held on teeth"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Who gets the most from it",
+      "body": [
+        "Children are the familiar example, but plenty of adults benefit as well."
+      ],
+      "list": [
+        "Young children from the time the first tooth appears",
+        "Anyone with a recent history of cavities",
+        "People with dry mouth from medicines, illness or radiation",
+        "Those with braces or other hard-to-clean appliances",
+        "Adults with receding gums and exposed roots",
+        "People whose home water has little fluoride"
+      ]
+    },
+    {
+      "h2": "How your risk is judged",
+      "body": [
+        "Your dentist looks at more than the last checkup. New cavities or white chalky spots in recent years matter most. Frequent snacking, sipping sweet drinks, poor plaque control and a dry mouth also count. For children, decay in a parent or sibling can be a clue.",
+        "Risk is not fixed. A new medicine can dry the mouth, and a change in routine can improve things. Ask to have your risk reviewed from time to time so the schedule matches your life now.",
+        "Some people also benefit from a prescription-strength toothpaste or rinse at home. Use these exactly as directed, and keep them out of young children's reach."
+      ]
+    },
+    {
+      "h2": "Varnish, gel or foam",
+      "body": [
+        "Varnish is a sticky coating brushed on with a tiny applicator. It sets on contact with saliva, so little is swallowed, which makes it the usual pick for small children. Gels and foams sit in trays for a few minutes and are used for older children and adults. Silver diamine fluoride is a different product used to halt some existing cavities, and it permanently stains the decayed spot black."
+      ]
+    },
+    {
+      "h2": "After the appointment",
+      "body": [
+        "Instructions depend on the product. With varnish, you are often asked to stick to soft, cool foods for a few hours and to wait until later that day or the next morning to brush. Teeth may look dull or yellowish until the film wears off. With gel or foam, you may be told not to eat, drink or rinse for about thirty minutes."
+      ]
+    },
+    {
+      "h2": "Safety and payment",
+      "body": [
+        "Used in the amounts intended, dental fluoride is considered safe. Too much swallowed over time while adult teeth are forming can cause faint white marks, called fluorosis. Use a rice-grain smear of toothpaste for children under three and a pea-size amount from three to six.",
+        "Tell your dentist about any allergy, since some varnishes contain pine resin. The charge is usually modest compared with repair work, but it varies, and many plans cover it only up to a certain age."
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Risk review",
+      "text": "Cavity history, diet, saliva and fluoride sources are considered."
+    },
+    {
+      "title": "Wipe or clean",
+      "text": "Teeth are dried; a full cleaning is not always required first."
+    },
+    {
+      "title": "Apply",
+      "text": "Varnish is painted on, or gel or foam is placed in soft trays."
+    },
+    {
+      "title": "Instructions",
+      "text": "You are told how long to wait before eating, drinking or brushing."
+    }
+  ],
+  "questions": [
+    "What puts me or my child at higher risk for cavities?",
+    "Does our local water supply contain fluoride?",
+    "Would a prescription toothpaste help between visits?",
+    "How many applications a year do you advise, and for how long?",
+    "Are there early white spots you want to track?"
+  ],
+  "faqs": [
+    {
+      "q": "Is it needed if I already use fluoride toothpaste?",
+      "a": "Not for everyone. Someone with low decay risk may do well with toothpaste and water alone. Extra applications are aimed at those with higher risk. Your dentist can explain which group you fall into and why."
+    },
+    {
+      "q": "Can a baby have varnish?",
+      "a": "Yes. Pediatric guidance supports varnish once teeth erupt. Some pediatricians apply it during well-child visits."
+    },
+    {
+      "q": "Will it whiten my teeth?",
+      "a": "No. Its job is protection. It does not change your natural tooth color. Ask about whitening separately if color is a concern."
+    },
+    {
+      "q": "Can fluoride fix a hole in a tooth?",
+      "a": "It cannot rebuild an open cavity. It works on weakened enamel that has not broken down, so a hole still needs repair. It may be used alongside a filling to help protect the rest of the mouth."
+    },
+    {
+      "q": "What if a child swallows a lot of fluoride product?",
+      "a": "Call Poison Control at 1-800-222-1222 right away. Call 911 for severe vomiting, seizures, collapse or trouble breathing."
+    }
+  ],
+  "provider": "Dental hygienists, general dentists and pediatric dentists apply fluoride. Trained medical providers also apply varnish for young children.",
+  "related": [
+    "dental-sealants",
+    "pediatric-dentistry",
+    "teeth-cleaning"
+  ]
+}

@@ -50,7 +50,7 @@ export function PromotionBanner({ variant = 'banner', className, show = true }: 
             <div>
               <div className="flex items-center gap-2">
                 <h3 className="font-display font-bold text-lg">
-                  🎉 50% OFF Launch Promotion
+                  50% OFF Launch Promotion
                 </h3>
               </div>
               <p className="text-muted-foreground text-sm">

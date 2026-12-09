@@ -1,0 +1,123 @@
+{
+  "name": "TMJ Treatment",
+  "tagline": "Gentle steps first for jaw joint and muscle pain",
+  "summary": "TMJ treatment addresses pain and limited movement in the jaw joints and chewing muscles. Care usually starts with simple, reversible measures before anything invasive.",
+  "metaTitle": "TMJ Treatment: Relief for Jaw Pain and Clicking",
+  "metaDescription": "Understand TMJ disorders, common symptoms, self-care that may help, when night guards or therapy are used and which jaw pain is an emergency.",
+  "intro": [
+    "Your temporomandibular joints sit just in front of your ears. They hinge and slide every time you talk, chew or yawn. People often say \"I have TMJ,\" but TMJ names the joint itself. The problems are called temporomandibular disorders, or TMD.",
+    "These disorders can involve the muscles, the joint, the small cushioning disc inside it, or a mix. Many flare-ups settle with time and basic care.",
+    "There is often no single clear cause. An injury, arthritis, long hours of clenching and other pain conditions may each contribute. That is why two people with similar jaws can need different plans."
+  ],
+  "facts": [
+    {
+      "value": "2 joints",
+      "label": "One on each side of the jaw"
+    },
+    {
+      "value": "Reversible",
+      "label": "Preferred first-line care"
+    },
+    {
+      "value": "Often eases",
+      "label": "Many cases improve over time"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "What it can feel like",
+      "body": [
+        "Symptoms differ widely from person to person."
+      ],
+      "list": [
+        "Aching in the jaw, face or around the ear",
+        "Pain or fatigue when chewing",
+        "A jaw that catches, locks or will not open fully",
+        "Clicking, popping or grating, especially with pain",
+        "Headaches linked to jaw use"
+      ]
+    },
+    {
+      "h2": "Calming a flare at home",
+      "body": [
+        "Choose softer foods for a while and take small bites. Avoid gum, wide yawns and habits like nail biting or resting your chin on your hand. Warm or cold packs may ease soreness. Let your teeth stay slightly apart when you are not eating.",
+        "Over-the-counter anti-inflammatory medicine helps some people, but check first if you have kidney, stomach or heart concerns or take blood thinners.",
+        "A simple diary can help. Note when pain is worse, what you ate, how you slept and whether it was a stressful day. Patterns give your provider something concrete to work with, and show whether changes are paying off."
+      ]
+    },
+    {
+      "h2": "Care a professional may add",
+      "body": [
+        "Options include physical therapy, guided jaw exercises, stress and sleep strategies, short-term prescription medicine and a bite splint or night guard. Injections or joint procedures are considered for selected cases. Surgery is generally a late option.",
+        "Be cautious about treatments that permanently change your bite, such as grinding down teeth or crowning many of them, as a way to treat jaw pain. A second opinion is sensible before any irreversible step.",
+        "Costs depend on the type of provider, any imaging, appliances, therapy visits and whether your medical or dental plan applies. Ask both insurers.",
+        "Give conservative care a fair trial, but do not just endure it. Ask what improvement to expect and by when. If pain is spreading, sleep is suffering or you can open less than before, go back sooner."
+      ]
+    },
+    {
+      "h2": "Jaw pain that needs urgent attention",
+      "body": [
+        "Not all jaw pain comes from the joint. Pain that arrives with chest pressure, shortness of breath, sweating or arm pain can signal a heart attack. Call 911.",
+        "Also seek prompt care if your jaw is stuck open or closed, follows an injury, or hurts along with fever or swelling.",
+        "Older adults with new jaw pain while chewing, along with headache, scalp tenderness or vision changes, need same-day medical attention because a blood vessel problem is possible."
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Tell the story",
+      "text": "You describe when pain started, what triggers it and any injury, grinding or other pain conditions."
+    },
+    {
+      "title": "Examine the jaw",
+      "text": "The provider feels the muscles, listens to the joints and measures how far you can open."
+    },
+    {
+      "title": "Rule out other causes",
+      "text": "Tooth, sinus, ear and nerve problems are considered. Imaging may be ordered."
+    },
+    {
+      "title": "Try conservative care",
+      "text": "A starting plan combines self-care with therapy or an appliance if useful."
+    },
+    {
+      "title": "Reassess",
+      "text": "Progress is reviewed, and referral follows if symptoms persist or worsen."
+    }
+  ],
+  "questions": [
+    "Do you think my pain is mainly from muscle, joint or something else?",
+    "Which self-care should I try first, and for how long?",
+    "If you suggest a splint, what should it do and how will we check it?",
+    "Is any part of this plan permanent?",
+    "At what point would you refer me on?"
+  ],
+  "faqs": [
+    {
+      "q": "Does clicking mean I need treatment?",
+      "a": "Not by itself. Joint sounds without pain or limited movement are common and often need no care. Mention it so it can be noted."
+    },
+    {
+      "q": "Can stress cause jaw pain?",
+      "a": "Stress can lead to clenching and muscle tension, which may worsen symptoms. It is one factor among several."
+    },
+    {
+      "q": "Will a night guard fix TMD?",
+      "a": "It helps some people and not others. If pain grows or your bite changes while wearing one, stop and contact the provider."
+    },
+    {
+      "q": "Do I need an MRI?",
+      "a": "Often not. Imaging is used when the exam suggests a joint problem that would change the plan or symptoms are not improving."
+    },
+    {
+      "q": "Can braces cause or cure it?",
+      "a": "Research has not shown that a bad bite or orthodontic treatment is a reliable cause or cure for these disorders."
+    }
+  ],
+  "provider": "Care often starts with a general dentist or physician. Orofacial pain specialists, oral surgeons and physical therapists with jaw experience may help with persistent cases.",
+  "related": [
+    "night-guards",
+    "general-dentistry",
+    "emergency-dental-care"
+  ]
+}

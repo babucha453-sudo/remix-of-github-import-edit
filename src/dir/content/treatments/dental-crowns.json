@@ -1,0 +1,121 @@
+{
+  "name": "Dental Crowns",
+  "tagline": "A fitted cap that protects a weakened tooth",
+  "summary": "A crown covers the whole visible part of a tooth to restore its strength and shape. It is often used after a large cavity, a crack or root canal treatment.",
+  "metaTitle": "Dental Crowns: Materials, Steps and Aftercare",
+  "metaDescription": "Why a tooth may need a crown, how materials compare, what the visits involve, how to care for it and what to do if a crown falls off.",
+  "intro": [
+    "When too little healthy tooth is left to hold a filling, a crown can wrap it like a helmet. This spreads chewing force around the tooth and helps keep weak walls from splitting.",
+    "Crowns also finish dental implants, anchor bridges and improve teeth that are badly shaped or stained. A crown does not make a tooth immune to disease. The natural tooth under the edge can still decay."
+  ],
+  "facts": [
+    {
+      "value": "1 or 2 visits",
+      "label": "Same-day or lab-made"
+    },
+    {
+      "value": "Permanent change",
+      "label": "Enamel must be trimmed"
+    },
+    {
+      "value": "Floss daily",
+      "label": "Protect the crown edge"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Choosing what it is made of",
+      "body": [
+        "No single material wins in every position. Looks, strength and room in your bite all factor in."
+      ],
+      "list": [
+        "All-ceramic: natural light and color, popular for front teeth",
+        "Zirconia: a very strong ceramic often used on molars",
+        "Porcelain fused to metal: durable, though a dark edge may show and porcelain can chip",
+        "Gold or other metal alloy: tough and kind to opposing teeth, but easy to see"
+      ]
+    },
+    {
+      "h2": "Could a smaller restoration work?",
+      "body": [
+        "Ask whether an onlay or a large filling would do the job. These keep more of your own tooth. A crown tends to be advised when cracks run through cusps, when most of the tooth is already filling or when a back tooth has had a root canal. If the crack goes deep below the gum or into the root, a crown may not save the tooth."
+      ]
+    },
+    {
+      "h2": "Living with a temporary",
+      "body": [
+        "A temporary crown guards the prepared tooth while the lab works. It is held with weak cement so it can come off later. Avoid sticky or very hard food on that side. When flossing, slide the floss out sideways instead of lifting it, which can pull the temporary loose."
+      ]
+    },
+    {
+      "h2": "After the final crown is on",
+      "body": [
+        "Treat the new crown like a natural tooth with an edge worth guarding. Brush where it meets the gum and floss around it every day. Fluoride toothpaste helps protect the exposed tooth beside the margin.",
+        "Give your bite a few days. If your jaw feels tired, a tooth aches when you chew or floss keeps shredding, let the office know. These can point to a high spot or a rough or open edge, and each is easier to correct early."
+      ]
+    },
+    {
+      "h2": "Cost and coverage",
+      "body": [
+        "Material, lab fees, the need for a core build-up, gum work or root canal treatment all move the total. Plans often cover part of a medically needed crown but may limit how often one tooth can be re-crowned. Send a pre-treatment estimate to your insurer if you want to know in advance."
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Check the foundation",
+      "text": "An exam and X-ray look at decay, cracks, the nerve and the supporting bone."
+    },
+    {
+      "title": "Shape the tooth",
+      "text": "After numbing, damaged areas are removed and the tooth is trimmed. Missing portions are built up."
+    },
+    {
+      "title": "Capture the shape",
+      "text": "A scan or mold records the tooth and bite for a lab or an in-office milling machine."
+    },
+    {
+      "title": "Protect in between",
+      "text": "For lab-made crowns, you wear a temporary for about one to three weeks."
+    },
+    {
+      "title": "Seat the crown",
+      "text": "Fit, contacts and color are checked before the crown is cemented."
+    }
+  ],
+  "questions": [
+    "What makes this tooth need full coverage?",
+    "Is the nerve healthy, or might a root canal be needed?",
+    "Which material would you choose for this tooth and why?",
+    "Where will the edge sit compared with my gum?",
+    "Should I wear a night guard to protect it?"
+  ],
+  "faqs": [
+    {
+      "q": "Will the procedure hurt?",
+      "a": "The tooth and gum are numbed while it is shaped. Afterward, mild gum soreness or temperature sensitivity is common and should ease. Tell the dentist if you can still feel anything sharp, since more anesthetic can be given. Your jaw may also feel tired from staying open."
+    },
+    {
+      "q": "What do I do if a crown comes off?",
+      "a": "Save it and call your dentist. You may be able to seat it briefly with drugstore temporary dental cement if told to. Never use super glue."
+    },
+    {
+      "q": "How long can I expect it to last?",
+      "a": "Crowns often serve many years. Decay at the margin, grinding, gum recession and biting hard objects can shorten that. Regular exams help catch a loose or leaking edge while the tooth underneath can still be saved. A crown that has served a long time may still be replaced if the seal breaks down."
+    },
+    {
+      "q": "Why does my new crown feel high?",
+      "a": "A tiny excess can make the tooth hit first. A quick bite adjustment usually fixes it, so do not wait weeks hoping to adapt."
+    },
+    {
+      "q": "When is crown trouble urgent?",
+      "a": "Throbbing pain, swelling, fever or a bump on the gum can signal infection. Call the same day, and use emergency care if swelling spreads toward the eye or throat."
+    }
+  ],
+  "provider": "Most crowns are done by general dentists. Prosthodontists often manage complex cases, and an endodontist may be involved if the nerve needs treatment first.",
+  "related": [
+    "inlays-onlays",
+    "root-canal-treatment",
+    "dental-bridges"
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "name": "Dental Veneers",
+  "tagline": "Thin shells that change the face of front teeth",
+  "summary": "A veneer is a thin covering bonded to the front of a tooth to change its color, shape or length. Porcelain and composite are the two common materials.",
+  "metaTitle": "Dental Veneers: Porcelain vs. Composite",
+  "metaDescription": "What veneers can and cannot fix, how porcelain and composite differ, what happens to your enamel and how to make them last.",
+  "intro": [
+    "Veneers are used on teeth that are healthy underneath but not pleasing to look at. They can mask stains that bleaching does not move, close small spaces, lengthen worn edges and even out shapes. The goal is to change what shows while keeping as much natural tooth as possible.",
+    "They cover mainly the front and biting edge, not the whole tooth. That sets them apart from crowns, which wrap all sides and are meant for teeth that need structural support. A healthy tooth with a minor flaw may not need either one."
+  ],
+  "facts": [
+    {
+      "value": "2+ visits",
+      "label": "For porcelain veneers"
+    },
+    {
+      "value": "Usually permanent",
+      "label": "Once enamel is reduced"
+    },
+    {
+      "value": "Front teeth",
+      "label": "Where they are mostly used"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Porcelain or composite",
+      "body": [
+        "Porcelain veneers are made to order, usually in a dental lab. They resist stains well and reflect light much like enamel. A broken one is normally replaced.",
+        "Composite veneers are sculpted from resin, often in one visit. They tend to need less trimming and are easier to patch. They also pick up stains and wear sooner."
+      ]
+    },
+    {
+      "h2": "The enamel question",
+      "body": [
+        "To keep veneers from looking bulky, a thin layer of enamel is usually removed. That layer does not return, so the tooth will need a veneer or other covering for life. Some no-prep or minimal-prep designs remove little or nothing, but they only suit certain tooth positions and can look thick on others."
+      ]
+    },
+    {
+      "h2": "Caring for veneers",
+      "body": [
+        "Daily care is much like care for natural teeth. Use a soft brush and a gentle toothpaste, since gritty pastes can dull resin and glaze. Clean between teeth so the gums stay firm and the edges stay hidden.",
+        "Gum recession can later expose the line where veneer ends and tooth begins. Gentle brushing and treating gum disease early help guard against it.",
+        "A custom night guard may be advised if you clench. For contact sports, ask about a mouthguard. At checkups, mention any rough spot, dark line or change in how your front teeth meet."
+      ]
+    },
+    {
+      "h2": "Reasons to pause",
+      "body": [
+        "Veneers are not right for every mouth. These issues should be sorted out or weighed first."
+      ],
+      "list": [
+        "Untreated cavities or gum disease",
+        "Heavy grinding or edge-to-edge biting",
+        "Very little remaining enamel",
+        "Marked crowding that orthodontics would handle better",
+        "A young smile where teeth and gums are still maturing"
+      ]
+    },
+    {
+      "h2": "Counting the long-term cost",
+      "body": [
+        "Fees are per tooth and shift with the material, the lab ceramist, the number of teeth and any preview or gum shaping. Because veneers are replaced over a lifetime, budget for future rounds as well. Plans often treat them as cosmetic."
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Design talk",
+      "text": "You discuss shade, length and shape. Photos, scans or a wax mock-up may be used to preview the look."
+    },
+    {
+      "title": "Preparation",
+      "text": "A small amount of enamel is shaped, with numbing if needed."
+    },
+    {
+      "title": "Impression and temporaries",
+      "text": "The teeth are recorded for the lab, and temporary covers may be placed."
+    },
+    {
+      "title": "Try-in",
+      "text": "The shells are set on without final glue so you can judge color and fit."
+    },
+    {
+      "title": "Bonding",
+      "text": "Teeth and veneers are treated, cemented, light cured and checked against your bite."
+    }
+  ],
+  "questions": [
+    "How much enamel would come off each tooth?",
+    "Can I wear a trial version of the new shape first?",
+    "How many teeth are needed so the color looks even when I smile?",
+    "What changes can still be made at the try-in?",
+    "How do you handle a veneer that chips or debonds?"
+  ],
+  "faqs": [
+    {
+      "q": "Do veneers stain?",
+      "a": "Porcelain resists stains, though the cement line and natural tooth around it can darken. Composite stains more readily. Neither type responds to whitening gel. If you hope for a lighter smile overall, settle on that shade before the veneers are made."
+    },
+    {
+      "q": "Will my teeth be sensitive?",
+      "a": "Some sensitivity to heat and cold is common after enamel is trimmed. It often fades. Persistent or throbbing pain should be checked. A toothpaste for sensitive teeth may help while things calm down."
+    },
+    {
+      "q": "Can I bite into an apple?",
+      "a": "Many people do, but cutting very hard foods into pieces lowers the strain. Avoid biting nails, ice or bottle caps. Front teeth with long new edges may need extra care."
+    },
+    {
+      "q": "Can a veneered tooth still decay?",
+      "a": "Yes. Decay can start where veneer meets tooth. Brush with a nonabrasive fluoride toothpaste, floss daily and keep your exams. Ask your dentist to show you any spot that needs closer cleaning."
+    },
+    {
+      "q": "What if one falls off?",
+      "a": "Save the piece, do not glue it yourself and call the office. Be seen quickly if the tooth underneath hurts or has broken. A veneer that came off whole can sometimes be bonded back."
+    }
+  ],
+  "provider": "General dentists with cosmetic experience and prosthodontists commonly place veneers. A periodontist may help if the gum line needs reshaping.",
+  "related": [
+    "dental-bonding",
+    "smile-makeover",
+    "gum-contouring"
+  ]
+}

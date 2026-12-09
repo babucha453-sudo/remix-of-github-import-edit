@@ -226,8 +226,8 @@ const DentistPage = () => {
   return (
     <PageLayout>
       <SEOHead
-        title={seoContent?.meta_title || `${dentist.name}${dentist.title ? `, ${dentist.title}` : ''} - Dentist${locationDisplay ? ` in ${locationDisplay}` : ''}`}
-        description={seoContent?.meta_description || dentist.bio || `${dentist.name} is a dental professional${locationDisplay ? ` in ${locationDisplay}` : ''}. View the profile and request an appointment on AppointPanda.`}
+        title={`${dentist.name}${dentist.title ? `, ${dentist.title}` : ''} - Dentist${locationDisplay ? ` in ${locationDisplay}` : ''}`}
+        description={dentist.bio || `${dentist.name} is a dental professional${locationDisplay ? ` in ${locationDisplay}` : ''}. View the profile and request an appointment on AppointPanda.`}
         canonical={`/dentist/${dentist.slug}/`}
         keywords={[dentist.name, `dentist ${cityName}`, dentist.title || 'dental specialist']}
         ogType="profile"
@@ -326,21 +326,6 @@ const DentistPage = () => {
                     {dentist.title}
                   </p>
                 )}
-
-                {/* Rating */}
-                <div className="flex items-center gap-4 mb-4">
-                  {(Number(dentist.rating) || 0) > 0 && (
-                    <div className="flex items-center gap-2">
-                      <div className="flex items-center gap-1 text-gold">
-                        <Star className="h-5 w-5 fill-current" />
-                        <span className="font-bold text-lg">{Number(dentist.rating).toFixed(1)}</span>
-                      </div>
-                      <span className="text-muted-foreground">
-                        ({dentist.review_count || 0} reviews)
-                      </span>
-                    </div>
-                  )}
-                </div>
 
                 {/* Quick Info */}
                 <div className="flex flex-wrap gap-4">

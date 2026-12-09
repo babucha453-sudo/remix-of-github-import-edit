@@ -1,0 +1,119 @@
+{
+  "name": "Inlays and Onlays",
+  "tagline": "Custom repairs between a filling and a crown",
+  "summary": "Inlays and onlays are custom-made pieces bonded onto damaged back teeth. They can rebuild a larger area than a filling while keeping more natural tooth than a crown.",
+  "metaTitle": "Inlays and Onlays: How They Compare to Crowns",
+  "metaDescription": "What dental inlays and onlays are, when they make sense instead of a filling or crown, which materials are used and how to care for them.",
+  "intro": [
+    "Some cavities and cracks are awkward. They are too big for a simple filling to hold up well, yet the tooth is not damaged enough to cap the whole thing. This middle ground is where inlays and onlays fit.",
+    "Both are shaped outside the mouth, either in a dental lab or on an in-office milling machine, and then bonded into place as one solid piece."
+  ],
+  "facts": [
+    {
+      "value": "1-2 visits",
+      "label": "Depends on how it is made"
+    },
+    {
+      "value": "Back teeth",
+      "label": "Where they are used most"
+    },
+    {
+      "value": "Bonded",
+      "label": "Fixed in place, not removable"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Telling the two apart",
+      "body": [
+        "A back tooth has raised points called cusps. An inlay sits inside the valley between them. An onlay reaches further and covers one or more cusps. You may hear an onlay called a partial crown.",
+        "A full crown, by comparison, wraps the entire visible tooth and requires more trimming.",
+        "The choice is rarely made from an X-ray alone. A dentist often confirms it after removing the old filling and seeing how thick the remaining walls are. The plan can change at that point, so it helps to talk through the backup option ahead of time."
+      ]
+    },
+    {
+      "h2": "Situations where they may or may not fit",
+      "body": [
+        "A dentist might raise this option when an old large filling is failing, a cusp has cracked or decay has taken a wide area but sound walls remain. If very little healthy tooth is left, a crown is often the safer choice. A crack that runs into the root may mean the tooth cannot be saved this way.",
+        "Heavy grinding or clenching puts extra stress on any restoration. Mention it, because it can affect the material chosen and whether a night guard is advised.",
+        "Gum health and cavity risk count as well. A carefully made piece still depends on a clean, dry surface for bonding. If decay runs deep below the gumline, that can be hard to achieve, and another approach may be suggested."
+      ]
+    },
+    {
+      "h2": "Choosing a material",
+      "body": [
+        "Each option trades off looks, strength and the amount of tooth that must be shaped."
+      ],
+      "list": [
+        "Ceramic or porcelain: tooth-colored and resists staining",
+        "Gold alloy: very durable and gentle on opposing teeth, but easy to see",
+        "Lab-made composite resin: tooth-colored and simpler to repair, though it may wear sooner"
+      ]
+    },
+    {
+      "h2": "Living with the restoration",
+      "body": [
+        "Treat it like a natural tooth. Brush twice a day and clean between teeth daily, paying attention to the edge where the piece meets enamel. New decay can start there. Avoid chewing ice or hard objects.",
+        "Mild sensitivity to cold or pressure can occur for a short time. Return if your bite feels high, floss starts to shred, the piece loosens or pain builds instead of fading. Throbbing pain or swelling needs prompt attention.",
+        "The fee depends on the material, the number of surfaces covered, lab or milling work and your insurance rules. Some plans pay for an onlay differently than a crown, so request a pre-treatment estimate."
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Remove damaged material",
+      "text": "After numbing the tooth, the dentist clears away decay or the old filling and shapes the opening."
+    },
+    {
+      "title": "Record the shape",
+      "text": "A digital scan or an impression captures the prepared tooth and the teeth that bite against it."
+    },
+    {
+      "title": "Cover while you wait",
+      "text": "If a lab is making the piece, you leave with a temporary filling. Avoid sticky foods on that side."
+    },
+    {
+      "title": "Try it in",
+      "text": "The finished piece is checked for fit, color and contact with neighboring teeth."
+    },
+    {
+      "title": "Bond and adjust",
+      "text": "The dentist cements it, tests your bite and polishes the edges."
+    }
+  ],
+  "questions": [
+    "Why do you recommend this over a large filling or a crown for this tooth?",
+    "How much healthy tooth will remain after shaping?",
+    "Which material suits my bite, and what are its downsides?",
+    "Is the piece made here the same day or sent to a lab?",
+    "What happens if it cracks or comes loose later?"
+  ],
+  "faqs": [
+    {
+      "q": "How long does an inlay or onlay last?",
+      "a": "Many last for years, but there is no fixed lifespan. Home care, bite forces, the material and the size of the repair all affect it."
+    },
+    {
+      "q": "Will people be able to see it?",
+      "a": "Ceramic and composite pieces can be matched closely to your tooth. Gold is visible, mainly when you laugh or open wide."
+    },
+    {
+      "q": "My temporary filling fell out. What now?",
+      "a": "Call the office. The exposed tooth can become sensitive or shift slightly, which may affect the fit of the final piece."
+    },
+    {
+      "q": "Is the appointment uncomfortable?",
+      "a": "The tooth is numbed for preparation. You may notice vibration and pressure, and your jaw may tire from staying open."
+    },
+    {
+      "q": "Can a tooth with an onlay still need a crown?",
+      "a": "Yes. If it later cracks or decays further, a crown may be the next step. Keeping more tooth at the start leaves room for that."
+    }
+  ],
+  "provider": "General dentists place most inlays and onlays. A prosthodontist, a specialist in restoring teeth, may handle complex bites or many teeth at once.",
+  "related": [
+    "dental-crowns",
+    "dental-fillings",
+    "night-guards"
+  ]
+}

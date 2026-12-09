@@ -1,0 +1,117 @@
+{
+  "name": "Teeth Whitening",
+  "tagline": "Lightening natural tooth color with peroxide gels",
+  "summary": "Whitening uses peroxide to lighten stained natural teeth, either in a dental office or at home. It does not change the color of crowns, veneers or fillings.",
+  "metaTitle": "Teeth Whitening: Options, Safety and Limits",
+  "metaDescription": "In-office, take-home and store whitening compared. Learn which stains respond, how to handle sensitivity and when to check with a dentist first.",
+  "intro": [
+    "Teeth darken for many reasons: coffee, tea, red wine, tobacco, age, certain medicines or an old injury. Whitening works well for some of these and poorly for others.",
+    "The active ingredient is usually hydrogen peroxide or carbamide peroxide. It passes into the tooth and breaks up colored compounds that surface polishing cannot reach.",
+    "A natural tooth shade is not pure white, and it differs from person to person. Knowing your starting point helps you judge whether the change you want is realistic."
+  ],
+  "facts": [
+    {
+      "value": "3 routes",
+      "label": "Office, take-home trays, store"
+    },
+    {
+      "value": "Temporary",
+      "label": "Color fades over time"
+    },
+    {
+      "value": "Enamel only",
+      "label": "Restorations do not lighten"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Why an exam should come first",
+      "body": [
+        "A dentist checks for cavities, leaking fillings, exposed roots and gum disease. Peroxide on those spots can sting badly. The exam also finds causes that bleach will not fix. A single dark tooth, for instance, may have nerve damage.",
+        "Whitening is commonly postponed during pregnancy or nursing, and dentists usually advise waiting until a young person's adult teeth are in.",
+        "Tell the dentist about past sensitivity, receding gums or any allergy to ingredients in whitening products. Those details help decide the strength of gel and the length of each session, or whether to hold off."
+      ]
+    },
+    {
+      "h2": "Choosing among the options",
+      "body": [
+        "Each route trades speed, strength, supervision and price.",
+        "Mail kits and mall or salon services vary widely. Check what is in the gel and who is supervising. A one-size tray can let gel leak onto the gums and miss parts of the teeth."
+      ],
+      "list": [
+        "In-office: stronger gel, gums protected, fastest visible change",
+        "Dentist take-home: custom trays used over days or weeks",
+        "Store products: strips or gels with lower strength; look for the ADA Seal of Acceptance",
+        "Whitening toothpaste: mainly removes surface stains"
+      ]
+    },
+    {
+      "h2": "Realistic expectations",
+      "body": [
+        "Yellow tones usually respond more than gray or brown ones. Bands from certain antibiotics taken in childhood or from some developmental conditions can be stubborn. Bonding or veneers may be discussed if bleaching falls short.",
+        "If you plan new front-tooth restorations, whiten first and let the shade settle before they are matched. Cost depends on the method, number of sessions and whether custom trays are made.",
+        "Think about where you want to end up. Stop once you reach a shade you like. More rounds will not keep adding brightness without limit, and the gums and nerves of the teeth need a break."
+      ]
+    },
+    {
+      "h2": "Sensitivity and safe use",
+      "body": [
+        "Zings of sensitivity and sore gums are the most common side effects and generally fade after treatment stops. A toothpaste for sensitive teeth, shorter wear or more days between sessions may help.",
+        "Do not exceed the directions. Overuse can irritate tissue and may harm enamel. Skip home remedies built on lemon juice or abrasive powders, including charcoal. Stop and call a dentist for strong pain, blisters or gum changes that do not clear."
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Record your starting shade",
+      "text": "The dentist or you note the current color so progress can be judged fairly."
+    },
+    {
+      "title": "Clean the surfaces",
+      "text": "A cleaning removes deposits so the gel can contact enamel evenly."
+    },
+    {
+      "title": "Apply the gel",
+      "text": "In the office, gums are covered and gel is applied in timed rounds. At home, a small amount goes in each tray or strip."
+    },
+    {
+      "title": "Review and maintain",
+      "text": "You check the result, manage any sensitivity and touch up only as advised."
+    }
+  ],
+  "questions": [
+    "What is likely causing my discoloration?",
+    "Which method suits my teeth and tolerance for sensitivity?",
+    "Do I have fillings or crowns that will stand out afterward?",
+    "How often is a touch-up reasonable?",
+    "Should anything be repaired before I start?"
+  ],
+  "faqs": [
+    {
+      "q": "How long do results last?",
+      "a": "It varies from months to a few years. Tobacco and dark drinks speed fading, while good cleaning habits help the shade hold."
+    },
+    {
+      "q": "Are light or laser treatments necessary?",
+      "a": "The peroxide does most of the work. Added light may not give a clearly better lasting result and can add to sensitivity."
+    },
+    {
+      "q": "Can I whiten with braces on?",
+      "a": "It is usually better to wait. Brackets block the gel and can leave uneven color once removed."
+    },
+    {
+      "q": "Why do my teeth look very white right after?",
+      "a": "Teeth can lose a little water during treatment and look brighter for a short time. The shade often relaxes over the following days."
+    },
+    {
+      "q": "Can a darkened root canal tooth be lightened?",
+      "a": "Sometimes. A dentist can place whitening material inside the tooth, which is different from bleaching the outer surface."
+    }
+  ],
+  "provider": "General dentists and their trained team offer in-office and take-home whitening. Store products are used on your own, ideally after a dental exam.",
+  "related": [
+    "cosmetic-dentistry",
+    "dental-bonding",
+    "dental-veneers"
+  ]
+}

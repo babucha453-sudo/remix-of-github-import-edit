@@ -10,16 +10,16 @@
        ============================================ */
     
     /* Brand Colors - Vibrant Teal */
-    --brand-50: 166 85% 97%;
-    --brand-100: 167 90% 89%;
-    --brand-200: 168 88% 78%;
-    --brand-300: 170 82% 64%;
-    --brand-400: 172 75% 50%;
-    --brand-500: 173 85% 36%;
-    --brand-600: 175 90% 32%;
-    --brand-700: 173 85% 26%;
-    --brand-800: 175 75% 23%;
-    --brand-900: 176 70% 19%;
+    --brand-50: 227 90% 97%;
+    --brand-100: 227 88% 93%;
+    --brand-200: 227 84% 87%;
+    --brand-300: 227 80% 78%;
+    --brand-400: 227 76% 69%;
+    --brand-500: 226 70% 60%;
+    --brand-600: 226 60% 52%;
+    --brand-700: 226 55% 42%;
+    --brand-800: 226 52% 34%;
+    --brand-900: 226 50% 27%;
 
     /* Slate Colors - Deeper, Richer */
     --slate-50: 210 45% 98%;
@@ -35,36 +35,36 @@
     --slate-950: 230 60% 7%;
 
     /* Main background - Clean & Bright */
-    --background: 220 25% 97%;
-    --foreground: 222 55% 11%;
+    --background: 223 20% 94%;
+    --foreground: 230 14% 8%;
 
     --card: 0 0% 100%;
-    --card-foreground: 222 55% 11%;
+    --card-foreground: 230 14% 8%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 222 55% 11%;
+    --popover-foreground: 230 14% 8%;
 
     /* Primary = Vibrant Teal */
-    --primary: 173 85% 36%;
+    --primary: 230 14% 9%;
     --primary-foreground: 0 0% 100%;
 
-    --secondary: 210 45% 96%;
+    --secondary: 220 27% 96%;
     --secondary-foreground: 222 55% 11%;
 
-    --muted: 220 18% 92%;
-    --muted-foreground: 215 25% 35%;
+    --muted: 220 24% 95%;
+    --muted-foreground: 219 15% 40%;
 
-    --accent: 166 85% 97%;
-    --accent-foreground: 173 85% 26%;
+    --accent: 227 88% 93%;
+    --accent-foreground: 226 55% 40%;
 
     --destructive: 0 90% 60%;
     --destructive-foreground: 0 0% 100%;
 
-    --border: 214 35% 88%;
-    --input: 214 35% 91%;
-    --ring: 173 85% 36%;
+    --border: 220 24% 90%;
+    --input: 220 24% 88%;
+    --ring: 226 76% 60%;
 
-    --radius: 1.25rem;
+    --radius: 1.1rem;
     --radius-sm: 0.75rem;
     --radius-lg: 1.5rem;
     --radius-xl: 2rem;
@@ -87,9 +87,9 @@
     --coral-dark: 0 80% 50%;
     
     /* Teal - Fresh & Vibrant */
-    --teal: 173 85% 42%;
-    --teal-light: 166 85% 95%;
-    --teal-dark: 173 85% 30%;
+    --teal: 226 60% 52%;
+    --teal-light: 227 88% 93%;
+    --teal-dark: 226 55% 40%;
     
     /* Purple - Creative & Bold */
     --purple: 263 85% 58%;
@@ -105,8 +105,8 @@
     --blue-custom: 217 95% 62%;
 
     /* Emerald - Success & Growth */
-    --emerald: 160 90% 42%;
-    --emerald-light: 160 90% 95%;
+    --emerald: 226 60% 52%;
+    --emerald-light: 227 88% 93%;
     --emerald-foreground: 0 0% 100%;
     --emerald-dark: 160 85% 32%;
 
@@ -135,7 +135,7 @@
        ============================================ */
     
     /* Dark section */
-    --dark-section: 230 55% 10%;
+    --dark-section: 218 25% 43%;
     --dark-section-foreground: 0 0% 100%;
 
     /* Dashboard background - Subtle gradient feel */

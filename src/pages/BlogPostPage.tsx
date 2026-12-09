@@ -21,6 +21,8 @@ import {
 } from "lucide-react";
 import { format } from "date-fns";
 import { sanitizeHtml } from "@/lib/utils";
+import { usableImage } from "@/dir/images";
+import { isRankingList } from "@/dir/specialty";
 
 type BlogContentBlock = {
   id: string;
@@ -430,6 +432,7 @@ const BlogPostPage = ({ initialPost, initialRelatedPosts }: BlogPostPageProps) =
     <PageLayout>
       <SEOHead
         title={post.seo_title || post.title}
+        noindex={isRankingList(post.title)}
         description={post.seo_description || post.excerpt || `Read "${post.title}" on AppointPanda's dental health blog.`}
         canonical={`/blog/${post.slug}/`}
         ogType="article"
@@ -491,7 +494,7 @@ const BlogPostPage = ({ initialPost, initialRelatedPosts }: BlogPostPageProps) =
                   </div>
                   <div>
                     <p className="font-bold">{post.author_name || "AppointPanda Team"}</p>
-                    <p className="text-sm text-muted-foreground">Dental Health Expert</p>
+                    <p className="text-sm text-muted-foreground">Author</p>
                   </div>
                 </div>
                 {post.published_at && (
@@ -504,7 +507,7 @@ const BlogPostPage = ({ initialPost, initialRelatedPosts }: BlogPostPageProps) =
             </div>
 
             {/* Featured Image Card */}
-            {post.featured_image_url && (
+            {usableImage(post.featured_image_url) && (
               <div className="card-modern overflow-hidden mb-6">
                 <div className="relative aspect-video">
                   <LazyImage
@@ -601,7 +604,7 @@ const BlogPostPage = ({ initialPost, initialRelatedPosts }: BlogPostPageProps) =
                         {post.author_name || 'AppointPanda Editorial Team'}
                       </h4>
                       <p className="text-sm text-slate-600 mb-2">
-                        Dental health content specialist at AppointPanda, dedicated to helping patients make informed decisions about their dental care through comprehensive, accurate information.
+                        General information, not a diagnosis. Ask a dentist about your own teeth.
                       </p>
                       <div className="flex items-center gap-4 text-xs text-slate-500">
                         {post.published_at && (

@@ -1,0 +1,124 @@
+{
+  "name": "Dental Checkup",
+  "tagline": "A routine look for problems while they are still small",
+  "summary": "A checkup reviews your teeth, gums, bite and the soft tissues of your mouth. It is often paired with a cleaning and, when needed, X-rays.",
+  "metaTitle": "Dental Checkup: What Happens During an Exam",
+  "metaDescription": "Find out what a dentist looks for at a checkup, how often to go, what to bring and how to prepare yourself or your child for the visit.",
+  "intro": [
+    "Many mouth problems start without pain. A small cavity, early gum disease or an unusual patch under the tongue can be easy to miss at home. A checkup is the chance to catch these things early.",
+    "It is also a good time to talk. Dry mouth, jaw soreness, snoring, changes in medicine and worries about how your teeth look are all fair topics."
+  ],
+  "facts": [
+    {
+      "value": "Often yearly+",
+      "label": "Interval based on your risk"
+    },
+    {
+      "value": "By age 1",
+      "label": "Advised first child visit"
+    },
+    {
+      "value": "30 to 60 min",
+      "label": "Common length with cleaning"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "What gets examined",
+      "body": [
+        "A full exam goes beyond counting cavities."
+      ],
+      "list": [
+        "Each tooth for decay, cracks and wear",
+        "Old fillings and crowns for gaps or breaks",
+        "Gum pockets, bleeding and recession",
+        "Tongue, cheeks, palate, lips and neck for signs of oral cancer",
+        "Jaw joints and the way your teeth meet",
+        "Dentures, retainers or guards you wear"
+      ]
+    },
+    {
+      "h2": "How often is enough",
+      "body": [
+        "Twice a year is a familiar habit, but it is not a rule for everyone. A person with healthy gums and no recent decay may be able to go less often. Someone with diabetes, dry mouth, gum disease, a tobacco habit or frequent cavities may need visits every three or four months. Ask your dentist to set an interval and explain the reason."
+      ]
+    },
+    {
+      "h2": "Making sense of the findings",
+      "body": [
+        "You may hear terms that sound alarming. A \"watch\" area is usually an early spot that does not need drilling yet. Bleeding points suggest gum inflammation. Numbers called out in twos and threes are often gum pocket depths.",
+        "Ask the dentist to sort findings into three groups: treat now, treat soon and monitor. Request the reason for each, and ask to see it on a photo or X-ray. For costly work, it is fair to take the written plan home, check coverage and get another opinion before booking."
+      ]
+    },
+    {
+      "h2": "Getting ready",
+      "body": [
+        "A few minutes of preparation makes the visit more useful. Bring a list of medicines and supplements, your insurance card and the names of recent dentists so records can be sent. Write down symptoms, including when they started. Tell the office about pregnancy, new diagnoses, allergies or joint and heart surgery.",
+        "If visits make you nervous, say so when you book. A morning slot, a signal for pausing, headphones or sedation options can help."
+      ]
+    },
+    {
+      "h2": "Checkups for children and older adults",
+      "body": [
+        "A child's early visits are short and friendly. The dentist looks at growth and teaches parents about brushing, bottles, snacks and fluoride. For older adults, the focus often shifts to root decay, dry mouth from medicines, gum health and the fit of replacement teeth. People with no natural teeth still need exams."
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Health update",
+      "text": "You review medical changes, medicines and any concerns. Blood pressure may be taken."
+    },
+    {
+      "title": "X-rays if due",
+      "text": "Images are taken only when they are likely to add information for your care."
+    },
+    {
+      "title": "Cleaning",
+      "text": "A hygienist often removes plaque and tartar and polishes the teeth."
+    },
+    {
+      "title": "Exam",
+      "text": "The dentist inspects teeth, gums, bite and soft tissues."
+    },
+    {
+      "title": "Plan",
+      "text": "You hear what was found, what can wait and what should be treated soon."
+    }
+  ],
+  "questions": [
+    "What is my current risk for cavities and gum disease?",
+    "Is there a spot you are watching, and what would change your approach?",
+    "How many months should pass before my next visit?",
+    "Could any of my medicines be affecting my mouth?",
+    "Which one change in my home routine would matter most?"
+  ],
+  "faqs": [
+    {
+      "q": "Do I need a checkup if nothing hurts?",
+      "a": "Yes. Pain often appears late, after decay or infection has advanced. Early findings are usually simpler to treat. A short visit can also confirm that your home care is working, which is useful to know even when the news is all good."
+    },
+    {
+      "q": "Is a checkup the same as a cleaning?",
+      "a": "No. A cleaning removes deposits. A checkup is the diagnosis side of the visit. They are often booked together, but either can happen alone."
+    },
+    {
+      "q": "What if I have not been in many years?",
+      "a": "Just book and be honest about the gap. The first visit may focus on gathering information and sorting problems by urgency. Bad news is not certain. If much treatment is needed, ask for it to be spread into stages you can manage."
+    },
+    {
+      "q": "Can I go without insurance?",
+      "a": "Yes. Ask about self-pay fees, in-house membership plans, dental school clinics or community health centers. The price varies with the type of exam and the images taken."
+    },
+    {
+      "q": "What should not wait for my next checkup?",
+      "a": "Toothache, swelling, a broken tooth or bleeding that continues should be seen soon. A mouth sore or lump lasting more than two weeks also needs an exam."
+    }
+  ],
+  "provider": "A general dentist performs the exam, and a registered dental hygienist usually does the cleaning. Pediatric dentists focus on checkups for infants through teens.",
+  "related": [
+    "teeth-cleaning",
+    "dental-x-rays",
+    "general-dentistry"
+  ]
+}

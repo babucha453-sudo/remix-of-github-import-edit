@@ -1,0 +1,130 @@
+{
+  "name": "Emergency Dental Care",
+  "tagline": "What to do when a tooth problem cannot wait",
+  "summary": "Knocked-out teeth, spreading swelling and uncontrolled bleeding need help right away. Call 911 or go to an emergency room if breathing or swallowing is affected.",
+  "metaTitle": "Dental Emergency: First Aid and When to Go",
+  "metaDescription": "First aid for knocked-out or broken teeth, toothache and swelling, plus how to tell whether to call a dentist or go to the emergency room.",
+  "intro": [
+    "A dental emergency can come from a fall, a ball to the face or an infection that has been building quietly. Quick, calm steps can sometimes save a tooth and can protect your health.",
+    "Start by deciding where to go. A dentist treats teeth and gums. A hospital emergency room handles threats to your airway, serious injury and bleeding that will not stop."
+  ],
+  "facts": [
+    {
+      "value": "911",
+      "label": "If breathing is affected"
+    },
+    {
+      "value": "Within 1 hour",
+      "label": "For a knocked-out adult tooth"
+    },
+    {
+      "value": "Same day",
+      "label": "For swelling or severe pain"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Go to the emergency room now",
+      "body": [
+        "Do not wait for a dental office to open if any of these apply."
+      ],
+      "list": [
+        "Swelling in the face, mouth or neck that makes breathing or swallowing hard",
+        "Swelling spreading toward an eye or under the jaw, especially with fever",
+        "Bleeding that continues after 15 to 20 minutes of firm pressure",
+        "A possible broken or dislocated jaw",
+        "A head injury, fainting, confusion or vomiting after a blow"
+      ]
+    },
+    {
+      "h2": "Saving a knocked-out permanent tooth",
+      "body": [
+        "Pick it up by the chewing end, not the root. If dirty, rinse it briefly with milk or clean water without scrubbing. If you can, ease it back into the socket the right way round and bite on clean cloth to hold it.",
+        "If it will not go back, keep it moist in cold milk or a tooth preservation kit. Get to a dentist immediately. Do not push a knocked-out baby tooth back in, because that can harm the adult tooth forming below. Still call a dentist."
+      ]
+    },
+    {
+      "h2": "Other problems and first steps",
+      "body": [
+        "These measures buy time. They do not replace treatment."
+      ],
+      "list": [
+        "Broken tooth: rinse with warm water, save pieces and apply a cold pack to the cheek",
+        "Toothache: rinse, floss gently for trapped food and use over-the-counter pain relief as labeled",
+        "Lost crown or filling: keep the crown and cover the spot with temporary dental material",
+        "Cut lip or tongue: press with clean gauze",
+        "Never hold aspirin against the gum, since it can burn the tissue"
+      ]
+    },
+    {
+      "h2": "Lowering the odds of a repeat",
+      "body": [
+        "Many urgent visits start as small problems. A cavity or cracked filling is easier to deal with before it hurts at midnight. Keep regular exams and act on treatment you have been advised to finish.",
+        "Wear a mouthguard for contact sports and activities with falls or flying objects. Do not open packages or crack nuts with your teeth. It also helps to keep a small kit at home with clean gauze, a lidded container and your dentist's after-hours number."
+      ]
+    },
+    {
+      "h2": "Finding care and handling cost",
+      "body": [
+        "Call your own dentist first, even after hours, as many offices leave instructions. If you have none, look for urgent dental clinics, dental schools or community health centers. Emergency rooms can control infection and pain but often cannot repair a tooth, so a dental follow-up is still required. Charges depend on the time of day, images, and the treatment needed."
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Phone ahead",
+      "text": "Describe what happened, when it happened and any swelling, fever or health conditions."
+    },
+    {
+      "title": "Triage",
+      "text": "The team checks for dangers to your airway, head and general health."
+    },
+    {
+      "title": "Exam and images",
+      "text": "The injured or painful area is examined, usually with X-rays."
+    },
+    {
+      "title": "Stabilize",
+      "text": "Care may include numbing, splinting, draining an abscess, a temporary filling or removal of a tooth."
+    },
+    {
+      "title": "Follow-up",
+      "text": "A return visit completes the repair and checks healing."
+    }
+  ],
+  "questions": [
+    "Is this a temporary fix, and when must the permanent treatment be done?",
+    "Can this tooth be saved, and what would that involve?",
+    "Do I actually need antibiotics for this?",
+    "What pain medicine is safe with my other prescriptions?",
+    "Which changes tonight would mean I should go to a hospital?"
+  ],
+  "faqs": [
+    {
+      "q": "Will antibiotics fix a tooth abscess?",
+      "a": "They may help control spreading infection, but the source usually remains. Root canal treatment, drainage or extraction is often needed. Take the full course exactly as prescribed if you are given one, and report rashes or stomach trouble."
+    },
+    {
+      "q": "The pain stopped. Am I fine?",
+      "a": "Not necessarily. A dying nerve can go quiet while infection continues. Keep the appointment. The same applies if swelling goes down after a gum boil drains on its own."
+    },
+    {
+      "q": "Is a chipped tooth an emergency?",
+      "a": "A tiny chip with no pain can wait a few days. A large break, visible pink or red tissue, looseness or strong sensitivity calls for same-day care."
+    },
+    {
+      "q": "What if my tooth was pushed in or moved?",
+      "a": "This needs a dentist right away. Do not force it, and avoid chewing on it. Early repositioning and splinting give the tooth a better chance of healing."
+    },
+    {
+      "q": "Could I need a tetanus shot?",
+      "a": "Possibly, after a dirty wound or a soiled tooth. Ask a doctor, and bring your vaccine history if you have it."
+    }
+  ],
+  "provider": "General dentists handle most urgent dental problems. Endodontists, oral surgeons or pediatric dentists may be called in, and hospital teams treat airway and facial trauma.",
+  "related": [
+    "tooth-extraction",
+    "root-canal-treatment",
+    "sports-mouthguards"
+  ]
+}

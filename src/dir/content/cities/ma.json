@@ -1,0 +1,254 @@
+{
+  "arlington": {
+    "county": "Middlesex County",
+    "intro": "Strung along Massachusetts Avenue between Cambridge and Lexington, Arlington reads as a chain of neighborhood centers more than a single downtown. Many households split their week between home and jobs toward Boston, so it is worth deciding early whether you want a dentist near Arlington Center, up in the Heights, or closer to the Alewife end.",
+    "areas": ["East Arlington", "Arlington Center", "Arlington Heights"],
+    "around": "MBTA buses run along Massachusetts Avenue toward Harvard, with other routes reaching Alewife on the Red Line. Route 2 skirts the southern side, and the Minuteman Bikeway crosses town."
+  },
+  "attleboro": {
+    "county": "Bristol County",
+    "intro": "Pressed against the Rhode Island line, this former jewelry-making city looks toward Providence nearly as much as toward Boston. Residents often work across the border or up the rail corridor, which makes it sensible to check that any dental plan you carry is accepted on whichever side of the line you end up booking.",
+    "areas": ["South Attleboro", "Hebronville", "Dodgeville", "Briggs Corner"],
+    "around": "Interstate 95, Route 1 and Route 123 handle most local trips, with I-295 close by. The Providence/Stoughton commuter rail line stops in the city, and GATRA runs local buses."
+  },
+  "barnstable": {
+    "county": "Barnstable County",
+    "intro": "Seven villages share one town government here in the middle of Cape Cod, stretching from the bay side to Nantucket Sound. Hyannis is the commercial hub, while places like Cotuit or West Barnstable are far quieter. Summer traffic can change a short drive considerably, so patients may prefer off-season or early-day appointments for routine visits.",
+    "areas": ["Hyannis", "Centerville", "Osterville", "Cotuit", "Marstons Mills", "Barnstable Village"],
+    "around": "Route 6, Route 28 and Route 132 are the main roads. Cape Cod Regional Transit Authority buses connect the villages and neighboring towns through the Hyannis Transportation Center."
+  },
+  "beverly": {
+    "county": "Essex County",
+    "intro": "Just over the bridge from Salem, Beverly runs from a busy downtown on Cabot Street out to the wooded shoreline of Beverly Farms and Prides Crossing. Students from Endicott College and long-settled families live side by side. Where you sit along that east-west stretch will shape which dental office feels like an easy trip.",
+    "areas": ["Beverly Farms", "Prides Crossing", "North Beverly", "Ryal Side", "Montserrat"],
+    "around": "Route 128, Route 1A and Route 62 cross the city. Several commuter rail stations on the Newburyport and Rockport branches serve Beverly, which makes some appointments reachable by train."
+  },
+  "billerica": {
+    "county": "Middlesex County",
+    "intro": "Spread between Lowell and Burlington, Billerica is a large suburban town of separate pockets, many of them reached only by car. Families juggling school pickups and Route 3 commutes may find it easier to pick a practice on their own side of town than to cross it during the late-afternoon rush.",
+    "areas": ["Billerica Center", "North Billerica", "Pinehurst", "Nutting Lake"],
+    "around": "Route 3, Route 3A and Route 129 carry most traffic. The Lowell commuter rail line stops at North Billerica, and Lowell Regional Transit Authority buses serve parts of town."
+  },
+  "boston": {
+    "county": "Suffolk County",
+    "intro": "A patchwork of very distinct neighborhoods, the state capital can make two addresses a few miles apart feel like separate towns. Students, hospital staff, office workers and multigenerational families all keep different schedules. Starting your search by neighborhood and subway line, instead of citywide, usually narrows a long list of dental offices to a practical one.",
+    "areas": ["Back Bay", "Dorchester", "Jamaica Plain", "South Boston", "Roxbury", "Charlestown"],
+    "around": "The MBTA's Red, Orange, Blue and Green Lines, plus buses and commuter rail, reach most neighborhoods. Drivers use I-93 and the Massachusetts Turnpike, though parking can be tight."
+  },
+  "brockton": {
+    "county": "Plymouth County",
+    "intro": "South of Boston along the Route 24 corridor, Brockton is a working city with a proud boxing history and many households where several languages are spoken. When comparing dental offices, it can help to ask which languages the front desk and clinical staff speak, particularly for children or older relatives.",
+    "areas": ["Campello", "Montello", "Downtown Brockton"],
+    "around": "Commuter rail stops at Montello, Brockton and Campello. Routes 24, 27, 28 and 123 are the main roads, and Brockton Area Transit buses cover the city."
+  },
+  "brookline": {
+    "county": "Norfolk County",
+    "intro": "Nearly wrapped by Boston yet run as its own town, Brookline mixes brick apartment blocks near Coolidge Corner with leafy single-family streets farther south. Graduate students and medical workers rent alongside longtime homeowners. Walking to an appointment is realistic in the northern half, while the southern reaches lean more on cars.",
+    "areas": ["Coolidge Corner", "Brookline Village", "Washington Square", "Chestnut Hill"],
+    "around": "The Green Line's C and D branches run through town, and the B branch passes close to the northern edge. Route 9 is the main east-west road; street parking is limited."
+  },
+  "cambridge": {
+    "county": "Middlesex County",
+    "intro": "Home to Harvard and MIT, this city across the Charles has a large share of people who arrive for a degree or a research post and need to set up care from scratch. If that is you, gather records from your previous dentist and look near whichever square anchors your daily routine.",
+    "areas": ["Harvard Square", "Central Square", "Kendall Square", "Porter Square", "East Cambridge", "North Cambridge"],
+    "around": "The Red Line links Alewife, Porter, Harvard, Central and Kendall. The Green Line serves Lechmere, commuter rail stops at Porter, and many residents simply walk or cycle."
+  },
+  "chelmsford": {
+    "county": "Middlesex County",
+    "intro": "Bordering Lowell to the south and west, Chelmsford keeps a traditional town common at its center with newer commercial strips toward the highways. It is largely a driving town of single-family neighborhoods. Parents often weigh how close an office is to schools, since pediatric visits tend to be squeezed around the school day.",
+    "areas": ["Chelmsford Center", "North Chelmsford", "South Chelmsford", "East Chelmsford"],
+    "around": "I-495 and Route 3 meet here, with Routes 4, 110 and 129 serving local trips. Lowell Regional Transit Authority buses run to parts of town."
+  },
+  "chelsea": {
+    "county": "Suffolk County",
+    "intro": "Tiny in area and densely built, Chelsea sits just over the Tobin Bridge from Charlestown and next to East Boston. A strong Latino community shapes its commercial streets. Because almost everything is close together, the deciding factors for a dentist are more likely to be language, hours and insurance than distance.",
+    "areas": ["Chelsea Square", "Admirals Hill", "Prattville"],
+    "around": "The Silver Line SL3 runs to the airport and South Station, commuter rail stops in Chelsea, and MBTA buses cross the city. Route 1 passes overhead."
+  },
+  "chicopee": {
+    "county": "Hampden County",
+    "intro": "Two rivers, the Connecticut and the Chicopee, helped carve this city into several village-like sections just north of Springfield. Westover Air Reserve Base occupies a good stretch of the northeast side. Military households and others with specific dental coverage should confirm network participation before the first booking.",
+    "areas": ["Chicopee Center", "Chicopee Falls", "Willimansett", "Aldenville", "Fairview"],
+    "around": "The Massachusetts Turnpike, I-91 and I-391 all touch the city. PVTA buses link Chicopee with Springfield and Holyoke for patients who do not drive."
+  },
+  "everett": {
+    "county": "Middlesex County",
+    "intro": "Just north of Boston across the Mystic River, Everett packs triple-deckers and busy squares into a small footprint, with many families who have arrived from abroad. Without a subway station of its own, getting around often means a bus transfer, so an office on a direct route from home is a real advantage.",
+    "areas": ["Everett Square", "Glendale Square", "Woodlawn"],
+    "around": "MBTA buses connect to the Orange Line at Wellington, Malden Center and Sullivan Square. Route 16, Route 99 and nearby Route 1 serve drivers."
+  },
+  "fall-river": {
+    "county": "Bristol County",
+    "intro": "Granite mills climb the hills above Mount Hope Bay in this South Coast city, where Portuguese heritage remains easy to see and hear. Steep streets and distinct ends of town matter for anyone with limited mobility, who may want to ask about step-free entry and parking before choosing a dental office.",
+    "areas": ["The Highlands", "Flint", "North End", "South End"],
+    "around": "I-195, Route 24 and Route 79 provide the main access. SRTA buses cover the city, and South Coast Rail trains run toward Boston."
+  },
+  "fitchburg": {
+    "county": "Worcester County",
+    "intro": "Built along a branch of the Nashua River in north-central Massachusetts, Fitchburg is a hilly former paper-mill city with a state university near its center. Students looking for short-notice care and families in outlying sections have different priorities, from walkable downtown access to easy parking off Route 2.",
+    "areas": ["West Fitchburg", "South Fitchburg", "Cleghorn"],
+    "around": "Route 2, Route 12 and Route 31 are the main roads. The Fitchburg commuter rail line ends at Wachusett station, and MART runs local buses."
+  },
+  "framingham": {
+    "county": "Middlesex County",
+    "intro": "MetroWest's busy crossroads splits roughly between a northern side of residential villages and a denser, diverse south around downtown. Route 9 divides daily life more than newcomers expect. Choosing a dentist on your side of it can save time, especially if you rely on Portuguese- or Spanish-speaking staff concentrated near particular neighborhoods.",
+    "areas": ["Saxonville", "Nobscot", "South Framingham", "Downtown Framingham"],
+    "around": "The Massachusetts Turnpike, Route 9, Route 30 and Route 126 cross the city. Framingham/Worcester commuter rail stops downtown, and MWRTA buses run locally."
+  },
+  "haverhill": {
+    "county": "Essex County",
+    "intro": "The Merrimack River separates downtown Haverhill from Bradford, and the New Hampshire border runs along the north. Its footprint ranges from renovated shoe factories turned apartments to near-rural lanes toward the edges. Patients who live across a bridge from an office should allow for crossing time around the commute.",
+    "areas": ["Bradford", "Ward Hill", "Riverside", "Rocks Village"],
+    "around": "I-495 runs through the city, with Routes 97 and 125. Commuter rail serves Haverhill and Bradford, the Amtrak Downeaster stops downtown, and MeVa operates buses."
+  },
+  "holyoke": {
+    "county": "Hampden County",
+    "intro": "Canals laid out for paper mills still define the lower part of Holyoke, which has a large Puerto Rican community and a gridded center quite unlike the wooded streets higher up. Bilingual service is a reasonable thing to ask about when booking, as is how far the office is from a bus stop.",
+    "areas": ["The Flats", "South Holyoke", "Highlands", "Elmwood", "Churchill"],
+    "around": "I-91, Route 5 and Route 202 are the main roads, with the Turnpike nearby. PVTA buses serve the city, and Amtrak trains stop downtown."
+  },
+  "lawrence": {
+    "county": "Essex County",
+    "intro": "Immigrant waves have shaped this compact mill city on the Merrimack for generations, and today Spanish is heard throughout. Neighborhoods rise on both banks of the river within a short distance of one another. Many residents can reach care without a long drive, leaving language and appointment times as the bigger questions.",
+    "areas": ["Prospect Hill", "Tower Hill", "Mount Vernon", "South Lawrence", "Arlington District"],
+    "around": "I-495 and Routes 28 and 114 pass through. MeVa buses and the Haverhill commuter rail line meet at the McGovern Transportation Center."
+  },
+  "leominster": {
+    "county": "Worcester County",
+    "intro": "Fitchburg's neighbor to the south made its name in plastics manufacturing and as the birthplace of Johnny Appleseed. Today it combines an older downtown with highway shopping areas and wooded residential edges. Most people drive, so on-site parking and evening availability often count for more than a central address.",
+    "areas": ["North Leominster", "French Hill", "Downtown Leominster"],
+    "around": "Route 2 and I-190 intersect here, with Routes 12 and 13 for local travel. Fitchburg Line trains stop at North Leominster, and MART runs buses."
+  },
+  "lowell": {
+    "county": "Middlesex County",
+    "intro": "Where the Concord River joins the Merrimack, Lowell grew up around textile mills and now has a UMass campus and one of the country's well-known Cambodian communities. Its neighborhoods sit on both sides of the water, and bridge traffic is worth factoring in when you pick a dental office across town from home.",
+    "areas": ["The Acre", "Belvidere", "Centralville", "Pawtucketville", "Highlands", "Back Central"],
+    "around": "The Lowell Connector, Route 3 and I-495 bring drivers in. Commuter rail ends at the Gallagher Transportation Center, where LRTA bus routes connect to neighborhoods."
+  },
+  "lynn": {
+    "county": "Essex County",
+    "intro": "Oceanfront on one side and the sprawling Lynn Woods Reservation on the other, this North Shore city has a diverse, family-heavy population and a long manufacturing past. Households without a car should map bus routes before booking, because an office that looks close can still require a transfer.",
+    "areas": ["West Lynn", "East Lynn", "Wyoma", "Diamond District", "Downtown Lynn"],
+    "around": "MBTA buses link Lynn with Wonderland on the Blue Line and with neighboring North Shore towns. Drivers rely on the Lynnway, Route 1A, Route 107 and Route 129."
+  },
+  "malden": {
+    "county": "Middlesex County",
+    "intro": "Two Orange Line stops put Malden within an easy ride of downtown Boston, and apartment living has grown around them while hillier side streets stay residential. Plenty of residents work in the city all day. A dentist near the station can suit them, whereas families may favor somewhere with parking near home.",
+    "areas": ["Maplewood", "Edgeworth", "Linden", "West End", "Forestdale"],
+    "around": "Oak Grove and Malden Center serve the Orange Line, and Haverhill commuter trains also stop at Malden Center. Many MBTA bus routes fan out from there."
+  },
+  "marlborough": {
+    "county": "Middlesex County",
+    "intro": "Office parks along I-495 draw a large daytime workforce into this MetroWest city, which also keeps an older downtown with a substantial Brazilian presence. People who work here but live elsewhere sometimes book near the job for lunchtime cleanings, while residents may prefer after-hours slots closer to Main Street.",
+    "areas": ["French Hill", "Downtown Marlborough", "East Marlborough"],
+    "around": "I-495, I-290 and Route 20 are the key roads, along with Route 85. MWRTA buses cover local routes; commuter rail is reached in neighboring Southborough."
+  },
+  "medford": {
+    "county": "Middlesex County",
+    "intro": "The Mystic River winds through Medford, which stretches from the Tufts hillside to the edge of the Middlesex Fells. Students, young renters and long-rooted families all live here. Because the river and I-93 cut across the street grid, the nearest office on a map is not always the quickest to reach.",
+    "areas": ["Medford Square", "West Medford", "South Medford", "Wellington", "Lawrence Estates"],
+    "around": "The Orange Line stops at Wellington and the Green Line at Medford/Tufts. West Medford has commuter rail, and I-93, Route 16 and Route 60 serve drivers."
+  },
+  "methuen": {
+    "county": "Essex County",
+    "intro": "Curving around the north and west of Lawrence up to the New Hampshire line, Methuen is mostly residential, with retail concentrated near the highway loop. Car travel is the norm. Anyone whose employer is based over the border may want to verify that their insurance works with a Massachusetts dental office.",
+    "areas": ["Methuen Square", "Pleasant Valley", "Marsh Corner"],
+    "around": "I-93, I-495 and Route 213 give quick access, while Routes 28, 110 and 113 carry local traffic. MeVa buses connect with Lawrence."
+  },
+  "natick": {
+    "county": "Middlesex County",
+    "intro": "Lake Cochituate and a lively town center give Natick a different feel from the mall-lined stretch of Route 9 on its northern side. Many households commute east to Boston. Early or evening appointments near one of the train stations can spare parents from losing half a workday to a checkup.",
+    "areas": ["Natick Center", "South Natick", "West Natick", "Wethersfield"],
+    "around": "Framingham/Worcester commuter rail stops at Natick Center and West Natick. Route 9, Route 27, Route 135 and the Turnpike are the main roads."
+  },
+  "new-bedford": {
+    "county": "Bristol County",
+    "intro": "A working fishing port with a whaling past, New Bedford runs long and narrow beside the Acushnet River. Portuguese and Cape Verdean roots run deep, joined by newer arrivals from Latin America. The north-south distance is real, so start with dental offices in your own end before looking farther.",
+    "areas": ["North End", "South End", "West End", "Downtown", "Acushnet Heights"],
+    "around": "I-195, Route 140 and Route 18 are the main approaches. SRTA buses serve the neighborhoods, and South Coast Rail trains run toward Boston."
+  },
+  "newton": {
+    "county": "Middlesex County",
+    "intro": "Thirteen villages, each with its own small center, make up this suburb on Boston's western edge. Residents tend to be loyal to their village shops and services, and school-age families are common. Searching by village, not just by city name, will show which dental practices are a short walk or drive away.",
+    "areas": ["Newton Centre", "Newtonville", "West Newton", "Auburndale", "Newton Highlands", "Waban"],
+    "around": "The Green Line D branch serves the southern villages, commuter rail stops at Newtonville, West Newton and Auburndale, and the Turnpike, Route 9 and Route 128 carry drivers."
+  },
+  "peabody": {
+    "county": "Essex County",
+    "intro": "Once known for leather tanneries, Peabody now spreads from a modest downtown next to Salem out to the highway-side neighborhoods of West Peabody. The two halves can feel quite separate. Residents choosing a dentist often do best by thinking about which side of Route 128 or I-95 their errands already take them.",
+    "areas": ["Downtown Peabody", "West Peabody", "South Peabody"],
+    "around": "I-95, Route 128, Route 1 and Route 114 make driving straightforward. MBTA buses connect parts of the city with Salem."
+  },
+  "pittsfield": {
+    "county": "Berkshire County",
+    "intro": "As the main city of the Berkshires, far to the west near the New York line, Pittsfield draws patients from smaller hill towns around it. Winter roads can turn a rural trip into a longer one, which is a good reason to ask about rescheduling policies and to book routine visits in milder months.",
+    "areas": ["Morningside", "West Side", "Coltsville"],
+    "around": "Routes 7, 8, 9 and 20 converge here. Berkshire Regional Transit Authority buses serve the city and nearby towns from the intermodal center downtown."
+  },
+  "plymouth": {
+    "county": "Plymouth County",
+    "intro": "The Pilgrim landing site is only a small corner of a town that covers a very large area of coast, pine forest and cranberry bogs. Manomet or Cedarville can be a considerable drive from downtown. Retirees and young families alike should check actual travel time before settling on a dental office.",
+    "areas": ["North Plymouth", "Manomet", "Cedarville", "West Plymouth", "Chiltonville", "The Pinehills"],
+    "around": "Route 3 runs the length of town, with Route 3A and Route 44 for local access. GATRA buses serve some areas, and commuter rail is available in neighboring Kingston."
+  },
+  "quincy": {
+    "county": "Norfolk County",
+    "intro": "Presidential birthplaces, granite quarry history and a long shoreline belong to this city bordering Boston to the south. A sizable Asian community has helped reshape North Quincy and Wollaston. Peninsula neighborhoods such as Houghs Neck have limited ways in and out, so closeness to your own section matters when booking.",
+    "areas": ["North Quincy", "Wollaston", "Squantum", "Houghs Neck", "West Quincy", "Germantown"],
+    "around": "The Red Line stops at North Quincy, Wollaston, Quincy Center and Quincy Adams, with commuter rail at Quincy Center. I-93 and Route 3A carry drivers."
+  },
+  "revere": {
+    "county": "Suffolk County",
+    "intro": "Better known for its public beach than its side streets, Revere is a seaside city next to East Boston where new apartment towers face the water and older homes climb inland. Airport and hospitality workers often keep irregular shifts, making flexible dental office hours a practical thing to look for.",
+    "areas": ["Beachmont", "Point of Pines", "West Revere", "Oak Island"],
+    "around": "The Blue Line serves Beachmont, Revere Beach and Wonderland. Route 1A, Route 1, Route 16 and Route 60 handle car traffic, supplemented by MBTA buses."
+  },
+  "salem": {
+    "county": "Essex County",
+    "intro": "Witch-trial history brings enormous October crowds to this harbor city, and locals learn to plan errands around them. The rest of the year it is a manageable place of historic streets and a state university. Try not to schedule a dental visit downtown on a Halloween-season weekend if you can avoid it.",
+    "areas": ["North Salem", "South Salem", "Salem Willows", "The Point", "McIntire District"],
+    "around": "Newburyport/Rockport commuter rail stops downtown, MBTA buses connect nearby towns, and Routes 1A, 107 and 114 are the main roads. A seasonal ferry runs to Boston."
+  },
+  "somerville": {
+    "county": "Middlesex County",
+    "intro": "Squares are how people navigate this tightly packed city beside Cambridge: tell someone Davis, Union or Teele and they know roughly where you are. Renters move often and many are young professionals. If you have just changed apartments, look for a dentist along your new transit line instead of keeping a cross-town routine.",
+    "areas": ["Davis Square", "Union Square", "Teele Square", "Winter Hill", "Assembly Square", "East Somerville"],
+    "around": "The Red Line stops at Davis, the Orange Line at Assembly, and Green Line branches reach Union Square and the Medford corridor. Parking permits make driving trickier."
+  },
+  "springfield": {
+    "county": "Hampden County",
+    "intro": "Western Massachusetts looks to Springfield, the birthplace of basketball, for much of its work and services. Neighborhoods range from the Victorian streets around Forest Park to the semi-detached village of Indian Orchard on the far eastern side. With that spread, narrowing a dentist search by neighborhood is more useful than by city alone.",
+    "areas": ["Forest Park", "Indian Orchard", "Sixteen Acres", "McKnight", "East Forest Park", "North End"],
+    "around": "I-91 and I-291 are the main highways. PVTA buses cover the city, and Union Station connects Amtrak and Hartford Line trains."
+  },
+  "taunton": {
+    "county": "Bristol County",
+    "intro": "Midway between Boston's southern suburbs and the South Coast, Taunton centers on a traditional town green surrounded by neighborhoods that thin into semi-rural land. Many residents drive out for work each morning. Saturday or late-day dental appointments may be worth asking about if your commute runs long.",
+    "areas": ["East Taunton", "Whittenton", "Weir Village"],
+    "around": "Route 24, I-495, Route 140 and Route 44 meet around the city. GATRA buses serve local streets, and South Coast Rail stops in East Taunton."
+  },
+  "waltham": {
+    "county": "Middlesex County",
+    "intro": "Watch factories along the Charles gave way to restaurants on Moody Street, two universities and tech offices beside Route 128. That mix produces a daytime population quite different from the evening one. Employees often look for care near the office parks, while residents may prefer something close to the downtown side.",
+    "areas": ["South Side", "Warrendale", "Piety Corner", "Cedarwood"],
+    "around": "Fitchburg Line trains stop at Waltham and Brandeis/Roberts. MBTA buses run toward Newton and Cambridge, and I-95/Route 128 and Route 20 serve drivers."
+  },
+  "weymouth": {
+    "county": "Norfolk County",
+    "intro": "Long from north to south, this South Shore community is really a set of villages, from the waterfront of North Weymouth down to the former naval air station area in the south. Crossing town takes longer than expected at rush hour, so match your dentist to the part of Weymouth you live in.",
+    "areas": ["North Weymouth", "East Weymouth", "South Weymouth", "Weymouth Landing"],
+    "around": "Route 3, Route 3A, Route 18 and Route 53 are the main roads. Commuter rail serves South Weymouth, East Weymouth and Weymouth Landing, and MBTA buses reach Quincy."
+  },
+  "woburn": {
+    "county": "Middlesex County",
+    "intro": "The junction of I-93 and Route 128 makes Woburn a place thousands pass through, but its residential streets and downtown common feel decidedly local. Both residents and nearby office workers book here. Consider whether your appointment falls at peak hours, when highway ramps and Washington Street can back up.",
+    "areas": ["North Woburn", "East Woburn", "Montvale"],
+    "around": "I-93 and I-95/Route 128 intersect in the city. The Lowell commuter rail line stops at the Anderson Regional Transportation Center, and MBTA buses serve the center."
+  },
+  "worcester": {
+    "county": "Worcester County",
+    "intro": "Hills and several colleges shape central Massachusetts' principal city, where students from Clark, Holy Cross and WPI share neighborhoods with established families and newer immigrants. Squares and rotaries organize the map. A patient in Tatnuck and one in Grafton Hill face quite different trips, so look nearby first for a dentist.",
+    "areas": ["Main South", "Tatnuck", "Greendale", "Grafton Hill", "Vernon Hill", "Quinsigamond Village"],
+    "around": "I-290, I-190 and Route 9 cross the city. WRTA buses radiate from downtown, and commuter rail to Boston leaves from Union Station."
+  }
+}

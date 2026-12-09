@@ -354,7 +354,7 @@ export function BookingModal({
                           </FormControl>
                           <SelectContent className="max-h-64">
                             <SelectItem value="not_sure" className="font-semibold text-emerald-600">
-                              🤔 Not sure / Need consultation
+                              Not sure / Need consultation
                             </SelectItem>
                             {treatments?.map((treatment) => (
                               <SelectItem key={treatment.id} value={treatment.id}>

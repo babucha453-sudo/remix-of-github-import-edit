@@ -1,0 +1,131 @@
+{
+  "name": "Bone Grafting",
+  "tagline": "Rebuilding jawbone so it can hold teeth or implants",
+  "summary": "A dental bone graft adds material where the jaw is thin or missing bone. Your body slowly replaces or bonds with it over several months.",
+  "metaTitle": "Dental Bone Grafting: Types and Recovery",
+  "metaDescription": "Why a jaw may need a bone graft, where graft material comes from, how healing goes and the warning signs to report to your dentist.",
+  "intro": [
+    "Jawbone stays strong partly because teeth press on it as you chew. When a tooth is lost, the bone around that spot begins to shrink. Gum disease, infection and injury can also wear it away.",
+    "A bone graft gives the area a scaffold. New bone cells move into the scaffold and build on it. It is most often done to prepare for a dental implant, though it can also help protect teeth that are still in place."
+  ],
+  "facts": [
+    {
+      "value": "3 to 9 months",
+      "label": "Common healing window"
+    },
+    {
+      "value": "Local numbing",
+      "label": "Sedation is optional for many"
+    },
+    {
+      "value": "4 sources",
+      "label": "Kinds of graft material"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Common kinds of grafts",
+      "body": [
+        "The name of your graft usually tells you where it goes and what it is meant to do."
+      ],
+      "list": [
+        "Socket preservation: material is packed into the hole right after a tooth is pulled",
+        "Ridge augmentation: a thin or sunken jaw ridge is widened or raised",
+        "Sinus lift: bone is added under the sinus in the upper back jaw",
+        "Periodontal graft: bone lost around a tooth from gum disease is treated"
+      ]
+    },
+    {
+      "h2": "Where the material comes from",
+      "body": [
+        "Graft material may be your own bone, processed donor bone from a tissue bank, processed animal bone or a man-made mineral. Your own bone requires a second surgical site, so it is not always chosen.",
+        "A thin barrier, called a membrane, is often laid over the graft. It keeps fast-growing gum tissue from filling the space before bone can. If you have religious, personal or allergy concerns about animal or donor products, say so before the visit."
+      ]
+    },
+    {
+      "h2": "Caring for the site while it heals",
+      "body": [
+        "The graft is delicate in the first weeks. Small habits make a real difference."
+      ],
+      "list": [
+        "Leave the area alone with your tongue and fingers",
+        "Do not smoke, since tobacco slows blood flow to the wound",
+        "Skip straws and forceful spitting for the period your dentist gives",
+        "Eat soft foods and chew on the other side",
+        "Take any prescribed rinse or antibiotic as directed",
+        "After a sinus lift, avoid blowing your nose and sneeze with your mouth open"
+      ]
+    },
+    {
+      "h2": "A rough healing timeline",
+      "body": [
+        "The first week is about the gums. Swelling often peaks around the second or third day and then eases. Many people return to desk work within a day or two, though heavy exercise may need to wait.",
+        "Over the next few weeks the gum closes. Underneath, the slower job of building bone carries on without any feeling at all. A site that looks healed on the surface may still be soft inside, so keep every follow-up before moving to an implant or other work."
+      ]
+    },
+    {
+      "h2": "Risks and other options",
+      "body": [
+        "Possible problems include infection, the wound opening, graft material being lost and a result with less bone than hoped. Lower jaw work carries a small risk of nerve irritation. Upper jaw work can tear the sinus lining.",
+        "You may have choices besides grafting. These can include a shorter or angled implant, a bridge or a denture. Cost depends on the size of the defect, the material, the use of a membrane, anesthesia and whether a tooth is removed at the same visit."
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Imaging",
+      "text": "X-rays or a 3D scan show how much bone you have and where nerves and sinuses sit."
+    },
+    {
+      "title": "Numbing",
+      "text": "The area is numbed. You may also have sedation for larger grafts or if you are anxious."
+    },
+    {
+      "title": "Placing the graft",
+      "text": "The dentist opens the gum or uses the empty socket, cleans the area and packs in the material."
+    },
+    {
+      "title": "Closing",
+      "text": "A membrane may be added, and the gum is stitched over or around the site."
+    },
+    {
+      "title": "Follow-up",
+      "text": "Stitches are checked. Later imaging shows whether enough new bone has formed for the next stage."
+    }
+  ],
+  "questions": [
+    "What is the source of the graft material you plan to use?",
+    "Can the implant go in at the same time, or do I need to wait?",
+    "What are my choices if I decide not to graft?",
+    "How will a sinus condition or allergy affect this plan?",
+    "What should I wear in the gap while the bone heals?"
+  ],
+  "faqs": [
+    {
+      "q": "Does a bone graft hurt?",
+      "a": "You should not feel sharp pain during the work because the area is numb. Soreness and swelling are common for a few days. Taking bone from your own jaw or another site can add to the discomfort."
+    },
+    {
+      "q": "Why am I finding tiny white grains in my mouth?",
+      "a": "A few loose granules can come out in the first days. Call if a large amount escapes, the membrane appears or the wound gapes open."
+    },
+    {
+      "q": "Can my body reject the graft?",
+      "a": "True rejection is not the usual problem with processed materials. Failure more often comes from infection, movement of the graft or poor blood supply."
+    },
+    {
+      "q": "What happens if I wait years after losing a tooth?",
+      "a": "The ridge often keeps shrinking over time. Waiting may mean a larger graft later, but a delayed graft is still possible for many people."
+    },
+    {
+      "q": "Which symptoms are urgent?",
+      "a": "Get prompt care for fever, spreading swelling, pus, a bad taste that persists or heavy bleeding. Trouble breathing or swallowing needs emergency care."
+    }
+  ],
+  "provider": "Periodontists and oral and maxillofacial surgeons commonly place bone grafts. Many general dentists also do smaller grafts, such as filling a socket after an extraction.",
+  "related": [
+    "dental-implants",
+    "tooth-extraction",
+    "gum-treatment"
+  ]
+}

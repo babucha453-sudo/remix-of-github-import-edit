@@ -1,0 +1,121 @@
+{
+  "name": "Teeth Cleaning",
+  "tagline": "Removing the buildup your brush leaves behind",
+  "summary": "A professional cleaning, called a prophylaxis, removes plaque, tartar and surface stains. It is routine preventive care for mouths without advanced gum disease.",
+  "metaTitle": "Professional Teeth Cleaning: What Happens",
+  "metaDescription": "What a hygienist does during a dental cleaning, how it differs from a deep cleaning, how often to go and how to handle sensitivity.",
+  "intro": [
+    "Even careful brushers miss spots. Plaque is a soft film that you can wipe away. If it stays, minerals in saliva can harden it into tartar, also called calculus. Once that happens, floss and toothbrushes cannot remove it.",
+    "Hygienists have the instruments and the angle of view to clear it. The visit is also a chance to learn which areas you tend to skip.",
+    "Cleanings are not a reward for good brushing or a penalty for bad habits. They are routine upkeep, much like having any other part of your health checked before it causes trouble."
+  ],
+  "facts": [
+    {
+      "value": "30-60 min",
+      "label": "Typical appointment length"
+    },
+    {
+      "value": "No numbing",
+      "label": "Usually not needed"
+    },
+    {
+      "value": "Often 6 months",
+      "label": "Interval varies by person"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Routine cleaning or deep cleaning?",
+      "body": [
+        "A routine cleaning works on the teeth and just under the gum edge. It is meant for healthy gums or gingivitis. A deep cleaning, known as scaling and root planing, reaches into pockets along the roots to treat periodontitis. It usually involves numbing and is a separate procedure.",
+        "If you are told you need the deeper type, ask to see the pocket measurements and X-rays that support it.",
+        "Sometimes a mouth with a lot of old buildup needs an extra step first, so the dentist can see the teeth well enough to examine them. Your office will explain if that applies and how it is billed."
+      ]
+    },
+    {
+      "h2": "How often should you go?",
+      "body": [
+        "Twice a year is a common rhythm, not a law of nature. People with gum disease, diabetes, dry mouth, heavy tartar or a tobacco habit may need visits more often. Some low-risk adults do well on a longer gap. Your dentist should set the interval from what is happening in your mouth.",
+        "Life changes can shift the schedule too. Braces, pregnancy, a new medicine that dries your mouth or treatment for a serious illness are all reasons to ask whether you should come in sooner."
+      ]
+    },
+    {
+      "h2": "Things to tell the office first",
+      "body": [
+        "A few details can change how the visit is handled."
+      ],
+      "list": [
+        "New medicines, especially blood thinners",
+        "Heart valve problems or past heart infection, since antibiotics are sometimes advised beforehand",
+        "Pregnancy, when cleanings are generally considered safe and worthwhile",
+        "Implants, which call for suitable instruments",
+        "Sensitive teeth or dental anxiety"
+      ]
+    },
+    {
+      "h2": "Between visits",
+      "body": [
+        "Brush for two minutes twice a day with a fluoride toothpaste and a soft brush. Clean between your teeth daily with floss, small interdental brushes or a water flosser. Cut back on frequent sugary snacks and drinks.",
+        "Mild tenderness after a cleaning usually passes in a day or two. Call if bleeding keeps going, gums swell or a tooth stays painful. What you pay depends on your plan, the type of cleaning and whether an exam or X-rays happen at the same visit.",
+        "If your gums bleed during the visit, take it as information rather than blame. Gentle daily cleaning often calms them within a couple of weeks, and the hygienist can check the same spots next time."
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Quick review",
+      "text": "The hygienist asks about health changes and looks over your gums and teeth."
+    },
+    {
+      "title": "Scaling",
+      "text": "Hand tools or a vibrating ultrasonic tip lift off tartar. Scraping sounds and water spray are normal."
+    },
+    {
+      "title": "Polishing",
+      "text": "A rotating cup with gritty paste smooths surfaces and lifts many surface stains."
+    },
+    {
+      "title": "Flossing and coaching",
+      "text": "Contacts are flossed, and you get tips aimed at your problem spots."
+    },
+    {
+      "title": "Fluoride and exam",
+      "text": "Fluoride may be applied, and the dentist often checks your teeth before you leave."
+    }
+  ],
+  "questions": [
+    "How are my gums doing compared with last time?",
+    "Where am I leaving the most plaque?",
+    "Is my cleaning interval still right for me?",
+    "Would fluoride help an adult with my risk level?",
+    "What can I do about sensitivity during cleanings?"
+  ],
+  "faqs": [
+    {
+      "q": "Will a cleaning whiten my teeth?",
+      "a": "It can brighten them by removing surface stains from coffee, tea or tobacco. It does not change the natural color of the tooth the way bleaching does."
+    },
+    {
+      "q": "Does scaling damage enamel?",
+      "a": "Properly done, professional scaling removes deposits, not healthy enamel. Teeth may feel different afterward because the buildup is gone."
+    },
+    {
+      "q": "Why do my teeth feel gappy afterward?",
+      "a": "Tartar can fill small spaces. Once it is removed and swollen gums shrink, you may notice gaps that were hidden."
+    },
+    {
+      "q": "Should I brush right before my appointment?",
+      "a": "Yes, as you normally would. There is no need to scrub extra hard, and doing so can irritate the gums."
+    },
+    {
+      "q": "Can I scrape tartar off myself?",
+      "a": "It is not a good idea. Home scraping tools can scratch teeth, cut gums and push debris deeper."
+    }
+  ],
+  "provider": "A registered dental hygienist usually performs the cleaning, and a general dentist examines the teeth and gums. Some dentists do cleanings themselves.",
+  "related": [
+    "dental-checkup",
+    "deep-cleaning",
+    "fluoride-treatment"
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "name": "Deep Cleaning",
+  "tagline": "Cleaning below the gum line to treat gum disease",
+  "summary": "A deep cleaning, called scaling and root planing, removes hardened buildup from tooth roots. It is a treatment for gum disease, not a stronger version of a routine cleaning.",
+  "metaTitle": "Deep Teeth Cleaning: Scaling and Root Planing",
+  "metaDescription": "What scaling and root planing involves, why pocket depths matter, how your mouth may feel afterward and what follow-up care to expect.",
+  "intro": [
+    "Your gums form a shallow collar around each tooth. In gum disease, that collar pulls away and creates a deeper pocket. Plaque and tartar settle inside, where a toothbrush and floss cannot reach.",
+    "Scaling takes the deposits off the tooth and root. Root planing smooths the root surface so the gum can heal snugly against it again. The aim is to stop the disease from taking more bone."
+  ],
+  "facts": [
+    {
+      "value": "1 to 4 visits",
+      "label": "Often done in sections"
+    },
+    {
+      "value": "Numbing",
+      "label": "Local anesthetic is common"
+    },
+    {
+      "value": "4 to 8 weeks",
+      "label": "Usual time to recheck"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Reading your gum numbers",
+      "body": [
+        "At an exam, a thin ruler is slipped gently between the tooth and gum. The readings are in millimeters. Healthy spots usually measure about one to three. Higher numbers, along with bleeding and bone loss on X-rays, point to periodontitis.",
+        "Gingivitis is the earlier stage, with red or bleeding gums but no bone loss. It can usually be reversed with a regular cleaning and better home care. Periodontitis can be managed, but lost bone does not simply come back."
+      ]
+    },
+    {
+      "h2": "Why gum disease matters",
+      "body": [
+        "Periodontitis damages the fibers and bone that hold teeth in place. It often causes little pain, so people may not notice until a tooth loosens or shifts. Warning signs include bleeding when brushing, lasting bad breath, tender or puffy gums and new spaces between teeth.",
+        "Gum disease is also linked with other health concerns, including diabetes. High blood sugar makes gum infection harder to control. A link does not prove that one treatment will fix the other, but it is a good reason to keep your doctor informed."
+      ]
+    },
+    {
+      "h2": "How you may feel afterward",
+      "body": [
+        "The numbness fades after a few hours. For several days, gums can be tender and may bleed a little. Teeth often react to cold drinks for a few weeks.",
+        "As swelling goes down, gums may sit lower. Teeth can look longer, and small gaps may show between them. This reveals loss that the disease had already caused."
+      ]
+    },
+    {
+      "h2": "Your part in healing",
+      "body": [
+        "Pockets refill with bacteria if plaque is left behind. Home care decides much of the result."
+      ],
+      "list": [
+        "Brush twice a day with a soft brush and fluoride toothpaste",
+        "Clean between every tooth daily with floss or small brushes",
+        "Use a medicated rinse only as directed",
+        "Stop smoking, which hides bleeding and weakens healing",
+        "Work with your doctor on blood sugar if you have diabetes"
+      ]
+    },
+    {
+      "h2": "If pockets stay deep",
+      "body": [
+        "Some areas respond well and others do not. The next step may be another round of cleaning in a few spots, medicine placed in the pocket or gum surgery for better access.",
+        "Charges often depend on how many sections of the mouth need care, how advanced the disease is, anesthesia and any added medicine. Many plans cover this treatment differently from preventive cleanings, so ask for an estimate."
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Gum assessment",
+      "text": "Pocket depths and bleeding are recorded, and X-rays show the level of bone."
+    },
+    {
+      "title": "Numb the section",
+      "text": "One half or one quarter of the mouth is usually numbed at a visit."
+    },
+    {
+      "title": "Remove deposits",
+      "text": "Hand tools and often an ultrasonic tip clear tartar above and below the gum."
+    },
+    {
+      "title": "Smooth the roots",
+      "text": "Root surfaces are refined so bacteria have fewer places to cling."
+    },
+    {
+      "title": "Re-evaluate",
+      "text": "Weeks later, pockets are measured again to decide what comes next."
+    }
+  ],
+  "questions": [
+    "What were my pocket readings, and which teeth worry you most?",
+    "Is there bone loss on my X-rays?",
+    "Will you treat the whole mouth in one visit or split it?",
+    "How often should I return for periodontal maintenance?",
+    "At what point would you send me to a periodontist?"
+  ],
+  "faqs": [
+    {
+      "q": "Why can't I just have a normal cleaning?",
+      "a": "A routine cleaning works mainly at and slightly under the gum edge. It does not reach the bottom of deep pockets, so the infection there would continue."
+    },
+    {
+      "q": "Will I be put on antibiotics?",
+      "a": "Most people do not need antibiotic pills for this. A dentist may add them or place medicine in pockets for certain cases. Share any heart or joint history before the visit."
+    },
+    {
+      "q": "Can I eat afterward?",
+      "a": "Wait until the numbness is gone so you do not bite your cheek or tongue. Choose soft, mild foods for a day if your gums are sore."
+    },
+    {
+      "q": "What is periodontal maintenance?",
+      "a": "It is an ongoing type of cleaning for people treated for gum disease. It is often scheduled every three or four months to keep pockets under watch."
+    },
+    {
+      "q": "When should I call quickly?",
+      "a": "Report swelling, pus, fever or pain that builds instead of easing. A gum abscess needs prompt treatment, and swelling that affects swallowing or breathing is an emergency."
+    }
+  ],
+  "provider": "Dental hygienists and general dentists commonly perform scaling and root planing. A periodontist, a specialist in gum disease, handles advanced or stubborn cases.",
+  "related": [
+    "gum-treatment",
+    "teeth-cleaning",
+    "dental-checkup"
+  ]
+}

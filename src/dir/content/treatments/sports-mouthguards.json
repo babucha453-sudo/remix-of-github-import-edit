@@ -1,0 +1,118 @@
+{
+  "name": "Sports Mouthguards",
+  "tagline": "Cushioning teeth against hits and falls",
+  "summary": "A sports mouthguard is a flexible shield, usually worn over the upper teeth, that helps lower the risk of dental injuries. It matters in games and in practice.",
+  "metaTitle": "Sports Mouthguards: Types, Fit and Care",
+  "metaDescription": "Compare stock, boil-and-bite and custom mouthguards, learn which activities call for one and what to do if a tooth gets knocked out.",
+  "intro": [
+    "An elbow under the basket, a stray ball or a skateboard spill can chip or knock out a tooth in a second. A mouthguard spreads and softens the force. It can also help keep the teeth from cutting the lips and cheeks.",
+    "It is not just gear for football players. Any activity with contact, flying objects or hard falls carries some risk, for adults as well as kids.",
+    "Coaches and parents can set the tone. When a guard is treated like shoes or a helmet, young players are more likely to keep it in their mouths instead of in a bag."
+  ],
+  "facts": [
+    {
+      "value": "3 types",
+      "label": "Stock, boil-and-bite, custom"
+    },
+    {
+      "value": "Upper teeth",
+      "label": "Where most guards sit"
+    },
+    {
+      "value": "Practice too",
+      "label": "Not only on game day"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Activities that call for protection",
+      "body": [
+        "League rules vary, so check them, but consider a guard even where none is required."
+      ],
+      "list": [
+        "Football, hockey and lacrosse",
+        "Basketball, soccer and wrestling",
+        "Boxing and martial arts",
+        "Baseball and softball",
+        "Skateboarding, mountain biking and gymnastics"
+      ]
+    },
+    {
+      "h2": "How the three types compare",
+      "body": [
+        "Stock guards come in set sizes. They cost the least and often fit poorly, so players may clench to hold them in. Boil-and-bite models soften in hot water and mold to the teeth for a closer fit.",
+        "Custom guards are made from a scan or impression. They tend to stay put and make talking and breathing easier. Their price depends on thickness, design, lab work and any adjustments. The guard that actually gets worn is the one that helps.",
+        "Whatever you choose, test it before the season starts. A player should be able to breathe through the mouth, call out to teammates and swallow without the guard dropping. If it gags or rubs, ask about an adjustment or a different style."
+      ]
+    },
+    {
+      "h2": "Braces, growth and other fit issues",
+      "body": [
+        "Athletes with braces need a guard designed to allow for brackets and tooth movement. Ask the orthodontist before heating a boil-and-bite model over hardware. Remove loose retainers during contact play.",
+        "Children outgrow guards as teeth come in. Check the fit each season. A guard can protect teeth, but do not count on it to prevent concussion. Head injury symptoms need medical care no matter what was worn.",
+        "New fillings, crowns or lost baby teeth can also change how a guard seats. Tell the dentist if it suddenly feels tight or loose."
+      ]
+    },
+    {
+      "h2": "If a tooth is hit anyway",
+      "body": [
+        "For a knocked-out adult tooth, pick it up by the chewing end, not the root. Rinse it briefly if dirty, without scrubbing. Place it back in the socket if you can do so safely, or put it in milk, and reach a dentist within 30 to 60 minutes. Do not replant a baby tooth.",
+        "Go to an emergency room first if the player passed out, is confused or vomiting, may have a broken jaw or has bleeding that will not stop.",
+        "Teams can prepare by keeping gauze, a small clean container and the phone number of a nearby dentist in the first aid kit."
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Review the sport",
+      "text": "The dentist asks what you play, your position and whether you have braces or past injuries."
+    },
+    {
+      "title": "Record the teeth",
+      "text": "For a custom guard, a scan or impression is taken and sent for fabrication."
+    },
+    {
+      "title": "Check the fit",
+      "text": "The guard should stay in place with the mouth open, feel comfortable and cover the intended teeth."
+    },
+    {
+      "title": "Recheck each season",
+      "text": "Bring it to dental visits so wear and changes in your mouth can be spotted."
+    }
+  ],
+  "questions": [
+    "Which thickness and design suit my sport?",
+    "Will this guard still fit as my child's teeth change?",
+    "How should the guard be adapted for braces?",
+    "Does a past tooth injury need extra coverage?",
+    "How will I know it is time for a new one?"
+  ],
+  "faqs": [
+    {
+      "q": "How do I clean a mouthguard?",
+      "a": "Rinse it before and after use and brush it with cool or lukewarm water. Dry it and keep it in a vented case away from heat and sun."
+    },
+    {
+      "q": "Can a player trim or chew it?",
+      "a": "Chewing tears the material, and heavy trimming removes protection. Replace a guard that is thin, split or ragged."
+    },
+    {
+      "q": "Why does my child say it is hard to talk?",
+      "a": "A bulky or loose guard is a common cause. A closer-fitting style usually makes speaking easier."
+    },
+    {
+      "q": "Can I share a guard with a teammate?",
+      "a": "No. A mouthguard is personal equipment. Sharing passes germs, and the fit would be wrong anyway."
+    },
+    {
+      "q": "Does a broken tooth need care if it does not hurt?",
+      "a": "Yes. Have it examined soon. Cracks and nerve damage can show up later, so save any fragments and bring them."
+    }
+  ],
+  "provider": "General dentists, pediatric dentists and orthodontists can recommend or make sports mouthguards. Over-the-counter versions are sold at sporting goods stores and pharmacies.",
+  "related": [
+    "emergency-dental-care",
+    "pediatric-dentistry",
+    "night-guards"
+  ]
+}

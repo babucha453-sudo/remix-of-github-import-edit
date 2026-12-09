@@ -285,7 +285,7 @@ export function PandaBot({ className, iconUrl = '/favicon.png' }: PandaBotProps)
                     }}
                   />
                 </div>
-                <p className="text-sm font-medium text-foreground mb-1">Hi! I'm your dental assistant 🦷</p>
+                <p className="text-sm font-medium text-foreground mb-1">Hi! I'm your dental assistant</p>
                 <p className="text-xs text-muted-foreground mb-3">
                   Tell me what you're looking for and I'll help you find the perfect dentist.
                 </p>

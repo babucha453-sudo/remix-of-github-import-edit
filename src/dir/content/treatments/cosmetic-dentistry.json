@@ -1,0 +1,126 @@
+{
+  "name": "Cosmetic Dentistry",
+  "tagline": "Options for changing how your smile looks",
+  "summary": "Cosmetic dentistry covers treatments that change tooth color, shape, spacing or gum line. A health check comes first so appearance work rests on a sound base.",
+  "metaTitle": "Cosmetic Dentistry: Options and How to Choose",
+  "metaDescription": "Whitening, bonding, veneers, crowns and more. Compare how much tooth each changes, how long results hold and what to ask first.",
+  "intro": [
+    "Cosmetic dentistry is not one procedure. It is a group of services aimed at the look of your teeth and gums. Some are simple and temporary. Others change a tooth for good.",
+    "It helps to name the thing that bothers you before you shop for a treatment. A stained tooth, a small gap and a chipped edge each have different answers. Showing a photo of yourself and pointing to the problem can be more useful than asking for a certain product."
+  ],
+  "facts": [
+    {
+      "value": "Health first",
+      "label": "Treat decay and gum disease"
+    },
+    {
+      "value": "Elective",
+      "label": "Insurance often excludes it"
+    },
+    {
+      "value": "1+ visits",
+      "label": "Depends on the treatment"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Match the concern to the option",
+      "body": [
+        "These pairings are starting points. Your dentist may suggest something else after an exam."
+      ],
+      "list": [
+        "Yellow or stained teeth: cleaning or whitening",
+        "Small chips and narrow gaps: bonding",
+        "Front teeth with deep discoloration or uneven shape: veneers",
+        "Badly broken or heavily filled teeth: crowns",
+        "Crowding or larger spaces: braces or clear aligners",
+        "Gummy or uneven gum line: gum contouring",
+        "Missing teeth: bridge, implant or partial denture"
+      ]
+    },
+    {
+      "h2": "How much of the tooth changes",
+      "body": [
+        "Think about whether a step can be undone. Whitening leaves the shape of the tooth alone, and its effect fades. Bonding often needs little or no removal of enamel.",
+        "Most veneers need a thin layer of enamel taken off. Crowns need more, because they cover the whole tooth. Once enamel is removed it does not grow back, so that tooth will need a covering from then on. Ask for the most conservative choice that can meet your goal."
+      ]
+    },
+    {
+      "h2": "Planning the order",
+      "body": [
+        "Sequence matters when you want more than one change. Straightening usually comes before bonding or veneers. Whitening is often done before new tooth-colored work, since fillings, crowns and veneers do not bleach. Matching them to a freshly whitened shade avoids a patchwork look."
+      ]
+    },
+    {
+      "h2": "Questions of health and timing",
+      "body": [
+        "Some situations call for patience. Teens whose teeth and gums are still maturing are usually steered toward gentle, reversible choices. During pregnancy, many people postpone elective work such as whitening.",
+        "A wedding or job start can create a deadline. Tell your dentist early. Straightening teeth can take many months, and lab-made pieces need time for try-ins. Rushing a permanent change is rarely wise. Grinding, acid reflux and frequent acidic drinks can wear new work, so raise these before you begin."
+      ]
+    },
+    {
+      "h2": "Money and expectations",
+      "body": [
+        "Price depends on the number of teeth, the material, lab work, the dentist's time and any treatment needed first. Dental plans often leave out work done only for appearance, though a crown for a broken tooth may be treated differently.",
+        "Ask what upkeep will be needed. Cosmetic materials can chip, stain or wear, and replacement is part of the long-term cost. A digital preview or a temporary mock-up can help you judge the plan, but the final result may differ somewhat."
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Talk about goals",
+      "text": "Describe what you would like to change and what you want to keep."
+    },
+    {
+      "title": "Exam and records",
+      "text": "The dentist checks teeth, gums and bite and may take photos, X-rays and scans."
+    },
+    {
+      "title": "Compare plans",
+      "text": "You review two or more routes, including how reversible each one is."
+    },
+    {
+      "title": "Treatment",
+      "text": "Work proceeds in an order that protects health and keeps colors matched."
+    },
+    {
+      "title": "Upkeep",
+      "text": "Follow-up visits check the bite, margins and gum response."
+    }
+  ],
+  "questions": [
+    "Is there an option that removes less enamel and still meets my goal?",
+    "Can I preview the shape before any tooth is trimmed?",
+    "How will this work age, and when might it need replacing?",
+    "Does clenching or grinding put my new work at risk?",
+    "May I see photos of your own past cases similar to mine?"
+  ],
+  "faqs": [
+    {
+      "q": "Is cosmetic dentistry a recognized specialty?",
+      "a": "No. The American Dental Association does not list it as a specialty. General dentists and several kinds of specialists provide cosmetic care, so ask about training and experience with your type of case."
+    },
+    {
+      "q": "Can I do this if I have gum disease?",
+      "a": "Gum disease should be controlled first. Swollen or receding gums change where edges sit and can spoil the look of new work."
+    },
+    {
+      "q": "Are store or online whitening and straightening kits safe?",
+      "a": "Some whitening products work for mild stains but can irritate teeth and gums. Moving teeth without an in-person exam and X-rays can cause harm. Talk with a dentist before starting."
+    },
+    {
+      "q": "Will treated teeth look natural?",
+      "a": "That depends on shade, shape, translucency and gum health. Say clearly whether you prefer a subtle change or a brighter one."
+    },
+    {
+      "q": "What if something breaks?",
+      "a": "A chipped veneer or bonded edge is often repairable or replaceable. Call soon if a tooth hurts, feels sharp or has an exposed area."
+    }
+  ],
+  "provider": "General dentists perform much cosmetic care. Prosthodontists, orthodontists and periodontists may be involved when teeth are missing, need moving or require gum reshaping.",
+  "related": [
+    "smile-makeover",
+    "teeth-whitening",
+    "dental-veneers"
+  ]
+}

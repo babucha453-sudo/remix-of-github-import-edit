@@ -1,0 +1,1174 @@
+{
+  "alameda": {
+    "county": "Alameda County",
+    "intro": "Water surrounds most of this city, which takes in an island beside Oakland plus Bay Farm Island. Crossings by tube and bridge shape daily routines, so a dentist on your own side of the estuary can spare you a bottleneck, especially on school mornings or when appointments fall near rush hour.",
+    "areas": [
+      "Park Street",
+      "Webster Street",
+      "Bay Farm Island",
+      "Alameda Point",
+      "South Shore"
+    ],
+    "around": "Drivers use the Webster and Posey tubes or the Park Street, Fruitvale and High Street bridges. AC Transit buses and San Francisco Bay Ferry cover transit trips."
+  },
+  "alhambra": {
+    "county": "Los Angeles County",
+    "intro": "At the western edge of the San Gabriel Valley, Alhambra meets Los Angeles, Monterey Park, San Marino and South Pasadena. Main Street anchors a walkable downtown, while Valley Boulevard carries much of the commercial traffic. Because the city is fairly compact, many residents can look for a dental office close to home or school.",
+    "areas": [
+      "Downtown Alhambra",
+      "Midwick",
+      "Emery Park"
+    ],
+    "around": "Interstate 10 runs along the southern side and the short northern stub of Interstate 710 ends here. Metro buses and Alhambra Community Transit handle local trips."
+  },
+  "anaheim": {
+    "county": "Orange County",
+    "intro": "Stretching from the flatlands near Buena Park east into canyon country, Anaheim covers far more ground than its theme-park reputation suggests. A visit across town from West Anaheim to Anaheim Hills can take real time, particularly around Disneyland or event nights near the stadium, so pick a dentist with your side of the city in mind.",
+    "areas": [
+      "Anaheim Hills",
+      "Downtown Anaheim",
+      "Platinum Triangle",
+      "West Anaheim",
+      "Anaheim Resort"
+    ],
+    "around": "Interstate 5 and State Routes 91 and 57 are the main roads. OCTA buses run citywide, and Metrolink and Amtrak stop at the ARTIC station near Angel Stadium."
+  },
+  "antioch": {
+    "county": "Contra Costa County",
+    "intro": "Out where the East Bay meets the Delta, Antioch sits along the San Joaquin River with newer subdivisions climbing south toward the hills. Plenty of residents commute west for work, which makes early, late or Saturday appointment times worth asking about when you compare dental offices close to home.",
+    "areas": [],
+    "around": "State Route 4 is the main corridor, with State Route 160 heading north over the river. The eBART station at Hillcrest Avenue and Tri Delta Transit buses offer alternatives."
+  },
+  "apple-valley": {
+    "county": "San Bernardino County",
+    "intro": "This High Desert town spreads out east of the Mojave River, next to Victorville and Hesperia, with large lots and long stretches between shopping corridors. Distances add up here. Families may find it practical to book several checkups back to back at an office along a route they already drive.",
+    "areas": [],
+    "around": "State Route 18 and Bear Valley Road are key routes, linking west toward Interstate 15. Victor Valley Transit Authority runs buses through town."
+  },
+  "bakersfield": {
+    "county": "Kern County",
+    "intro": "Anchoring the southern end of the San Joaquin Valley, Bakersfield has grown outward in every direction, especially to the west and northwest. Oil and agriculture jobs can mean shift work and early starts. Narrowing your search for a dentist to your own quadrant helps keep a routine cleaning from turning into a long cross-town errand.",
+    "areas": [
+      "Downtown",
+      "Westchester",
+      "Oleander-Sunset",
+      "Seven Oaks",
+      "East Bakersfield"
+    ],
+    "around": "State Route 99, State Route 58, State Route 178 and the Westside Parkway carry most drivers. Golden Empire Transit operates the local buses."
+  },
+  "baldwin-park": {
+    "county": "Los Angeles County",
+    "intro": "Set in the middle of the San Gabriel Valley, near El Monte, Irwindale and West Covina, Baldwin Park is a built-out, largely residential city. Short local drives are the norm, though freeway traffic on its edges can slow things at peak hours, something to weigh when scheduling a child's dental visit after school.",
+    "areas": [],
+    "around": "Interstates 10 and 605 border parts of the city. Metrolink's San Bernardino Line stops downtown, and Foothill Transit buses connect neighboring communities."
+  },
+  "bellflower": {
+    "county": "Los Angeles County",
+    "intro": "One of the Gateway Cities southeast of downtown Los Angeles, Bellflower borders Downey, Lakewood, Cerritos and Paramount. Homes and apartments sit close to its commercial boulevards, so many patients can reach a nearby practice in minutes. Check parking before a first visit, since older storefront blocks vary in how much they offer.",
+    "areas": [],
+    "around": "State Route 91 crosses the city, with Interstate 605 to the east and Interstate 105 to the north. Long Beach Transit and the Bellflower Bus serve local streets."
+  },
+  "berkeley": {
+    "county": "Alameda County",
+    "intro": "University life sets much of the rhythm in Berkeley, where students, faculty and longtime residents share neighborhoods running from the bay flats up into steep hills. Parking is tight near campus. If you rely on walking, biking or BART, a dentist near a station or major avenue may suit you better than one tucked uphill.",
+    "areas": [
+      "Downtown Berkeley",
+      "North Berkeley",
+      "Elmwood",
+      "Southside",
+      "West Berkeley",
+      "Claremont"
+    ],
+    "around": "BART stops at Downtown Berkeley, North Berkeley and Ashby. AC Transit buses reach most areas, and Interstates 80 and 580 run along the waterfront."
+  },
+  "beverly-hills": {
+    "county": "Los Angeles County",
+    "intro": "Bordered mostly by Los Angeles, with West Hollywood nearby, this small city packs a dense business district into the area around Wilshire and Santa Monica boulevards. Many patients come in from elsewhere for work or errands. Ask about validated or garage parking, which can matter as much as the drive when booking a dentist here.",
+    "areas": [
+      "Golden Triangle",
+      "The Flats",
+      "Trousdale Estates"
+    ],
+    "around": "Wilshire, Santa Monica and Olympic boulevards are the usual approaches, with Metro buses running along major streets. Interstates 405 and 10 are both a surface-street drive away."
+  },
+  "buena-park": {
+    "county": "Orange County",
+    "intro": "Knott's Berry Farm may be the landmark everyone knows, but most of Buena Park is residential, right on the line with Los Angeles County. Residents often work on either side of that boundary. That flexibility lets you choose between a dentist near home and one along your commute, depending on which schedule is easier.",
+    "areas": [],
+    "around": "Interstate 5 and State Route 91 meet access needs, with Beach Boulevard as the main north-south street. Metrolink has a Buena Park station, and OCTA runs buses."
+  },
+  "burbank": {
+    "county": "Los Angeles County",
+    "intro": "Studio lots and media offices bring a large daytime workforce into Burbank, tucked between the Verdugo Mountains and Griffith Park. Employees sometimes book care near the job, while families tend to stay closer to home. Either way, the compact street grid means a dental appointment need not involve the freeway at all.",
+    "areas": [
+      "Magnolia Park",
+      "Media District",
+      "Downtown Burbank",
+      "Rancho",
+      "Burbank Hills"
+    ],
+    "around": "Interstate 5 and State Route 134 edge the city. Metrolink serves downtown and the airport area, while BurbankBus and Metro lines cover surface streets."
+  },
+  "carlsbad": {
+    "county": "San Diego County",
+    "intro": "Coastal North County living takes different forms in Carlsbad, from the beachside Village to master-planned communities several miles inland near La Costa. Lagoons and hills break up direct routes, so two addresses that look close on a map may not be. Compare dentists by actual drive time, particularly for children's visits between school and activities.",
+    "areas": [
+      "Carlsbad Village",
+      "La Costa",
+      "Aviara",
+      "Bressi Ranch",
+      "Calavera Hills"
+    ],
+    "around": "Interstate 5 follows the coast and State Route 78 runs along the northern edge. COASTER trains stop at Carlsbad Village and Poinsettia, with NCTD buses elsewhere."
+  },
+  "carson": {
+    "county": "Los Angeles County",
+    "intro": "Hemmed in by freeways in the South Bay, Carson mixes established residential tracts with large industrial and warehouse zones and the campus of Cal State Dominguez Hills. Truck traffic and shift schedules are part of life here. Mid-morning appointments can be an easier fit for anyone working nontraditional hours.",
+    "areas": [],
+    "around": "Interstates 405 and 110 and State Route 91 give access from several sides. The Carson Circuit and regional buses run along the larger streets."
+  },
+  "chico": {
+    "county": "Butte County",
+    "intro": "North of Sacramento in the upper valley, Chico serves as a hub for surrounding farm towns and foothill communities, with a state university beside downtown and Bidwell Park reaching east. Students often need care between terms or classes, while out-of-town patients may prefer to combine a dental visit with other errands.",
+    "areas": [
+      "Downtown",
+      "The Avenues",
+      "South Campus",
+      "California Park",
+      "Doe Mill"
+    ],
+    "around": "State Route 99 runs through town and State Route 32 crosses it. B-Line buses serve Chico and connect to other Butte County communities."
+  },
+  "chino": {
+    "county": "San Bernardino County",
+    "intro": "Dairy country has steadily given way to new housing in Chino, particularly on the south side. Long-established blocks near downtown feel quite different from the recently built neighborhoods, and newer residents may still be looking for a regular dentist. Location relative to your end of the city is a sensible first filter.",
+    "areas": [
+      "Downtown Chino",
+      "College Park",
+      "The Preserve"
+    ],
+    "around": "State Route 60 crosses to the north and State Route 71 runs along the west. Omnitrans buses serve main streets, with Metrolink available in nearby Montclair."
+  },
+  "chino-hills": {
+    "county": "San Bernardino County",
+    "intro": "Rolling terrain and curving residential streets define this family-oriented city near the meeting point of San Bernardino, Orange and Los Angeles counties. Shopping and services cluster along a few corridors rather than in one old downtown. Parents may want a practice near school pickup routes that can see siblings in the same visit.",
+    "areas": [
+      "Los Serranos",
+      "Sleepy Hollow",
+      "Carbon Canyon"
+    ],
+    "around": "State Route 71 is the main freeway link, and State Route 142 winds through Carbon Canyon toward Orange County. Omnitrans provides limited bus service."
+  },
+  "chula-vista": {
+    "county": "San Diego County",
+    "intro": "South of San Diego and not far from the border, Chula Vista splits into an older west side near the bay and sprawling newer communities to the east. That divide matters for scheduling: crossing town at rush hour is slower than it looks, so many households search for dentists on their own side of Interstate 805.",
+    "areas": [
+      "Third Avenue Village",
+      "Otay Ranch",
+      "Eastlake",
+      "Rolling Hills Ranch",
+      "Bayfront"
+    ],
+    "around": "Interstates 5 and 805 and the State Route 125 toll road run north-south. The Blue Line trolley serves the west side, and MTS buses go farther inland."
+  },
+  "citrus-heights": {
+    "county": "Sacramento County",
+    "intro": "A suburban city northeast of Sacramento, Citrus Heights is mostly built out, with retail strung along Greenback Lane and Sunrise Boulevard. Neighbors include Roseville, Orangevale and Carmichael, so your nearest options may sit just over a city or county line. Widen the search radius slightly if you want more appointment times.",
+    "areas": [],
+    "around": "Greenback Lane, Sunrise Boulevard and Auburn Boulevard are the main routes, with Interstate 80 close by. Sacramento Regional Transit runs the local buses."
+  },
+  "clovis": {
+    "county": "Fresno County",
+    "intro": "Sharing a long border with Fresno, Clovis keeps its own identity through the western-flavored storefronts of Old Town and a reputation as a place where families settle. Newer growth pushes toward the north and southeast. Households with school-age children often look for after-class openings and a dentist comfortable treating both kids and adults.",
+    "areas": [
+      "Old Town Clovis",
+      "Harlan Ranch",
+      "Loma Vista"
+    ],
+    "around": "State Route 168 links the city with central Fresno and the Sierra foothills. Clovis Transit runs Stageline buses on local routes."
+  },
+  "compton": {
+    "county": "Los Angeles County",
+    "intro": "Centrally placed in southern Los Angeles County, roughly between downtown LA and Long Beach, Compton is a city of mostly single-family blocks with a civic center beside the rail line. For patients without a car, an office within reach of a Metro stop or frequent bus corridor can make follow-up visits much easier to keep.",
+    "areas": [],
+    "around": "The Metro A Line stops at Compton and Artesia stations. State Route 91 crosses the south side, with Interstate 710 to the east and Interstate 105 to the north."
+  },
+  "concord": {
+    "county": "Contra Costa County",
+    "intro": "Todos Santos Plaza gives Concord a true town center within a wide suburban footprint beneath Mount Diablo. Some residents head toward Oakland or San Francisco by train each day, others work locally. Think about whether you would rather see a dentist near the BART station on the way home or near your own neighborhood.",
+    "areas": [
+      "Downtown Concord",
+      "Clayton Valley",
+      "Dana Estates"
+    ],
+    "around": "Interstate 680, State Route 4 and State Route 242 are the freeway links. BART serves downtown and North Concord, and County Connection buses fill the gaps."
+  },
+  "corona": {
+    "county": "Riverside County",
+    "intro": "Known to commuters as the gateway between the Inland Empire and Orange County, Corona sits where two heavily traveled freeways cross. Anyone making that daily drive westward knows how timing affects everything. Appointments early in the day or on weekends, or an office just off your exit, can save considerable frustration.",
+    "areas": [
+      "South Corona",
+      "Sierra del Oro",
+      "Dos Lagos",
+      "Eagle Glen"
+    ],
+    "around": "Interstate 15 and State Route 91 intersect here. Metrolink has West Corona and North Main stations, with Riverside Transit Agency and Corona Cruiser buses for local trips."
+  },
+  "costa-mesa": {
+    "county": "Orange County",
+    "intro": "Between the beaches of Newport and the office towers around South Coast Plaza, Costa Mesa blends older bungalows, apartments and busy retail strips. Students from Orange Coast College add to the mix. Because many people work within the city, lunchtime or late-afternoon dental slots can be practical if your job is nearby.",
+    "areas": [
+      "Eastside",
+      "Westside",
+      "Mesa Verde",
+      "South Coast Metro"
+    ],
+    "around": "Interstate 405, State Route 55 and State Route 73 all serve the city. OCTA buses run on Harbor Boulevard and other major streets."
+  },
+  "daly-city": {
+    "county": "San Mateo County",
+    "intro": "Fog, hillside rows of houses and an immediate border with San Francisco give Daly City its character. A large share of residents travel north for work or school. Deciding between a dentist in the neighborhood and one near your city job comes down to when you can most reliably get away.",
+    "areas": [
+      "Westlake",
+      "Serramonte",
+      "Bayshore",
+      "Crocker",
+      "Original Daly City"
+    ],
+    "around": "Interstate 280 and State Routes 1 and 35 are the main roads. BART's Daly City station and SamTrans and Muni buses provide transit connections."
+  },
+  "davis": {
+    "county": "Yolo County",
+    "intro": "Bicycles are a normal way to get to appointments in Davis, a college town west of Sacramento shaped around its University of California campus. The population turns over with the academic year, so newcomers frequently need to establish care. Ask offices about student insurance plans and how far ahead they book at the start of fall.",
+    "areas": [
+      "Downtown",
+      "North Davis",
+      "South Davis",
+      "East Davis",
+      "West Davis",
+      "Village Homes"
+    ],
+    "around": "Interstate 80 and State Route 113 reach the city. Unitrans and Yolobus run buses, and Capitol Corridor trains stop at the downtown depot."
+  },
+  "downey": {
+    "county": "Los Angeles County",
+    "intro": "Southeast of downtown Los Angeles, Downey has a strong suburban feel, with tree-lined residential streets and a busy dining and shopping core along Firestone Boulevard and Downey Avenue. Many households span several generations. A practice that handles children, adults and older relatives under one roof may simplify the family calendar.",
+    "areas": [],
+    "around": "Interstates 5, 605 and 105 surround much of the city. The Metro C Line stops at Lakewood Boulevard, and DowneyLINK shuttles cover local routes."
+  },
+  "el-cajon": {
+    "county": "San Diego County",
+    "intro": "Ringed by hills in East County, El Cajon sits in a valley that runs noticeably hotter than the coast. It serves as a commercial center for neighboring Santee, La Mesa and unincorporated backcountry. Patients driving in from farther east may want a dentist near the freeway and longer appointments that cover more in one trip.",
+    "areas": [
+      "Downtown El Cajon",
+      "Fletcher Hills",
+      "Bostonia"
+    ],
+    "around": "Interstate 8 and State Route 67 are the main highways, with State Route 125 to the west. The San Diego Trolley and MTS buses meet at El Cajon Transit Center."
+  },
+  "el-monte": {
+    "county": "Los Angeles County",
+    "intro": "Bus riders have an unusual advantage in El Monte, home to one of the busiest transit hubs in the San Gabriel Valley. The city itself is dense and residential, bordered by South El Monte, Rosemead and Baldwin Park. Choosing an office along a frequent line can make it simple to attend visits without borrowing a car.",
+    "areas": [],
+    "around": "Interstate 10 crosses the city and Interstate 605 runs to the east. El Monte Station links Metro and Foothill Transit buses, and Metrolink stops nearby."
+  },
+  "elk-grove": {
+    "county": "Sacramento County",
+    "intro": "Rapid growth turned this former farm town south of Sacramento into a large suburb with many young families. Old Town preserves the earlier character, while newer subdivisions extend west and south. When comparing dentists, consider which side of State Route 99 you live on and how traffic behaves around school start and dismissal.",
+    "areas": [
+      "Old Town Elk Grove",
+      "Laguna",
+      "Laguna West",
+      "Laguna Ridge"
+    ],
+    "around": "State Route 99 and Interstate 5 run north toward Sacramento. Sacramento Regional Transit operates buses in the city, including commuter routes."
+  },
+  "escondido": {
+    "county": "San Diego County",
+    "intro": "Farther from the beach than most North County cities, Escondido fills an inland valley with a historic downtown on Grand Avenue and avocado-growing country around it. Residents on the rural fringe can face a longer drive in. Booking cleanings and any follow-up work at convenient intervals is easier with an office near your usual route.",
+    "areas": [
+      "Downtown",
+      "Old Escondido",
+      "Felicita"
+    ],
+    "around": "Interstate 15 and State Route 78 connect the city. The SPRINTER line ends at Escondido Transit Center, where NCTD buses also meet."
+  },
+  "fairfield-ca": {
+    "county": "Solano County",
+    "intro": "Halfway between San Francisco and Sacramento, the Solano County seat is also closely tied to nearby Travis Air Force Base. Military families who move often may be searching for a new dentist on short notice. Confirm insurance acceptance early, and ask how records from a previous office can be transferred.",
+    "areas": [
+      "Downtown",
+      "Cordelia",
+      "Rancho Solano"
+    ],
+    "around": "Interstate 80, Interstate 680 and State Route 12 converge on the area. FAST buses run locally, and Capitol Corridor trains serve Fairfield-Vacaville and nearby Suisun City."
+  },
+  "folsom": {
+    "county": "Sacramento County",
+    "intro": "Between Folsom Lake and the American River, this city pairs a Gold Rush-era main street with technology employers and newer neighborhoods, some of them south of Highway 50. Weekends often fill up with lake trips and youth sports, which is a good reason to ask dental offices about weekday late-afternoon availability.",
+    "areas": [
+      "Historic District",
+      "Empire Ranch",
+      "Broadstone",
+      "Folsom Ranch"
+    ],
+    "around": "U.S. Route 50 is the main freeway. Sacramento Regional Transit's Gold Line light rail from Sacramento terminates in the Historic District."
+  },
+  "fontana": {
+    "county": "San Bernardino County",
+    "intro": "Once known for steelmaking and citrus, Fontana now stretches from south of Interstate 10 up toward the San Gabriel foothills, with logistics a major source of work. Warehouse shifts can make standard office hours awkward. Look for a dentist whose schedule matches yours, whether that means mornings, evenings or Saturdays.",
+    "areas": [
+      "Downtown Fontana",
+      "Sierra Lakes",
+      "Southridge Village"
+    ],
+    "around": "Interstates 10 and 15 and State Route 210 frame the city. Metrolink's San Bernardino Line stops downtown, and Omnitrans buses run along key avenues."
+  },
+  "fremont": {
+    "county": "Alameda County",
+    "intro": "Five separate towns joined to form Fremont, and their old centers still give the city several local hubs instead of one. That geography is useful when picking a dentist: Niles, Irvington and Warm Springs residents may each find a different part of town most convenient, especially with tech-corridor traffic in the mix.",
+    "areas": [
+      "Niles",
+      "Centerville",
+      "Irvington",
+      "Mission San Jose",
+      "Warm Springs"
+    ],
+    "around": "Interstates 880 and 680 and State Route 84 carry drivers. BART serves Fremont and Warm Springs, ACE and Capitol Corridor stop in Centerville, and AC Transit runs buses."
+  },
+  "fresno": {
+    "county": "Fresno County",
+    "intro": "As the largest city in the central San Joaquin Valley, Fresno draws patients from surrounding farm towns as well as its own widespread neighborhoods. North and south sides can feel like separate trips. Summer heat is another factor for anyone waiting on a bus, so proximity counts when choosing where to have your teeth cared for.",
+    "areas": [
+      "Tower District",
+      "Fig Garden",
+      "Woodward Park",
+      "Downtown",
+      "Sunnyside"
+    ],
+    "around": "State Routes 99, 41, 180 and 168 form the freeway network. Fresno Area Express operates city buses, including the Q rapid line along Blackstone Avenue."
+  },
+  "fullerton": {
+    "county": "Orange County",
+    "intro": "College students are a visible presence in Fullerton, thanks to Cal State Fullerton and Fullerton College, and the downtown near the train depot stays lively. Quieter hillside neighborhoods lie to the north and west. Students away from their home dentist may value short-notice openings, while families may prefer offices outside the busy core.",
+    "areas": [
+      "Downtown",
+      "Sunny Hills",
+      "Amerige Heights"
+    ],
+    "around": "State Routes 57 and 91 and Interstate 5 are close at hand. Metrolink and Amtrak call at Fullerton station, with OCTA buses throughout."
+  },
+  "garden-grove": {
+    "county": "Orange County",
+    "intro": "Vietnamese, Korean and Latino businesses are woven into everyday life along Garden Grove's long east-west boulevards. Many residents prefer a dentist who speaks their family's first language, so it is worth asking about this when you call. The city's narrow, stretched shape also means one end can be a fair drive from the other.",
+    "areas": [
+      "Historic Main Street",
+      "West Garden Grove",
+      "Koreatown"
+    ],
+    "around": "State Route 22 runs across the city, with Interstate 5 to the east and Interstate 405 to the west. OCTA buses follow the major boulevards."
+  },
+  "glendale": {
+    "county": "Los Angeles County",
+    "intro": "North of downtown Los Angeles and wrapped around the Verdugo Mountains, Glendale ranges from high-rise offices near Brand Boulevard to hillside homes and the village-like shops of Montrose. Parking and slopes differ block by block. A dental office close to your own part of town avoids winding drives for routine visits.",
+    "areas": [
+      "Downtown",
+      "Montrose",
+      "Adams Hill",
+      "Rossmoyne",
+      "Verdugo Woodlands"
+    ],
+    "around": "State Routes 134 and 2 and Interstates 5 and 210 serve different sides. Glendale Beeline and Metro buses run locally, and Metrolink stops at the Glendale station."
+  },
+  "hawthorne": {
+    "county": "Los Angeles County",
+    "intro": "A short hop southeast of LAX, Hawthorne has long been tied to aerospace work and remains a dense South Bay city of apartments and modest houses. Airport-area employment often means irregular hours. If your shifts rotate, favor a dentist with flexible rescheduling and a location you can reach from either home or work.",
+    "areas": [
+      "Holly Park",
+      "Hollyglen",
+      "Moneta Gardens"
+    ],
+    "around": "Interstate 105 crosses the north side and Interstate 405 passes to the west. The Metro C Line and bus routes on Hawthorne Boulevard offer transit access."
+  },
+  "hayward": {
+    "county": "Alameda County",
+    "intro": "Hayward occupies a pivot point in the East Bay, running from the shoreline flats up into hills where Cal State East Bay looks over the city. The San Mateo Bridge puts the Peninsula within commuting range. Bridge commuters may want a dentist near the approach, others one close to downtown or school.",
+    "areas": [
+      "Downtown",
+      "Southgate",
+      "Fairway Park",
+      "Mt. Eden",
+      "Hayward Hills"
+    ],
+    "around": "Interstates 880 and 580 and State Route 92 are the main routes. BART stops at Hayward and South Hayward, with AC Transit buses connecting neighborhoods."
+  },
+  "hemet": {
+    "county": "Riverside County",
+    "intro": "Retirement communities form a notable part of Hemet, in the San Jacinto Valley below the mountains. Older patients may be asking about dentures, implants or how a practice works with Medicare Advantage dental benefits. Step-free entry and nearby parking are also worth confirming before the first appointment.",
+    "areas": [],
+    "around": "State Route 74, known locally as Florida Avenue, and State Route 79 are the principal roads. Riverside Transit Agency provides bus and Dial-A-Ride service."
+  },
+  "hesperia": {
+    "county": "San Bernardino County",
+    "intro": "Perched just north of the Cajon Pass, Hesperia is often the first High Desert city drivers reach coming up from the Inland Empire. Many residents make that descent for work. Scheduling dental visits locally on days off can be more realistic than trying to squeeze one in before or after the commute.",
+    "areas": [],
+    "around": "Interstate 15 and U.S. Route 395 serve the west side, with Main Street and Bear Valley Road carrying local traffic. Victor Valley Transit Authority runs buses."
+  },
+  "huntington-beach": {
+    "county": "Orange County",
+    "intro": "Surfing made the name, yet much of this coastal city is quiet residential tracts well back from the sand, plus the waterways of Huntington Harbour. Summer weekends clog streets near the pier. A practice inland from Pacific Coast Highway may be simpler to reach when the beach crowds arrive.",
+    "areas": [
+      "Downtown",
+      "Huntington Harbour",
+      "Sunset Beach",
+      "Seacliff"
+    ],
+    "around": "Interstate 405 crosses the north end, Beach Boulevard runs inland from the coast and Pacific Coast Highway follows the shore. OCTA operates the buses."
+  },
+  "indio": {
+    "county": "Riverside County",
+    "intro": "Festival season turns Indio into a destination, but for the rest of the year it is a working Coachella Valley city with a growing number of newer neighborhoods. Extreme summer heat and April event traffic both affect travel. Plan routine checkups around them, and choose somewhere with convenient parking.",
+    "areas": [],
+    "around": "Interstate 10 and State Route 111 connect Indio with the other valley cities. SunLine Transit Agency provides local bus service."
+  },
+  "inglewood": {
+    "county": "Los Angeles County",
+    "intro": "Stadium and arena events have reshaped traffic patterns in Inglewood, which sits just east of LAX. On game or concert days, streets around the venues can back up for hours. Patients booking with a local dentist should glance at the event calendar and consider morning slots when a big show is scheduled.",
+    "areas": [
+      "Downtown Inglewood",
+      "Morningside Park",
+      "Fairview Heights"
+    ],
+    "around": "Interstates 405 and 105 border the city. The Metro K Line stops at Fairview Heights and Downtown Inglewood, with Metro buses on main streets."
+  },
+  "irvine": {
+    "county": "Orange County",
+    "intro": "Planned around distinct \"villages,\" Irvine places homes, schools, parks and shopping centers in repeating clusters, with a University of California campus and large business districts besides. Most villages have services close by. Start with the shopping center nearest your children's school or your office, then compare which dentists there take your plan.",
+    "areas": [
+      "Woodbridge",
+      "Northwood",
+      "Turtle Rock",
+      "University Park",
+      "Westpark",
+      "Great Park Neighborhoods"
+    ],
+    "around": "Interstates 5 and 405 and State Route 133 cross the city. Metrolink and Amtrak stop at Irvine Station, and OCTA buses serve the main arterials."
+  },
+  "jurupa-valley": {
+    "county": "Riverside County",
+    "intro": "Incorporated in 2011 from a string of established communities northwest of Riverside, Jurupa Valley still goes by those older names in daily conversation. Horse properties sit near warehouses and suburban tracts. Searching by community, not only by city, tends to turn up the dental offices that are truly nearby.",
+    "areas": [
+      "Mira Loma",
+      "Pedley",
+      "Rubidoux",
+      "Glen Avon",
+      "Sunnyslope"
+    ],
+    "around": "State Route 60 and Interstate 15 are the main freeways. Metrolink's Riverside Line stops at Jurupa Valley-Pedley, and Riverside Transit Agency runs buses."
+  },
+  "lake-forest": {
+    "county": "Orange County",
+    "intro": "Formerly known as El Toro, Lake Forest climbs from the flat land by Interstate 5 into the foothills around Foothill Ranch and Portola Hills. Those upper neighborhoods are a drive apart from the older center. Parents can narrow the field by looking along the road they already take to school.",
+    "areas": [
+      "El Toro",
+      "Foothill Ranch",
+      "Portola Hills",
+      "Baker Ranch"
+    ],
+    "around": "Interstate 5 and the State Route 241 toll road bracket the city. OCTA buses cover major streets, and Metrolink is available at nearby Irvine Station."
+  },
+  "lakewood-ca": {
+    "county": "Los Angeles County",
+    "intro": "Built largely as a planned postwar community, Lakewood is known for tidy blocks of single-family homes next to Long Beach. Lakewood Center and nearby boulevards concentrate much of the commerce. With short distances and generally easy parking, residents can often fit a cleaning into an ordinary errand run.",
+    "areas": [],
+    "around": "Interstate 605 skirts the east side and State Route 91 runs just north. Long Beach Transit serves the main streets, including those around Lakewood Center."
+  },
+  "lancaster": {
+    "county": "Los Angeles County",
+    "intro": "Antelope Valley distances are real: Lancaster sits well north of the Los Angeles basin, across the San Gabriel Mountains, and many residents commute south or work in aerospace nearby. A local dentist avoids adding another long drive to the week. The BLVD downtown gives the city a walkable center.",
+    "areas": [],
+    "around": "State Route 14 is the main highway, with State Route 138 reached to the south. Metrolink's Antelope Valley Line ends here, and AVTA runs local buses."
+  },
+  "livermore": {
+    "county": "Alameda County",
+    "intro": "Vineyards border one side of Livermore and national research laboratories are among its large employers, giving this Tri-Valley city a mix of rural and technical. The compact downtown contrasts with spread-out eastern neighborhoods. Lab and commuter schedules often favor early appointments, so ask which offices open before the workday.",
+    "areas": [
+      "Downtown",
+      "Springtown",
+      "South Livermore"
+    ],
+    "around": "Interstate 580 and State Route 84 are the major roads. ACE trains stop downtown and at Vasco Road, and Wheels buses link to BART in Dublin and Pleasanton."
+  },
+  "long-beach": {
+    "county": "Los Angeles County",
+    "intro": "A major port, a state university and dozens of distinct neighborhoods make Long Beach feel more like several towns than one. Crossing from the west side to Naples or the east side takes longer than newcomers expect. Search for a dentist by neighborhood first, then check parking, which gets scarce near the water.",
+    "areas": [
+      "Downtown",
+      "Belmont Shore",
+      "Naples",
+      "Bixby Knolls",
+      "Alamitos Heights",
+      "North Long Beach"
+    ],
+    "around": "Interstates 405 and 710 and Pacific Coast Highway are the usual routes. The Metro A Line runs downtown from Los Angeles, and Long Beach Transit buses cover the city."
+  },
+  "los-angeles": {
+    "county": "Los Angeles County",
+    "intro": "Few places make location matter as much. The city reaches from the San Fernando Valley to the harbor at San Pedro, with the Santa Monica Mountains splitting it along the way, and a few miles can mean a long crawl. Pick a dentist near where you will actually be at appointment time: home, work or school.",
+    "areas": [
+      "Downtown",
+      "Hollywood",
+      "Koreatown",
+      "Silver Lake",
+      "Westwood",
+      "San Pedro"
+    ],
+    "around": "Metro rail and buses, plus LADOT DASH shuttles, serve many corridors. Drivers rely on Interstates 5, 10, 110 and 405 and U.S. Route 101, so allow for congestion."
+  },
+  "lynwood": {
+    "county": "Los Angeles County",
+    "intro": "Small in area and densely settled, Lynwood lies between South Gate and Compton in the southern part of the county. Much of daily life happens along Long Beach Boulevard and Atlantic Avenue. For many households, the practical choice is a dentist close enough to walk to or reach on a single bus.",
+    "areas": [],
+    "around": "Interstate 105 runs through the city with a C Line station at Long Beach Boulevard, and Interstate 710 passes along the east. Metro buses serve major streets."
+  },
+  "manteca": {
+    "county": "San Joaquin County",
+    "intro": "Newer subdivisions have drawn many Bay Area commuters to Manteca, a former farm center south of Stockton. Those who leave before dawn and return in the evening have narrow windows for appointments. Offices with Saturday hours, or visits that group the whole family together, deserve a closer look.",
+    "areas": [],
+    "around": "State Routes 99 and 120 serve the city, with Interstate 5 to the west. Manteca Transit runs local buses, and ACE trains stop at Lathrop/Manteca."
+  },
+  "menifee": {
+    "county": "Riverside County",
+    "intro": "Several older communities, including the retirement enclave of Sun City, came together when Menifee incorporated, and family housing has since expanded around them. Patient needs vary widely from one pocket to the next. Seniors and parents alike should confirm that a practice regularly sees people in their age group.",
+    "areas": [
+      "Sun City",
+      "Quail Valley",
+      "Menifee Lakes"
+    ],
+    "around": "Interstate 215 runs through the middle of the city, with Newport and McCall among the main cross streets. Riverside Transit Agency operates the buses."
+  },
+  "merced": {
+    "county": "Merced County",
+    "intro": "Travelers know Merced as a jumping-off point for Yosemite; residents know it as a county seat in the middle of farm country with a growing University of California campus to the northeast. It also serves smaller nearby towns, so book ahead if your preferred dentist draws patients from a wide area.",
+    "areas": [],
+    "around": "State Route 99 passes through, meeting State Routes 59 and 140. The county's The Bus system provides local routes, and Amtrak's San Joaquins stop in town."
+  },
+  "milpitas": {
+    "county": "Santa Clara County",
+    "intro": "Where the East Bay hands off to Silicon Valley, Milpitas packs tech offices, shopping around the Great Mall and varied residential streets into a modest footprint. Workday traffic swells considerably. Employees may find a midday visit near the office convenient, while residents can often avoid the freeways altogether.",
+    "areas": [],
+    "around": "Interstates 680 and 880 and State Route 237 serve the city. The Milpitas Transit Center connects BART with VTA light rail and buses."
+  },
+  "mission-viejo": {
+    "county": "Orange County",
+    "intro": "A master-planned South County city of hills, cul-de-sacs and a private recreational lake, Mission Viejo has few walkable centers, so most visits mean a short drive. Shopping plazas along the main parkways hold many services. Compare dentists by which plaza sits on your daily loop between home, school and work.",
+    "areas": [],
+    "around": "Interstate 5 runs along the west and the State Route 241 toll road along the east. OCTA buses serve the parkways, with Metrolink at Laguna Niguel/Mission Viejo."
+  },
+  "modesto": {
+    "county": "Stanislaus County",
+    "intro": "Food processing and agriculture underpin the economy of Modesto, the Stanislaus County seat, set between the Tuolumne and Stanislaus rivers. Harvest-season work can be demanding and unpredictable. Patients with changing schedules may want to ask about cancellation policies before committing to a dentist, especially for longer treatment visits.",
+    "areas": [
+      "Downtown",
+      "College Area",
+      "Village One"
+    ],
+    "around": "State Route 99 is the main north-south freeway, joined by State Routes 108 and 132. Stanislaus Regional Transit buses and Amtrak's San Joaquins serve the city."
+  },
+  "moreno-valley": {
+    "county": "Riverside County",
+    "intro": "East of Riverside, with March Air Reserve Base at its southwestern edge, Moreno Valley is a large residential city that has added major warehouse employment. Many people still commute out toward Orange or Los Angeles counties. A weekend or evening slot at a nearby office can keep checkups from slipping.",
+    "areas": [
+      "Sunnymead",
+      "Edgemont",
+      "Sunnymead Ranch"
+    ],
+    "around": "State Route 60 and Interstate 215 are the freeway links. Riverside Transit Agency runs local buses, and Metrolink stops at Moreno Valley/March Field."
+  },
+  "mountain-view": {
+    "county": "Santa Clara County",
+    "intro": "Castro Street gives Mountain View a lively pedestrian heart, while Google and other technology campuses draw crowds north of Highway 101. Plenty of residents are recent arrivals without an established provider. Bike-friendly streets and good rail service mean you can reasonably choose a dentist you can reach without driving.",
+    "areas": [
+      "Old Mountain View",
+      "Shoreline West",
+      "Whisman",
+      "Monta Loma",
+      "Waverly Park"
+    ],
+    "around": "Caltrain stops downtown and at San Antonio, and VTA light rail ends at the downtown station. Drivers use U.S. 101 and State Routes 85 and 237."
+  },
+  "murrieta": {
+    "county": "Riverside County",
+    "intro": "Next door to Temecula in southwest Riverside County, Murrieta grew quickly as families moved in from pricier coastal areas. Long commutes toward San Diego or Orange counties are common. Booking children's visits on a parent's day off, with an office near home, tends to work better than relying on after-work timing.",
+    "areas": [
+      "Historic Downtown",
+      "Murrieta Hot Springs",
+      "Bear Creek"
+    ],
+    "around": "Interstates 15 and 215 merge within the city. Riverside Transit Agency provides bus service along main roads such as Murrieta Hot Springs Road."
+  },
+  "napa": {
+    "county": "Napa County",
+    "intro": "Behind the wine-tourism image is a year-round town where hospitality and vineyard workers keep irregular hours, often busiest on weekends. Weekday appointments may suit them well. The river runs through a revived downtown, and neighborhoods spread west toward Browns Valley and east toward the hills.",
+    "areas": [
+      "Downtown",
+      "Old Town",
+      "Browns Valley",
+      "Alta Heights"
+    ],
+    "around": "State Route 29 is the main highway, with State Routes 121 and 221 also serving town. Vine Transit buses cover Napa and the valley."
+  },
+  "newport-beach": {
+    "county": "Orange County",
+    "intro": "Harbor, peninsula, islands and coastal bluffs give Newport Beach an unusually broken-up map. A dentist in Corona del Mar and one on the Balboa Peninsula can involve quite different drives and parking, particularly in summer. Office towers around Newport Center add another option for people who work there.",
+    "areas": [
+      "Balboa Peninsula",
+      "Balboa Island",
+      "Corona del Mar",
+      "Newport Coast",
+      "Newport Center",
+      "Lido Isle"
+    ],
+    "around": "Pacific Coast Highway runs along the shore, with State Routes 55 and 73 bringing drivers in. OCTA buses serve main corridors."
+  },
+  "norwalk-ca": {
+    "county": "Los Angeles County",
+    "intro": "Norwalk occupies a well-connected spot near the Orange County line, bordering Downey, Santa Fe Springs, Cerritos and Bellflower. Cerritos College sits close by. Since residents travel in every direction for work, it helps to decide whether a dentist near home or one on the way to the freeway fits your week.",
+    "areas": [],
+    "around": "Interstates 5, 605 and 105 all reach the city. The Metro C Line ends here, Metrolink stops at Norwalk/Santa Fe Springs, and Norwalk Transit runs buses."
+  },
+  "oakland": {
+    "county": "Alameda County",
+    "intro": "Neighborhood identity runs deep in Oakland, from the shop-lined streets of Rockridge and Temescal to Fruitvale's busy commercial district and the winding roads of Montclair. Flats and hills have very different transit access. Look for a dentist near your own commercial strip or a BART stop you pass regularly.",
+    "areas": [
+      "Rockridge",
+      "Temescal",
+      "Fruitvale",
+      "Montclair",
+      "Grand Lake",
+      "Downtown"
+    ],
+    "around": "BART lines serve the flatlands and downtown, with AC Transit buses reaching farther. Interstates 580 and 880 and State Routes 24 and 13 carry drivers."
+  },
+  "oceanside": {
+    "county": "San Diego County",
+    "intro": "Camp Pendleton begins at the northern edge of Oceanside, so service members and their families are a large part of the community alongside surfers and retirees. Coverage and relocation timing vary from household to household. Confirm which military dental plans an office accepts before booking.",
+    "areas": [
+      "Downtown",
+      "South Oceanside",
+      "Fire Mountain",
+      "Rancho del Oro",
+      "San Luis Rey"
+    ],
+    "around": "Interstate 5 and State Routes 76 and 78 are the main routes. Oceanside Transit Center brings together COASTER, SPRINTER, Metrolink, Amtrak and buses."
+  },
+  "ontario": {
+    "county": "San Bernardino County",
+    "intro": "An international airport, a huge outlet mall and miles of distribution centers make Ontario a place people stream into for work. Older blocks near Euclid Avenue contrast with the new housing of Ontario Ranch in the south. Whether you live here or only work here shapes which dental office is handiest.",
+    "areas": [
+      "Downtown Ontario",
+      "Ontario Ranch",
+      "Creekside"
+    ],
+    "around": "Interstates 10 and 15 and State Route 60 cross the area. Omnitrans buses serve the city, and Metrolink has an Ontario-East station."
+  },
+  "orange": {
+    "county": "Orange County",
+    "intro": "Antique shops circle the historic Plaza in the city of Orange, where Chapman University students share Old Towne with longtime homeowners. Toward the east the setting turns semi-rural and hilly. Street parking near the Plaza fills quickly, so check whether a downtown dentist has its own lot.",
+    "areas": [
+      "Old Towne",
+      "El Modena",
+      "Orange Park Acres"
+    ],
+    "around": "State Routes 55, 57 and 22 and Interstate 5 surround the city. Metrolink stops in Old Towne, and OCTA buses run along Chapman Avenue and other streets."
+  },
+  "oxnard": {
+    "county": "Ventura County",
+    "intro": "Strawberry fields, a working harbor and beach neighborhoods all fall within Oxnard, the biggest city in Ventura County. Agricultural and port jobs often start early in the day. Households may want a Spanish-speaking dental team or afternoon hours, both easy things to ask about by phone.",
+    "areas": [
+      "Downtown",
+      "RiverPark",
+      "Oxnard Shores",
+      "Seabridge",
+      "La Colonia"
+    ],
+    "around": "U.S. Route 101 and State Route 1 are the key roads. Gold Coast Transit buses, Metrolink and Amtrak meet at the Oxnard Transit Center."
+  },
+  "palmdale": {
+    "county": "Los Angeles County",
+    "intro": "Aerospace plants have long been a pillar of Palmdale, a high-desert city where wide arterials separate one neighborhood from the next. Others here drive over the mountains to the Los Angeles area each day. Keeping dental care local spares families a second long trip, particularly for orthodontic checks that recur often.",
+    "areas": [],
+    "around": "State Route 14 and State Route 138 are the main highways. Metrolink's Antelope Valley Line stops at Palmdale Transportation Center, and AVTA buses fan out from there."
+  },
+  "pasadena": {
+    "county": "Los Angeles County",
+    "intro": "Craftsman bungalows, the Caltech campus and the shopping blocks of Old Pasadena give this city at the foot of the San Gabriels a settled, varied character. Its light rail stations are unusually useful for appointments. Around New Year's, parade closures can complicate travel, so avoid booking along Colorado Boulevard then.",
+    "areas": [
+      "Old Pasadena",
+      "South Lake",
+      "Bungalow Heaven",
+      "Madison Heights",
+      "Linda Vista"
+    ],
+    "around": "The Metro A Line has several stops through town, supplemented by Pasadena Transit buses. Interstate 210, State Route 134 and the 110 parkway bring drivers in."
+  },
+  "perris": {
+    "county": "Riverside County",
+    "intro": "Known for its skydiving center and rail museum nearby, Perris has also added many new homes and distribution warehouses in a valley south of Moreno Valley. Young households are common in the newer tracts. When searching, ask whether a practice sees small children or refers them to a pediatric specialist.",
+    "areas": [],
+    "around": "Interstate 215 and State Route 74 serve the city. Metrolink's 91/Perris Valley Line stops downtown and at Perris-South, alongside Riverside Transit Agency buses."
+  },
+  "pleasanton": {
+    "county": "Alameda County",
+    "intro": "Main Street's restaurants and weekend events anchor Pleasanton, while the Hacienda business park draws office workers to the north end near BART. Residential areas in between lean suburban and family-focused. Youth sports and school calendars fill up fast, making it wise to reserve summer or school-break checkups early.",
+    "areas": [
+      "Downtown",
+      "Hacienda",
+      "Ruby Hill"
+    ],
+    "around": "Interstates 580 and 680 intersect at the city's northwest corner. Dublin/Pleasanton BART stations, ACE trains and Wheels buses provide transit options."
+  },
+  "pomona": {
+    "county": "Los Angeles County",
+    "intro": "Universities, the Fairplex fairgrounds and a downtown arts district give Pomona, on the eastern edge of the county, more variety than its neighbors. Hillside Phillips Ranch feels far removed from the central grid. During the county fair, traffic near the grounds thickens, worth remembering when you set an appointment.",
+    "areas": [
+      "Downtown Arts Colony",
+      "Lincoln Park",
+      "Phillips Ranch",
+      "Ganesha Hills"
+    ],
+    "around": "Interstate 10 and State Routes 57, 60 and 71 serve the city. Metrolink, the Metro A Line at Pomona North and Foothill Transit buses are options."
+  },
+  "rancho-cucamonga": {
+    "county": "San Bernardino County",
+    "intro": "Alta Loma, Cucamonga and Etiwanda merged to form this foothill city, and the north-south slope from the mountains to Interstate 10 still marks different areas. Shopping at Victoria Gardens pulls people eastward. A dentist near your own third of town is usually the easiest habit to keep.",
+    "areas": [
+      "Alta Loma",
+      "Etiwanda",
+      "Cucamonga",
+      "Victoria Gardens"
+    ],
+    "around": "Interstates 10 and 15 and State Route 210 frame the city. Metrolink's San Bernardino Line stops here, and Omnitrans buses run along Foothill Boulevard."
+  },
+  "redding": {
+    "county": "Shasta County",
+    "intro": "For much of far northern California, Redding is where you go for services, which means some patients arrive from small mountain and valley towns well outside city limits. The Sacramento River winds through the middle. If you are traveling in, ask about combining exam and treatment on one day.",
+    "areas": [],
+    "around": "Interstate 5 meets State Routes 299 and 44 here. Redding Area Bus Authority runs local routes for patients who do not drive."
+  },
+  "redlands": {
+    "county": "San Bernardino County",
+    "intro": "Victorian houses and old citrus groves set Redlands apart at the eastern end of the Inland Empire, with a private university near its walkable downtown. Medical employers bring many professionals to the area. Compare dentists close to downtown with those along the freeway, depending on where your day begins and ends.",
+    "areas": [],
+    "around": "Interstate 10 and State Route 210 are the freeway routes. The Arrow train connects downtown with San Bernardino, and Omnitrans buses cover local streets."
+  },
+  "redondo-beach": {
+    "county": "Los Angeles County",
+    "intro": "Locals speak of North and South Redondo almost as separate places, one closer to aerospace and tech offices, the other to the sand, King Harbor and Riviera Village. A narrow strip of Hermosa and Manhattan Beach influences how you get between them. Choose a dental office on your half when possible.",
+    "areas": [
+      "North Redondo",
+      "South Redondo",
+      "Riviera Village",
+      "King Harbor"
+    ],
+    "around": "Pacific Coast Highway serves the south, and Interstate 405 passes east of the north side. Beach Cities Transit buses and the Metro C Line help without a car."
+  },
+  "redwood-city": {
+    "county": "San Mateo County",
+    "intro": "As the San Mateo County seat, Redwood City brings courthouse and government workers downtown, alongside new apartment buildings and the lagoon-side neighborhoods of Redwood Shores. The Shores sit across Highway 101 from everything else. Residents there may find an office nearby, or one in a neighboring city, quicker than downtown.",
+    "areas": [
+      "Downtown",
+      "Redwood Shores",
+      "Woodside Plaza",
+      "Mount Carmel"
+    ],
+    "around": "U.S. 101, Interstate 280 and State Route 84 are the main roads. Caltrain stops downtown, and SamTrans buses connect the neighborhoods."
+  },
+  "rialto": {
+    "county": "San Bernardino County",
+    "intro": "Rialto is a long, narrow city between Fontana and San Bernardino, running north from below Interstate 10 past the 210. Distribution centers provide many local jobs. Because of that shape, an office at the far end may be less convenient than one just across the city line to the east or west.",
+    "areas": [],
+    "around": "Interstate 10 and State Route 210 cross the city. Metrolink's San Bernardino Line stops near Riverside Avenue, and Omnitrans runs the buses."
+  },
+  "richmond": {
+    "county": "Contra Costa County",
+    "intro": "A long bay shoreline, industrial waterfront and neighborhoods ranging from historic Point Richmond to the newer Marina Bay make this East Bay city geographically scattered. The Richmond-San Rafael Bridge also links it to Marin. Look at which part of town an office is in, not just the city on its address.",
+    "areas": [
+      "Point Richmond",
+      "Marina Bay",
+      "Iron Triangle",
+      "Hilltop"
+    ],
+    "around": "Interstates 80 and 580 serve different sides. BART and Amtrak share the Richmond station, AC Transit runs buses, and a ferry sails to San Francisco."
+  },
+  "riverside": {
+    "county": "Riverside County",
+    "intro": "The Mission Inn and a university campus are familiar landmarks in the Inland Empire's county seat, a city that sprawls from the Santa Ana River to hillside neighborhoods and former orange groves. La Sierra and Canyon Crest are a considerable distance apart, so start your dentist search with your own corner of town.",
+    "areas": [
+      "Downtown",
+      "Wood Streets",
+      "Canyon Crest",
+      "Arlington",
+      "La Sierra",
+      "Orangecrest"
+    ],
+    "around": "State Routes 91 and 60 and Interstate 215 are the freeways. Metrolink has Downtown, La Sierra and Hunter Park/UCR stations, and Riverside Transit Agency runs buses."
+  },
+  "roseville": {
+    "county": "Placer County",
+    "intro": "Retail around the Galleria draws shoppers from across the Sacramento region to Roseville, a historic railroad town that has expanded rapidly westward with new family neighborhoods. Weekend congestion near the mall is worth steering around. Newer residents in west Roseville may find offices closer than the established core.",
+    "areas": [
+      "Downtown",
+      "Old Town",
+      "WestPark",
+      "Stoneridge"
+    ],
+    "around": "Interstate 80 and State Route 65 are the main highways. Roseville Transit operates local and commuter buses, and Capitol Corridor trains stop downtown."
+  },
+  "sacramento": {
+    "county": "Sacramento County",
+    "intro": "State government fills downtown on weekdays, giving many workers the choice of a lunchtime appointment near the Capitol instead of one back home in Natomas, the Pocket or East Sacramento. The American and Sacramento rivers funnel traffic over bridges, so consider which side of the water a dentist is on.",
+    "areas": [
+      "Midtown",
+      "East Sacramento",
+      "Land Park",
+      "Natomas",
+      "Oak Park",
+      "Pocket"
+    ],
+    "around": "Interstates 5 and 80, U.S. 50 and State Route 99 meet around the city. SacRT light rail and buses serve downtown and many neighborhoods."
+  },
+  "salinas": {
+    "county": "Monterey County",
+    "intro": "Lettuce and other crops from the surrounding valley shape working life in Salinas, John Steinbeck's hometown and the seat of Monterey County. Field and packing schedules can leave little daytime flexibility. Families may look for Spanish-speaking staff and appointments that can cover several relatives in one afternoon.",
+    "areas": [
+      "Oldtown",
+      "Alisal",
+      "Creekbridge"
+    ],
+    "around": "U.S. Route 101 runs through the city, with State Route 68 toward Monterey and State Route 183 toward Castroville. Monterey-Salinas Transit operates buses."
+  },
+  "san-bernardino": {
+    "county": "San Bernardino County",
+    "intro": "Government offices, a state university on the north side and a major rail history all belong to San Bernardino, set below the mountain highways that climb to Big Bear and Lake Arrowhead. The city is broad. Neighborhoods near Verdemont and those downtown may point you toward quite different dentists.",
+    "areas": [
+      "Downtown",
+      "Verdemont",
+      "Del Rosa"
+    ],
+    "around": "Interstates 215 and 10 and State Route 210 serve the area. Metrolink and Arrow trains meet downtown, and Omnitrans runs buses including the sbX rapid line."
+  },
+  "ventura": {
+    "county": "Ventura County",
+    "intro": "Officially San Buenaventura but called Ventura by nearly everyone, this beach city grew from a Spanish mission and stretches inland along the coast plain toward the Santa Clara River. West-end and east-end errands are separate trips. Residents often pick a dentist in whichever half holds their school or workplace.",
+    "areas": [
+      "Downtown",
+      "Midtown",
+      "Pierpont",
+      "Ventura Keys",
+      "East Ventura"
+    ],
+    "around": "U.S. 101 and State Routes 126 and 33 are the highway links. Gold Coast Transit buses run locally, with Amtrak downtown and Metrolink at Ventura-East."
+  },
+  "san-diego": {
+    "county": "San Diego County",
+    "intro": "Canyons, mesas and bays carve the city into communities that rarely connect in a straight line. Someone in Rancho Bernardo has little reason to drive to Point Loma for a cleaning. Narrow your choices to your own community or work hub, such as Sorrento Valley or downtown, before comparing practices.",
+    "areas": [
+      "North Park",
+      "Hillcrest",
+      "La Jolla",
+      "Pacific Beach",
+      "Mira Mesa",
+      "Rancho Bernardo"
+    ],
+    "around": "Interstates 5, 8, 15 and 805 are the backbone for drivers. MTS buses and the Trolley, including the extension to University City, serve key corridors."
+  },
+  "san-francisco": {
+    "county": "San Francisco County",
+    "intro": "Only about seven miles across, yet hills and parking can make a short trip feel long. Many San Franciscans do not drive at all. A dentist on a direct Muni line from your flat or near your office downtown is often more sustainable than one with a nominally shorter distance.",
+    "areas": [
+      "Mission District",
+      "Sunset",
+      "Richmond District",
+      "Noe Valley",
+      "North Beach",
+      "Marina"
+    ],
+    "around": "Muni buses, light rail and cable cars cover the city, BART runs through the Mission and downtown, and Caltrain arrives from the Peninsula."
+  },
+  "san-jose": {
+    "county": "Santa Clara County",
+    "intro": "Silicon Valley's biggest city is really a patchwork of suburban districts, from Willow Glen's small-town avenue to Evergreen's foothill streets and Berryessa near the BART terminus. Commute traffic can double a crosstown drive. Anchor your search for dental care to your district or your employer's campus.",
+    "areas": [
+      "Willow Glen",
+      "Almaden Valley",
+      "Evergreen",
+      "Berryessa",
+      "Japantown",
+      "Rose Garden"
+    ],
+    "around": "U.S. 101, Interstates 280, 680 and 880 and State Routes 85 and 87 serve drivers. VTA buses and light rail, Caltrain and BART provide transit."
+  },
+  "san-leandro": {
+    "county": "Alameda County",
+    "intro": "Directly south of Oakland, San Leandro combines a bay marina, solid residential neighborhoods such as Estudillo Estates and an industrial belt near the freeway. Two train stations keep it well linked. Riders can often schedule a visit on the way to or from work without a detour.",
+    "areas": [
+      "Estudillo Estates",
+      "Bay-O-Vista",
+      "Washington Manor",
+      "Downtown"
+    ],
+    "around": "Interstates 880 and 580 run on either side of town. BART stops at San Leandro and Bay Fair, and AC Transit buses serve East 14th Street and beyond."
+  },
+  "san-marcos": {
+    "county": "San Diego County",
+    "intro": "Two colleges, Cal State San Marcos and Palomar College, give this inland North County city a large student presence next to hillside family developments like San Elijo Hills. Class timetables and school runs set different schedules. Ask offices which times open up most often if yours is tight.",
+    "areas": [
+      "San Elijo Hills",
+      "Twin Oaks Valley",
+      "Santa Fe Hills"
+    ],
+    "around": "State Route 78 is the main freeway. SPRINTER trains stop at both college campuses and the civic center, and NCTD buses reach other areas."
+  },
+  "san-mateo": {
+    "county": "San Mateo County",
+    "intro": "Midway down the Peninsula, San Mateo offers a dining-rich downtown, the Hillsdale shopping area and residential pockets from shoreline to hills. Workers pass through from both directions and across the nearby bridge. Three rail stops make it realistic to choose a dentist by train access as much as by street address.",
+    "areas": [
+      "Downtown",
+      "Hillsdale",
+      "Baywood",
+      "San Mateo Park",
+      "Shoreview",
+      "North Central"
+    ],
+    "around": "U.S. 101, State Route 92 and Interstate 280 are the highway links. Caltrain stops at San Mateo, Hayward Park and Hillsdale, with SamTrans buses."
+  },
+  "san-ramon": {
+    "county": "Contra Costa County",
+    "intro": "Bishop Ranch, a large business park, brings thousands of office workers into San Ramon by day, while Dougherty Valley on the east side is full of newer homes and schools. Both groups have distinct timing. Employees might book near work; parents usually do better near the children's campus.",
+    "areas": [
+      "Dougherty Valley",
+      "Bishop Ranch",
+      "Twin Creeks"
+    ],
+    "around": "Interstate 680 runs the length of the valley, with Bollinger Canyon Road crossing east. County Connection buses link to BART at Dublin/Pleasanton and Walnut Creek."
+  },
+  "santa-ana": {
+    "county": "Orange County",
+    "intro": "Courts and county offices cluster downtown in Santa Ana, a dense, predominantly Latino city at the center of Orange County. Fourth Street and the historic districts of Floral Park and French Park show its older layers. Bilingual dental teams and walkable locations are priorities for many households here.",
+    "areas": [
+      "Downtown",
+      "Floral Park",
+      "French Park",
+      "Park Santiago",
+      "South Coast Metro"
+    ],
+    "around": "Interstate 5 and State Routes 55 and 22 serve the city. OCTA buses are frequent on major streets, and Metrolink and Amtrak stop at the regional transportation center."
+  },
+  "santa-clara": {
+    "county": "Santa Clara County",
+    "intro": "Chipmakers and software firms sit beside a Jesuit university and Levi's Stadium in Santa Clara, which is encircled largely by San Jose and Sunnyvale. Stadium events can snarl the north end. Check the date before booking up there, or favor an office near the older neighborhoods around the university.",
+    "areas": [
+      "Old Quad",
+      "Rivermark",
+      "Northside"
+    ],
+    "around": "U.S. 101, State Route 237 and the Lawrence and San Tomas expressways are common routes. Caltrain, ACE, Capitol Corridor and VTA offer transit."
+  },
+  "santa-clarita": {
+    "county": "Los Angeles County",
+    "intro": "Valencia, Saugus, Newhall and Canyon Country joined to make one city in the valleys north of the San Fernando Valley. Residents tend to identify with their community, and travel between them can bottleneck on a few cross-valley roads. A nearby dentist helps parents slot visits around school and sports.",
+    "areas": [
+      "Valencia",
+      "Saugus",
+      "Newhall",
+      "Canyon Country"
+    ],
+    "around": "Interstate 5 and State Route 14 link the area to Los Angeles. Santa Clarita Transit buses run locally, and Metrolink's Antelope Valley Line has several stations."
+  },
+  "santa-maria": {
+    "county": "Santa Barbara County",
+    "intro": "Wine grapes, strawberries and vegetables surround Santa Maria, the commercial center for northern Santa Barbara County and nearby parts of San Luis Obispo County. People come in from Orcutt, Guadalupe and farther out. If you travel in for care, morning or late-day slots may suit your work in the fields or elsewhere.",
+    "areas": [],
+    "around": "U.S. Route 101 passes along the east side, with State Routes 135 and 166 also serving town. Santa Maria Regional Transit runs buses."
+  },
+  "santa-monica": {
+    "county": "Los Angeles County",
+    "intro": "Beach tourism, tech and entertainment offices and a longtime renter community share a compact grid on the Westside. Getting in from the east at rush hour is notoriously slow, though moving around within the city is easier on foot, bike or bus. Neighborhood offices often have limited parking, so ask.",
+    "areas": [
+      "Downtown",
+      "Ocean Park",
+      "Montana Avenue",
+      "Sunset Park",
+      "Pico"
+    ],
+    "around": "The Metro E Line runs to downtown Santa Monica from Los Angeles. Big Blue Bus serves the city, and Interstate 10 ends near the beach."
+  },
+  "santa-rosa": {
+    "county": "Sonoma County",
+    "intro": "Sonoma County's seat and service center, Santa Rosa spreads across a plain with hill neighborhoods like Fountaingrove and the broad Rincon and Bennett valleys to the east. Patients also drive in from smaller wine-country towns. Highway 101 divides the city, which matters if you are short on time.",
+    "areas": [
+      "Railroad Square",
+      "Fountaingrove",
+      "Rincon Valley",
+      "Bennett Valley",
+      "Roseland",
+      "Oakmont"
+    ],
+    "around": "U.S. 101 and State Route 12 cross in town. Santa Rosa CityBus and Sonoma County Transit provide buses, and SMART trains stop downtown and in the north."
+  },
+  "simi-valley": {
+    "county": "Ventura County",
+    "intro": "Mountains enclose Simi Valley on all sides, which gives it a self-contained suburban feel just over the pass from the San Fernando Valley. Home to the Reagan Library, it has many residents who commute out of the valley daily. Local appointments on non-commute days often prove simplest.",
+    "areas": [],
+    "around": "State Route 118 runs across the valley and State Route 23 heads toward Thousand Oaks. Metrolink's Ventura County Line stops here, with city buses locally."
+  },
+  "south-gate": {
+    "county": "Los Angeles County",
+    "intro": "Tightly built and strongly family-oriented, South Gate lies southeast of downtown Los Angeles, with Tweedy Boulevard serving as a favorite shopping street. Hollydale sits apart on the far side of Interstate 710. For families with several children, a close-by dentist willing to book them together can cut down on trips.",
+    "areas": [],
+    "around": "Interstate 710 runs along the east and Interstate 105 passes just south. Metro buses and a city-run shuttle serve local streets."
+  },
+  "stockton": {
+    "county": "San Joaquin County",
+    "intro": "An inland seaport on the Delta, Stockton has a downtown waterfront, the University of the Pacific campus and neighborhoods fanning north and south for miles. Waterways and rail lines interrupt some routes. Patients in Weston Ranch or Spanos Park will likely want options on their own end of the city.",
+    "areas": [
+      "Downtown",
+      "Miracle Mile",
+      "Brookside",
+      "Weston Ranch",
+      "Spanos Park"
+    ],
+    "around": "Interstate 5, State Route 99 and State Route 4 are the freeways. San Joaquin RTD buses run locally, and ACE and Amtrak provide rail."
+  },
+  "sunnyvale": {
+    "county": "Santa Clara County",
+    "intro": "Murphy Avenue's restaurant row is the social center of Sunnyvale, a flat Silicon Valley city of mid-century homes, newer apartments and large technology campuses. Many people moved here for a job and are choosing a first local provider. Check network status with your employer's plan before scheduling.",
+    "areas": [
+      "Heritage District",
+      "Cherry Chase",
+      "Ponderosa Park",
+      "Lakewood Village",
+      "Downtown"
+    ],
+    "around": "U.S. 101, State Routes 85 and 237 and Interstate 280 are nearby. Caltrain stops at Sunnyvale and Lawrence, and VTA runs light rail and buses."
+  },
+  "temecula": {
+    "county": "Riverside County",
+    "intro": "Weekend visitors head to the wineries and Old Town, but Temecula's everyday population is largely suburban families, many commuting south toward San Diego. Interstate 15 backups color the schedule. Booking near home outside peak hours, or on a remote-work day, can make dental visits much less of a scramble.",
+    "areas": [
+      "Old Town",
+      "Redhawk",
+      "Harveston",
+      "Paloma del Sol"
+    ],
+    "around": "Interstate 15 is the main artery, with State Route 79 serving the south and east. Riverside Transit Agency operates local buses."
+  },
+  "thousand-oaks": {
+    "county": "Ventura County",
+    "intro": "Oak-dotted open space breaks up the neighborhoods of this Conejo Valley city, which includes Newbury Park to the west and shares the Westlake area with a neighboring town. Biotech is a notable employer. Distances along the valley make it sensible to search near your end rather than citywide.",
+    "areas": [
+      "Newbury Park",
+      "Westlake",
+      "Lynn Ranch"
+    ],
+    "around": "U.S. Route 101 runs through the middle and State Route 23 heads north. Thousand Oaks Transit provides local bus and dial-a-ride service."
+  },
+  "torrance": {
+    "county": "Los Angeles County",
+    "intro": "Large enough to reach from near the 405 to a short stretch of beach, Torrance is a South Bay anchor with substantial employers, a big mall and a quieter historic center in Old Torrance. Many neighbors from surrounding cities come here for services, so popular appointment times can be competitive.",
+    "areas": [
+      "Old Torrance",
+      "Hollywood Riviera",
+      "Walteria",
+      "West Torrance"
+    ],
+    "around": "Interstate 405 crosses the north, Pacific Coast Highway the south, and Hawthorne and Crenshaw boulevards run between. Torrance Transit buses serve the area."
+  },
+  "tracy": {
+    "county": "San Joaquin County",
+    "intro": "Over the Altamont Pass from the Bay Area, Tracy houses a great many people who make that crossing for work. Dawn departures and late returns are common. A practice with extended or Saturday hours, close to home, may be the difference between keeping up with checkups and postponing them.",
+    "areas": [],
+    "around": "Interstates 205, 580 and 5 surround the city. ACE trains run toward San Jose, and Tracer buses cover local routes."
+  },
+  "turlock": {
+    "county": "Stanislaus County",
+    "intro": "Dairies, almond orchards and food processors ring Turlock, while Cal State Stanislaus adds a student population to this Central Valley city. It is compact enough that most trips are short. Students and rural neighbors alike should ask about payment arrangements if they are without dental coverage.",
+    "areas": [],
+    "around": "State Route 99 runs through town and State Route 165 lies to the west. Stanislaus Regional Transit provides buses, and Amtrak stops in nearby Denair."
+  },
+  "tustin": {
+    "county": "Orange County",
+    "intro": "Old Town's early storefronts, the planned slopes of Tustin Ranch and new construction on the former Marine air station sit within a few miles of one another. The result is a mix of long-settled households and recent arrivals. Newcomers to Tustin Legacy may find dentists in adjoining Irvine or Santa Ana just as close.",
+    "areas": [
+      "Old Town Tustin",
+      "Tustin Ranch",
+      "Tustin Legacy"
+    ],
+    "around": "Interstate 5 and State Route 55 serve the city, with toll roads to the east. Metrolink stops at Tustin station, and OCTA buses run on main streets."
+  },
+  "upland": {
+    "county": "San Bernardino County",
+    "intro": "Euclid Avenue's broad, tree-shaded median leads north from Upland's old downtown toward Mount Baldy. The city borders Claremont and Montclair at the county's western edge, so convenient offices may sit across a city or county line. Retirees and families will both want to check parking and accessibility.",
+    "areas": [],
+    "around": "Interstate 10 and State Route 210 run along the south and north. Metrolink stops downtown, and Omnitrans buses operate locally."
+  },
+  "vacaville": {
+    "county": "Solano County",
+    "intro": "Outlet shopping makes Vacaville a familiar freeway stop, though the city is mainly residential, with biotech manufacturing among its employers and Travis Air Force Base close by. Households here may commute toward either Sacramento or the Bay Area. Pick appointment times that fit whichever direction you head.",
+    "areas": [],
+    "around": "Interstate 80 and Interstate 505 meet in the city. City Coach runs local buses, and Capitol Corridor trains stop at Fairfield-Vacaville station."
+  },
+  "vallejo": {
+    "county": "Solano County",
+    "intro": "Naval shipbuilding on Mare Island once defined Vallejo, which sits at the northeast corner of San Pablo Bay amid steep streets and waterfront views. Many residents now work elsewhere in the Bay Area. Ferry commuters might prefer dental visits near the terminal, while others will want one close to home.",
+    "areas": [
+      "Downtown",
+      "Mare Island",
+      "Glen Cove",
+      "Hiddenbrooke"
+    ],
+    "around": "Interstates 80 and 780 and State Route 37 are the road links. SolTrans buses serve the city, and San Francisco Bay Ferry sails from the waterfront."
+  },
+  "victorville": {
+    "county": "San Bernardino County",
+    "intro": "Route 66 passes through Victorville's Old Town, but today the city functions as the retail and service hub of the Victor Valley, drawing patients from surrounding desert communities. Wind, heat and pass closures can disrupt travel. A dentist on your side of the Mojave River keeps the drive manageable.",
+    "areas": [],
+    "around": "Interstate 15, State Route 18 and U.S. 395 serve the area. Victor Valley Transit Authority runs buses, and Amtrak's Southwest Chief stops in town."
+  },
+  "visalia": {
+    "county": "Tulare County",
+    "intro": "Sequoia National Park lies up the road, and farmland lies on every side of Visalia, the county seat of Tulare County. Its walkable downtown and role as a regional center pull in patients from smaller towns. Those coming from a distance may want to cluster family appointments into one visit.",
+    "areas": [],
+    "around": "State Routes 99 and 198 are the principal highways. Visalia Transit operates city buses and offers connections to some nearby communities."
+  },
+  "vista": {
+    "county": "San Diego County",
+    "intro": "Hilly, inland and a few miles from the ocean, Vista has a downtown known for breweries and neighborhoods that range from dense blocks to semi-rural lots. Oceanside, Carlsbad and San Marcos surround much of it. Your nearest dental office could easily be just over one of those borders.",
+    "areas": [],
+    "around": "State Route 78 is the main freeway. SPRINTER light rail stops include Vista Transit Center, where NCTD bus routes also connect."
+  },
+  "west-covina": {
+    "county": "Los Angeles County",
+    "intro": "Suburban streets climb into the South Hills in West Covina, an eastern San Gabriel Valley city centered on its mall district beside the freeway. A varied, multigenerational community lives here. Callers can ask about languages spoken and whether older relatives can be seen the same day as children.",
+    "areas": [],
+    "around": "Interstate 10 runs through the city, with State Route 57 to the east. Foothill Transit buses serve local streets, and Metrolink is available in Covina and Baldwin Park."
+  },
+  "westminster": {
+    "county": "Orange County",
+    "intro": "Bolsa Avenue forms the heart of Little Saigon, making Westminster a cultural center for Vietnamese Americans from well beyond its borders. Patients who prefer to discuss treatment in Vietnamese can ask offices about it directly. Weekends around the shopping plazas get crowded, especially near Lunar New Year.",
+    "areas": [],
+    "around": "Interstate 405 and State Route 22 serve the city, with Beach Boulevard running north-south. OCTA buses travel Bolsa, Westminster Boulevard and other streets."
+  },
+  "whittier": {
+    "county": "Los Angeles County",
+    "intro": "Uptown's older shopfronts and a private liberal arts college give Whittier, against the Puente Hills, a distinct small-town center. Much of the surrounding area carries a Whittier mailing address without being in the city. Verify an office's actual location so the drive matches what you expected.",
+    "areas": [
+      "Uptown Whittier",
+      "Friendly Hills",
+      "Whittwood"
+    ],
+    "around": "Interstate 605 passes to the west and Whittier Boulevard is the main thoroughfare. Metro and local buses serve the city, with Metrolink at the nearby Norwalk/Santa Fe Springs station."
+  }
+}

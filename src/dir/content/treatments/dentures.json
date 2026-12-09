@@ -1,0 +1,124 @@
+{
+  "name": "Dentures",
+  "tagline": "Removable teeth for some or all of your mouth",
+  "summary": "Dentures replace missing teeth with a removable plate you can clean outside your mouth. Getting a comfortable fit takes several visits and a period of practice.",
+  "metaTitle": "Dentures: Full, Partial and Implant Options",
+  "metaDescription": "Understand denture types, the fitting process, how to eat and speak with new teeth, daily cleaning and when a reline is needed.",
+  "intro": [
+    "Dentures give back chewing surfaces, support for lips and cheeks and a fuller smile. A complete denture replaces every tooth in a jaw. A partial denture fills gaps and clasps around the teeth you still have.",
+    "They are a practical option for many people, and no jaw surgery is needed for the basic kind. They do not behave exactly like natural teeth, so patience helps. Knowing what to expect makes the early weeks less frustrating."
+  ],
+  "facts": [
+    {
+      "value": "Several visits",
+      "label": "To measure and fit"
+    },
+    {
+      "value": "Out at night",
+      "label": "Gives gums a rest"
+    },
+    {
+      "value": "Yearly exam",
+      "label": "Even with no teeth left"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Types you can choose from",
+      "body": [
+        "Your remaining teeth, bone and budget steer the choice."
+      ],
+      "list": [
+        "Conventional complete: made after gums have healed from extractions",
+        "Immediate: placed the day teeth are removed, with refitting later",
+        "Partial: a framework of metal or resin that fills in between natural teeth",
+        "Implant overdenture: snaps onto implants for a firmer hold, but is still removable"
+      ]
+    },
+    {
+      "h2": "The first few weeks",
+      "body": [
+        "New dentures often feel bulky. You may notice extra saliva, odd-sounding words or sore spots. Reading aloud helps your tongue learn its new space.",
+        "Start with soft foods cut small, and chew on both sides at once to keep the plate steady. Schedule adjustments for sore areas. Do not file or bend the denture yourself."
+      ]
+    },
+    {
+      "h2": "Daily care",
+      "body": [
+        "Rinse after eating. Brush the denture each day with a soft brush and a cleanser made for dentures, since many toothpastes are too abrasive. Hold it over a towel or a basin of water in case it slips.",
+        "Soak it overnight as directed so it keeps its shape. Avoid very hot water. Brush your gums, tongue and any remaining teeth, and rinse off cleaning solutions before putting the denture back."
+      ]
+    },
+    {
+      "h2": "If teeth still need to come out",
+      "body": [
+        "Extractions change the plan and the timeline. With a conventional denture, you wait for the gums to heal before the final fitting. That can take a few months. An immediate denture avoids a toothless period, but it is made before the jaw has changed shape.",
+        "In the first days after extractions, your dentist may ask you to keep an immediate denture in so it acts like a bandage. Follow those directions even though nightly removal is the usual habit later. Expect checks, soft linings and a reline as swelling goes down."
+      ]
+    },
+    {
+      "h2": "Fit changes and what drives price",
+      "body": [
+        "The jaw slowly shrinks after teeth are gone, most quickly in the first months after extraction. A reline reshapes the inside surface, and eventually a new denture is needed. A loose one can rub sores and speed bone wear.",
+        "Cost reflects the type, materials, number of teeth, extractions, implants and later relines. Plans may replace a denture only after a set number of years."
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Exam and plan",
+      "text": "Your mouth and bone are checked, and any teeth that cannot stay are identified."
+    },
+    {
+      "title": "Impressions and bite",
+      "text": "Molds or scans and bite records capture your jaw shape and facial height."
+    },
+    {
+      "title": "Wax try-in",
+      "text": "You preview tooth color, position and how your lips are supported."
+    },
+    {
+      "title": "Delivery",
+      "text": "The finished denture is seated and pressure points are relieved."
+    },
+    {
+      "title": "Adjustments",
+      "text": "Short follow-ups fine-tune comfort as your mouth adapts."
+    }
+  ],
+  "questions": [
+    "Are any of my teeth worth keeping to support a partial?",
+    "Would two or more implants make a real difference for my lower jaw?",
+    "How many adjustments and relines are included in the fee?",
+    "What will I look like on the day of extractions?",
+    "Can the denture be marked or copied in case it is lost?"
+  ],
+  "faqs": [
+    {
+      "q": "Do I need adhesive?",
+      "a": "A well-made denture may not need it. A small amount can add confidence, but heavy use often points to a poor fit. Follow the label and avoid overuse. Clean away old adhesive from both the denture and your gums each day."
+    },
+    {
+      "q": "Why is the lower denture harder to wear?",
+      "a": "The lower jaw offers less surface and has a moving tongue and cheek muscles around it. Implants can add stability. Learning to keep it seated with your tongue and cheeks also takes time and practice."
+    },
+    {
+      "q": "Can a broken denture be fixed?",
+      "a": "Often, yes. Bring all the pieces to a dentist. Home glue can distort the fit and may contain unsafe chemicals. Until then, do not wear a cracked denture, which can cut your gums."
+    },
+    {
+      "q": "Can I sleep in them?",
+      "a": "Taking them out at night is usually advised. Wearing them around the clock raises the chance of irritation, fungal infection and lung infection in frail adults."
+    },
+    {
+      "q": "Which mouth changes need prompt attention?",
+      "a": "See a dentist for a sore or lump lasting two weeks, white or red patches or swelling. A swallowed or inhaled partial is an emergency; call 911."
+    }
+  ],
+  "provider": "General dentists and prosthodontists make dentures, with help from dental lab technicians. A few states also license denturists to provide certain dentures.",
+  "related": [
+    "all-on-4-implants",
+    "tooth-extraction",
+    "dental-bridges"
+  ]
+}

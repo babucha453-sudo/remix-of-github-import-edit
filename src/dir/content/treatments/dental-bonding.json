@@ -1,0 +1,118 @@
+{
+  "name": "Dental Bonding",
+  "tagline": "Tooth-colored resin that repairs small flaws",
+  "summary": "Bonding shapes a putty-like resin onto a tooth to fix chips, small gaps or stains. It is usually finished in one visit and often keeps most of your enamel.",
+  "metaTitle": "Dental Bonding: Uses, Steps and Care",
+  "metaDescription": "How dental bonding repairs chips and gaps, how long a visit takes, where it falls short and how to keep the resin from staining or breaking.",
+  "intro": [
+    "Dental bonding uses a composite resin, the same family of material found in many white fillings. The dentist sculpts it directly on your tooth and hardens it with a special light. No lab is involved.",
+    "It works well for modest changes. A chipped front corner, a slim space between two teeth, a short tooth or a spot of discoloration are typical uses. It can also cover a root exposed by gum recession."
+  ],
+  "facts": [
+    {
+      "value": "1 visit",
+      "label": "Usual for a few teeth"
+    },
+    {
+      "value": "30 to 60 min",
+      "label": "Rough time per tooth"
+    },
+    {
+      "value": "Often no shot",
+      "label": "Numbing is rarely needed"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Where resin shines and where it does not",
+      "body": [
+        "The strong points are speed and gentleness. Little drilling is needed unless decay is being removed. A damaged edge can often be patched later without redoing the whole thing.",
+        "Resin is not as hard as porcelain or natural enamel. It is a weaker choice for large breaks, for biting edges under heavy force or for big color changes. In those cases a veneer, onlay or crown may hold up better."
+      ]
+    },
+    {
+      "h2": "Is your tooth a good fit?",
+      "body": [
+        "Bonding needs a clean, sound surface to grip. Decay or gum trouble nearby should be treated first. The area also has to stay dry while the resin is placed, which is harder when a break runs under the gum.",
+        "Your bite matters just as much. If the lower teeth strike the new edge every time you close, it is more likely to chip. People who grind or who have an edge-to-edge bite should hear about that risk up front.",
+        "Gaps have limits too. Closing a wide space with resin can make teeth look too broad. In that case, moving the teeth may give a more natural result."
+      ]
+    },
+    {
+      "h2": "Keeping it looking good",
+      "body": [
+        "Composite can pick up color from coffee, tea, red wine and tobacco. Be extra careful for the first day or two if your dentist suggests it.",
+        "Avoid using bonded teeth as tools. Biting fingernails, ice, pens or packaging can snap off an edge. If you grind at night, a guard can lower the strain. Brush, floss and keep regular visits so the edges can be checked for new decay."
+      ]
+    },
+    {
+      "h2": "Color matching and whitening",
+      "body": [
+        "The resin shade is chosen to blend with the teeth around it. It will not lighten with bleaching later. If you want whiter teeth overall, whiten first and allow the shade to settle before bonding."
+      ]
+    },
+    {
+      "h2": "How the fee is figured",
+      "body": [
+        "Offices usually charge by tooth or by surface. Size of the repair, how much shaping the look requires and whether decay is involved all affect the amount. A plan may help pay for a repair after damage but decline work chosen only for appearance."
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Shade selection",
+      "text": "The dentist compares resin colors against your teeth, ideally before they dry out."
+    },
+    {
+      "title": "Surface preparation",
+      "text": "The area is roughened slightly and treated with a mild etching gel and bonding liquid."
+    },
+    {
+      "title": "Sculpting",
+      "text": "Resin is added in thin layers and shaped to the right outline."
+    },
+    {
+      "title": "Light curing",
+      "text": "A bright blue light hardens each layer within seconds."
+    },
+    {
+      "title": "Finishing",
+      "text": "The tooth is trimmed, your bite is checked and the surface is polished."
+    }
+  ],
+  "questions": [
+    "Is the chip small enough for resin, or would it likely break again?",
+    "Will any healthy enamel be removed?",
+    "How should I bite into hard foods with a repaired front tooth?",
+    "Can you polish out stains if they appear?",
+    "What is your policy if the bonding comes off soon after the visit?"
+  ],
+  "faqs": [
+    {
+      "q": "How long does bonding last?",
+      "a": "It often serves for several years before needing repair or replacement. The spot on the tooth, your bite and your habits make a large difference. Ask for the edges to be checked at each exam so small flaws can be smoothed early."
+    },
+    {
+      "q": "Is bonding the same as a veneer?",
+      "a": "No. A bonded repair is built by hand at the chair, often on just part of a tooth. A porcelain veneer is a made-to-fit shell covering the front. Some dentists also make full veneers out of resin."
+    },
+    {
+      "q": "Will my tooth be sensitive?",
+      "a": "Mild sensitivity can happen and tends to fade. A high spot that hits first when you close should be adjusted."
+    },
+    {
+      "q": "Can children have bonding?",
+      "a": "Yes. It is often used for a child's chipped tooth because it saves tooth structure and can be changed as the child grows. Very young children may need extra help to stay still."
+    },
+    {
+      "q": "I just chipped a tooth. How fast should I be seen?",
+      "a": "Call within a day or so for a small chip that does not hurt. Seek care the same day if there is pain, bleeding from the tooth, a pink or red center or looseness."
+    }
+  ],
+  "provider": "General dentists routinely do bonding, and pediatric dentists use it for children's teeth. No specialist is needed for most repairs.",
+  "related": [
+    "dental-veneers",
+    "dental-fillings",
+    "teeth-whitening"
+  ]
+}

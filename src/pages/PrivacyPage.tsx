@@ -119,8 +119,8 @@ Email: ${supportEmail}`
   return (
     <PageLayout>
       <SEOHead
-        title={seoContent?.meta_title || "Privacy Policy | AppointPanda Data Protection"}
-        description={seoContent?.meta_description || "Learn how AppointPanda collects, uses, and protects your personal information. Read our comprehensive privacy policy for patients and dental professionals."}
+        title={"Privacy Policy | AppointPanda Data Protection"}
+        description={"Learn how AppointPanda collects, uses, and protects your personal information. Read our comprehensive privacy policy for patients and dental professionals."}
         canonical="/privacy/"
         keywords={['privacy policy', 'data protection', 'dental privacy', 'appointpanda privacy']}
       />

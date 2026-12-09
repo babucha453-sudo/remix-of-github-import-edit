@@ -1,0 +1,242 @@
+{
+  "ansonia": {
+    "county": "New Haven County",
+    "intro": "Small and hilly, Ansonia lines the Naugatuck River between Derby and Seymour, with brass-era factory buildings still visible downtown. Residents often cross into neighboring Valley towns for everyday errands. It makes sense to widen a dentist search to those neighbors, since the distances involved are short.",
+    "areas": [],
+    "around": "Route 8 runs through the Valley beside the river. Metro-North's Waterbury Branch stops downtown, and local buses connect with Derby and Seymour."
+  },
+  "bridgeport": {
+    "county": "Fairfield County",
+    "intro": "Connecticut's big harbor city on Long Island Sound has neighborhoods with strong identities, from boat-lined Black Rock to the residential North End. Many languages are spoken across its blocks. Families comparing dental offices may want to check which accept their state or employer coverage and who can interpret if needed.",
+    "areas": ["Black Rock", "North End", "East Side", "East End", "South End", "Brooklawn"],
+    "around": "I-95, Route 8 and Route 25 serve the city. Metro-North and Amtrak stop downtown, and Greater Bridgeport Transit buses cover the neighborhoods."
+  },
+  "bristol": {
+    "county": "Hartford County",
+    "intro": "Clockmaking built Bristol, and these days the name is more often linked with ESPN and the Lake Compounce amusement park. It is a spread-out city of residential hills west of New Britain. Shift workers, including those on broadcast schedules, may value an office that opens early or closes late.",
+    "areas": ["Forestville", "Federal Hill", "Edgewood", "Chippens Hill"],
+    "around": "Route 6, Route 72, Route 69 and Route 229 are the main roads. CTtransit buses link Bristol with surrounding towns."
+  },
+  "cheshire": {
+    "county": "New Haven County",
+    "intro": "Known for gardens, greenhouses and a rail trail along the old canal route, Cheshire is a predominantly residential town between Waterbury, Meriden and Hamden. Households here tend to drive everywhere. Parents may find it convenient to book siblings back to back at a practice near the schools or along Route 10.",
+    "areas": [],
+    "around": "Route 10 is the central spine, with Routes 42 and 70 crossing it. I-84 and I-691 are within easy reach."
+  },
+  "cromwell": {
+    "county": "Middlesex County",
+    "intro": "Tucked between Middletown and Rocky Hill on the west bank of the Connecticut River, Cromwell is a compact suburb with a golf tournament course at TPC River Highlands. Its residents often work in Hartford or Middletown, so there is a fair choice to make between booking near home or near the job.",
+    "areas": [],
+    "around": "I-91 and Route 9 meet here, and Route 372 crosses town. Driving is the usual way to get to appointments."
+  },
+  "danbury": {
+    "county": "Fairfield County",
+    "intro": "Near the New York border, this former hat-making center now draws shoppers and workers from a wide area and has notably international neighborhoods, including a well-established Brazilian community. Cross-border commuters should check how their plan treats Connecticut providers, and anyone more comfortable in Portuguese or Spanish can ask when booking.",
+    "areas": ["Mill Plain", "Germantown", "King Street", "Beaver Brook"],
+    "around": "I-84 and US 7 are the main highways. Metro-North's Danbury Branch ends downtown, and HARTransit runs local buses across the city."
+  },
+  "derby": {
+    "county": "New Haven County",
+    "intro": "Squeezed around the point where the Naugatuck River meets the Housatonic, Derby covers very little ground. That compactness means a dental office on the far side of town is still not far away, and patients can reasonably include Shelton, Ansonia or Orange in their search.",
+    "areas": [],
+    "around": "Route 8 and Route 34 pass through. The Derby-Shelton station on Metro-North's Waterbury Branch and local buses offer alternatives to driving."
+  },
+  "east-hartford": {
+    "county": "Hartford County",
+    "intro": "Jet engines have long been the signature industry here, directly across the river from downtown Hartford, with Pratt & Whitney a major presence. Neighborhoods are modest and practical. Plant and shift workers may want appointment times that fit around early starts, ideally somewhere that does not require crossing a bridge at rush hour.",
+    "areas": ["Burnside", "Mayberry Village", "Silver Lane", "Hockanum"],
+    "around": "I-84, Route 2 and US 5 run through town. CTtransit buses connect to downtown Hartford and Manchester for those without a car."
+  },
+  "enfield": {
+    "county": "Hartford County",
+    "intro": "Up against the Massachusetts line, Enfield looks both south to Hartford and north to Springfield. Thompsonville, the old carpet-mill village by the river, differs noticeably from the shopping corridors near the interstate. If your work or insurance is tied to Massachusetts, confirm that a Connecticut dentist participates.",
+    "areas": ["Thompsonville", "Hazardville", "Scitico"],
+    "around": "I-91 is the main north-south route, with US 5, Route 190 and Route 220 serving local trips. CTtransit buses run toward Hartford."
+  },
+  "fairfield-ct": {
+    "county": "Fairfield County",
+    "intro": "Beaches, two universities and three train stations give Fairfield several different rhythms at once. Daily New York-line commuters leave early, while students at Fairfield and Sacred Heart often need care only during term. Match appointment hours to your own pattern, and note that Southport and Greenfield Hill sit apart from the busy Post Road.",
+    "areas": ["Southport", "Greenfield Hill", "Stratfield", "Fairfield Beach"],
+    "around": "Metro-North serves Southport, Fairfield and Fairfield-Black Rock. I-95, the Merritt Parkway and US 1 carry drivers, with the Post Road the busiest local stretch."
+  },
+  "glastonbury": {
+    "county": "Hartford County",
+    "intro": "Orchards and old farmhouses survive in South Glastonbury even as the town's northern end functions as a busy Hartford suburb. The distance between the two is considerable. Families with school-age children usually weigh drive time from their side of town and after-school availability when picking a dental practice.",
+    "areas": ["South Glastonbury", "East Glastonbury", "Buckingham", "Addison"],
+    "around": "Route 2 provides the quick link to Hartford, while Routes 3 and 17 serve local travel. Most residents drive to appointments."
+  },
+  "greenwich": {
+    "county": "Fairfield County",
+    "intro": "At Connecticut's southwestern tip, Greenwich borders New York's Westchester County and sends many residents into Manhattan by rail. Its villages range from waterfront Old Greenwich to wooded backcountry estates. Commuters sometimes weigh a dentist near work against one near home; for children, a village office close to school usually wins.",
+    "areas": ["Cos Cob", "Old Greenwich", "Riverside", "Byram", "Glenville"],
+    "around": "The New Haven Line stops at Greenwich, Cos Cob, Riverside and Old Greenwich. I-95, the Merritt Parkway and US 1 are the main roads."
+  },
+  "groton": {
+    "county": "New London County",
+    "intro": "Submarines define much of life in this town on the east side of the Thames, home to a Navy base and the Electric Boat shipyard. Service families arrive and transfer often. New arrivals should bring dental records and confirm their coverage, particularly if dependents will be seen off base.",
+    "areas": ["City of Groton", "Mystic", "Noank", "Poquonnock Bridge", "Groton Long Point"],
+    "around": "I-95, US 1 and Route 12 are the principal roads. SEAT buses link Groton with New London and other nearby towns."
+  },
+  "hamden": {
+    "county": "New Haven County",
+    "intro": "Sleeping Giant's ridgeline watches over the northern part of Hamden, while the southern end blends into New Haven's city streets. Quinnipiac University adds a student population. Because the town is long and narrow, someone near Mount Carmel and someone near the city line may be better served by different offices.",
+    "areas": ["Whitneyville", "Spring Glen", "Mount Carmel", "Highwood"],
+    "around": "Whitney Avenue and Dixwell Avenue are the main north-south streets, and the Wilbur Cross Parkway crosses town. CTtransit buses run into New Haven."
+  },
+  "hartford": {
+    "county": "Hartford County",
+    "intro": "The state capital fills with office and government workers by day, while its residential neighborhoods keep their own Puerto Rican, West Indian and other community ties. Where you spend weekdays matters: a downtown employee might prefer a lunch-hour cleaning, and a parent in the South End a spot near home.",
+    "areas": ["Asylum Hill", "West End", "Frog Hollow", "South End", "Parkville", "Blue Hills"],
+    "around": "I-84 and I-91 meet downtown. CTtransit buses and CTfastrak serve the city, with Amtrak and Hartford Line trains at Union Station."
+  },
+  "manchester": {
+    "county": "Hartford County",
+    "intro": "Silk mills once made this town east of the river famous, and its historic mill district now sits not far from the large retail area at Buckland Hills. Both ends draw visitors from surrounding towns. Check whether an office is by the shops or in a quieter neighborhood before judging how easy parking will be.",
+    "areas": ["Buckland", "Highland Park", "Manchester Green"],
+    "around": "I-84 and I-384 give fast access. CTtransit buses connect Manchester with East Hartford and downtown Hartford, an option for patients who do not drive."
+  },
+  "meriden": {
+    "county": "New Haven County",
+    "intro": "Halfway along the corridor between Hartford and New Haven, Meriden combines a rebuilding downtown with the traprock hills and tower of Hubbard Park. The central location means some residents commute north and others south. A dentist near an interstate exit or the train station can work well for either direction.",
+    "areas": [],
+    "around": "I-91, I-691 and the Wilbur Cross Parkway converge here. Hartford Line and Amtrak trains stop downtown, and CTtransit runs local buses."
+  },
+  "middletown-ct": {
+    "county": "Middlesex County",
+    "intro": "Wesleyan University sits just uphill from a wide, walkable Main Street that runs beside the Connecticut River. Outlying sections like Westfield and Maromas feel almost rural by comparison. Students can often manage a downtown appointment on foot; others will want a place with parking and an easy turn off Route 9.",
+    "areas": ["Westfield", "South Farms", "Maromas", "North End"],
+    "around": "Route 9, Route 66 and Route 17 are the main roads, with I-91 close by. River Valley Transit operates local buses."
+  },
+  "milford": {
+    "county": "New Haven County",
+    "intro": "An extended shoreline strings together beach neighborhoods on one side of town, while the Post Road carries a nearly continuous run of businesses inland. New Haven and Bridgeport are both within commuting range. Beach-area residents may want to account for summer traffic and the crawl along US 1 when booking.",
+    "areas": ["Devon", "Woodmont", "Walnut Beach"],
+    "around": "I-95, the Merritt Parkway and US 1 cross the city. Metro-North stops downtown, and local buses run along the Post Road."
+  },
+  "naugatuck": {
+    "county": "New Haven County",
+    "intro": "Rubber manufacturing left its mark on this borough just south of Waterbury, where steep neighborhoods look down on the river valley. Naugatuck is mainly residential, with many people working in nearby cities. Evening hours, and whether a hillside office has convenient parking, are worth checking before the first visit.",
+    "areas": ["Union City", "Millville", "Straitsville"],
+    "around": "Route 8 is the main highway, with Routes 63 and 68. Waterbury Branch trains stop downtown, and local buses connect to Waterbury."
+  },
+  "new-britain": {
+    "county": "Hartford County",
+    "intro": "Tool and hardware factories earned it the nickname Hardware City, and Polish shops around Broad Street remain a point of pride alongside a large Puerto Rican community. Central Connecticut State University adds students. Asking which languages are spoken at a dental office can make a first visit noticeably easier here.",
+    "areas": ["Little Poland", "Belvedere", "Walnut Hill"],
+    "around": "Route 9 and Route 72 serve the city, with I-84 nearby. CTfastrak runs from downtown to Hartford, supported by CTtransit local routes."
+  },
+  "new-haven": {
+    "county": "New Haven County",
+    "intro": "Yale and the hospitals shape much of the city's daily traffic, yet neighborhoods such as Fair Haven or Westville have an identity well apart from campus. Newcomers on student plans and long-time residents face different coverage questions. Settle that first, then choose among offices you can reach without hunting for downtown parking.",
+    "areas": ["East Rock", "Westville", "Fair Haven", "Wooster Square", "Dixwell", "East Shore"],
+    "around": "I-95 and I-91 meet in the city. CTtransit buses radiate from the Green, and trains stop at Union Station and State Street."
+  },
+  "new-london": {
+    "county": "New London County",
+    "intro": "Ferries, trains and a deep harbor crowd into a small city at the mouth of the Thames, which also hosts Connecticut College and the Coast Guard Academy. Students and cadets rotate through each year. Short distances mean most residents can compare several nearby dental offices without a long trip.",
+    "areas": [],
+    "around": "I-95 crosses the river here. SEAT buses serve the city, and Union Station handles Shore Line East and Amtrak trains."
+  },
+  "newington": {
+    "county": "Hartford County",
+    "intro": "Just southwest of Hartford, Newington is a settled suburb of postwar streets, with the Berlin Turnpike forming a busy commercial edge. Many households include working parents commuting a short distance. Practices along the Turnpike are easy to spot, though turning across it at rush hour takes patience.",
+    "areas": [],
+    "around": "The Berlin Turnpike and Route 175 carry much of the traffic. CTfastrak stations and CTtransit buses connect with Hartford and New Britain."
+  },
+  "norwalk-ct": {
+    "county": "Fairfield County",
+    "intro": "From the restored brick blocks of South Norwalk to the wooded lanes of Silvermine, this coastal city covers varied ground. Rowayton feels like a village of its own. Rail commuters sometimes book near a station for early slots, while families farther north usually find the Route 7 side handier.",
+    "areas": ["South Norwalk", "East Norwalk", "Rowayton", "Silvermine", "Cranbury", "West Norwalk"],
+    "around": "I-95, the Merritt Parkway and US 7 are the key highways. Metro-North serves South Norwalk, East Norwalk, Rowayton and Merritt 7."
+  },
+  "norwich": {
+    "county": "New London County",
+    "intro": "The Yantic and Shetucket rivers join here to form the Thames, and the city's separate mill villages still reflect that water-powered past. Casino employment nearby means plenty of residents work nights or weekends. Look for dental hours that suit a rotating schedule, and check distance from your own village.",
+    "areas": ["Norwichtown", "Taftville", "Yantic", "Greeneville"],
+    "around": "I-395, Route 2, Route 32 and Route 82 serve the city. SEAT buses connect downtown with the villages and surrounding towns."
+  },
+  "rocky-hill": {
+    "county": "Hartford County",
+    "intro": "Dinosaur tracks preserved in a state park are the local claim to fame in this riverside suburb south of Wethersfield. Condominiums and newer developments have brought many working adults who commute to Hartford or Middletown. For them, a dentist close to an I-91 exit can fit neatly into the start or end of a day.",
+    "areas": [],
+    "around": "I-91, Route 99, Route 3 and Route 160 are the main roads. CTtransit buses run toward Hartford, though many patients drive."
+  },
+  "shelton": {
+    "county": "Fairfield County",
+    "intro": "Facing Derby across the Housatonic, Shelton has an old riverfront downtown, corporate office buildings along Bridgeport Avenue and open land out in White Hills. It is very much a driving city. Employees in the office corridor might choose a nearby weekday appointment, whereas residents farther out may prefer something around Huntington.",
+    "areas": ["Huntington", "White Hills", "Pine Rock Park", "Downtown Shelton"],
+    "around": "Route 8 is the main highway, with Route 110 following the river. The closest rail stop is Derby-Shelton across the bridge."
+  },
+  "southington": {
+    "county": "Hartford County",
+    "intro": "Apple orchards, a ski hill at Mount Southington and a revived town center sit within one sizable community southwest of New Britain. Plantsville and Milldale keep distinct village identities. Households tend to look for a family-friendly arrangement where parents and children can be seen close to home on the same afternoon.",
+    "areas": ["Plantsville", "Milldale", "Marion"],
+    "around": "I-84, I-691 and Route 10 provide most access. Driving is the practical choice for getting to local appointments from most neighborhoods."
+  },
+  "stamford": {
+    "county": "Fairfield County",
+    "intro": "Corporate towers give downtown a big-city feel, but North Stamford remains wooded and low-density just a few miles away. A great many people commute in, and others ride to New York. Decide whether you want care beside the office or near home, since peak-hour traffic between the two can be slow.",
+    "areas": ["Downtown", "Springdale", "Glenbrook", "Shippan", "North Stamford", "The Cove"],
+    "around": "I-95 and the Merritt Parkway cross the city. Metro-North and Amtrak serve the Stamford Transportation Center, and the New Canaan Branch stops at Glenbrook and Springdale."
+  },
+  "stratford": {
+    "county": "Fairfield County",
+    "intro": "Sikorsky helicopters and a Shakespeare-minded name belong to the town where the Housatonic reaches Long Island Sound. Lordship sits out on its own peninsula near the airport. Residents there and in the northern Oronoque section are far enough apart that a shared town name says little about which office is convenient.",
+    "areas": ["Lordship", "Paradise Green", "Oronoque", "Putney"],
+    "around": "I-95, the Merritt Parkway and Route 113 serve the town. Metro-North stops at Stratford station, and local buses link to Bridgeport."
+  },
+  "torrington": {
+    "county": "Litchfield County",
+    "intro": "As a commercial center for the northwestern hills, Torrington draws patients from small rural towns that have few services of their own. Its downtown includes the restored Warner Theatre. Those driving in should leave extra time in winter and might combine a checkup with other errands.",
+    "areas": ["Torringford", "Burrville", "Downtown Torrington"],
+    "around": "Route 8 ends its expressway stretch nearby, while Route 4 and US 202 cross the city. Local bus service is limited, so most patients drive."
+  },
+  "trumbull": {
+    "county": "Fairfield County",
+    "intro": "Quiet residential streets spread north of Bridgeport, broken up by parkland along the Pequonnock River and a large shopping mall. Trumbull is a town many families choose for its schools. Late-afternoon openings go quickly in places like this, so book children's visits well ahead of school breaks.",
+    "areas": ["Long Hill", "Nichols", "Trumbull Center"],
+    "around": "Route 25, Route 8 and the Merritt Parkway give access from all directions. Some Greater Bridgeport Transit routes reach town."
+  },
+  "vernon": {
+    "county": "Tolland County",
+    "intro": "Rockville, the hilltop mill center within Vernon, has dense older housing that contrasts with the newer neighborhoods and plazas near the highway. East of Hartford and on the way to the University of Connecticut, the town sees steady through traffic. Choose by which of those two settings is nearer to you.",
+    "areas": ["Rockville", "Talcottville", "Vernon Center"],
+    "around": "I-84 is the main link west to Hartford, with Routes 30, 31 and 83 for local travel. CTtransit offers some bus service."
+  },
+  "wallingford": {
+    "county": "New Haven County",
+    "intro": "A boarding school campus, a traditional center and the village of Yalesville all fit into this town just north of New Haven's suburbs. It has industry along the interstate as well as farmland. Residents with jobs in New Haven or Meriden may compare dentists at either end of the commute.",
+    "areas": ["Yalesville", "East Wallingford", "Downtown Wallingford"],
+    "around": "I-91, the Wilbur Cross Parkway and US 5 run through town. Hartford Line trains stop at the Wallingford station near the town center."
+  },
+  "waterbury": {
+    "county": "New Haven County",
+    "intro": "Brass once poured out of the Naugatuck Valley's largest city, whose neighborhoods climb steep hills on every side of the highway interchange. Each has its own character, from Town Plot to Bunker Hill. Getting across the center can be slow, particularly during roadwork, so a neighborhood dentist has obvious appeal.",
+    "areas": ["Town Plot", "Bunker Hill", "East End", "Brooklyn", "Overlook"],
+    "around": "I-84 and Route 8 intersect downtown. CTtransit buses fan out from the Green, and Metro-North's Waterbury Branch ends at the station."
+  },
+  "west-hartford": {
+    "county": "Hartford County",
+    "intro": "West Hartford Center and Blue Back Square give this inner suburb a walkable core that pulls in visitors from around the region. Elsewhere it is tree-lined and residential. An appointment near the center can be paired with errands, though weekend and dinner-hour parking there fills up.",
+    "areas": ["West Hartford Center", "Elmwood", "Bishops Corner"],
+    "around": "I-84 runs along the southern side. CTfastrak stops near Elmwood, and CTtransit buses travel into Hartford along the main east-west avenues."
+  },
+  "west-haven": {
+    "county": "New Haven County",
+    "intro": "Miles of public shoreline and the University of New Haven's campus distinguish West Haven from the bigger city next door. Savin Rock's amusement-park days are remembered along the waterfront. Students and year-round residents alike can usually look across the line into New Haven if their preferred hours are not available locally.",
+    "areas": ["Allingtown", "West Shore", "Savin Rock"],
+    "around": "I-95 crosses the city, and Metro-North stops at West Haven station. CTtransit buses connect the city with downtown New Haven."
+  },
+  "wethersfield": {
+    "county": "Hartford County",
+    "intro": "Colonial-era houses line Old Wethersfield, one of the state's earliest English settlements, while mid-century neighborhoods and the Silas Deane Highway make up everyday life beyond it. Hartford is next door. Residents thus have a choice between a hometown practice and one near a downtown job, depending on when they can get away.",
+    "areas": [],
+    "around": "I-91, Route 3, Route 99 and the Berlin Turnpike serve the town. CTtransit buses run into Hartford along the main corridors."
+  },
+  "windsor": {
+    "county": "Hartford County",
+    "intro": "North of Hartford, at the meeting of the Farmington and Connecticut rivers, sits a town with a historic center and a sizable employment area around Day Hill Road. Daytime office workers add to demand. Residents who want early appointments should say so when calling, particularly in the Windsor Center and Wilson areas.",
+    "areas": ["Windsor Center", "Wilson", "Poquonock"],
+    "around": "I-91, Route 159, Route 75 and Route 218 are the main roads. Hartford Line trains stop in Windsor Center, and CTtransit runs buses."
+  }
+}

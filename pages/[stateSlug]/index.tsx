@@ -1,198 +1,141 @@
-import type { GetStaticProps, GetStaticPaths } from "next";
-import type { DehydratedState } from "@tanstack/react-query";
-import { dehydrate, HydrationBoundary, QueryClient } from "@tanstack/react-query";
-import StatePage from "@/pages/StatePage";
-import { createClient } from '@supabase/supabase-js';
-import { fetchSeoPageContent } from '@/hooks/useSeoPageContent';
+import type { GetStaticPaths, GetStaticProps } from 'next';
+import { Frame } from '@/dir/chrome';
+import { SEOHead } from '@/components/seo/SEOHead';
+import { A, Card, Columns, Crumbs, Faq, LinkCloud, Meters, Radar, SearchBar, WeekChart } from '@/dir/parts';
+import { getAllHours, getIndex, getTreatments, statsFor, topCities, cityLink, type CityLink, type Stats } from '@/dir/data';
+import { DAY, searchCities } from '@/dir/server';
+import { STATE_GUIDES, type StateGuide } from '@/dir/content/states';
+import { SPECIALTIES, MIN_LOCAL_MATCHES, specialtyOf, type SpecialtyKey } from '@/dir/specialty';
 
 type Props = {
-  dehydratedState: DehydratedState;
-  stateSlug: string;
-  stateData: any;
-  citiesData: any[];
+  slug: string; name: string; abbr: string; guide: StateGuide; stats: Stats;
+  top: CityLink[]; all: CityLink[];
+  cities: ReturnType<typeof searchCities>; treatments: { slug: string; name: string }[];
+  focus: { key: SpecialtyKey; label: string; plural: string; cities: CityLink[] }[];
 };
 
-// Create server-side Supabase client
-const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL || '';
-const supabaseKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY || '';
-
-// Hardcoded state slugs as fallback
-const HARDCODED_STATES = ['ca', 'ma', 'ct', 'nj'];
-
-// Get all state slugs for static generation
-export const getStaticPaths: GetStaticPaths = async () => {
-  const supabase = createClient(supabaseUrl, supabaseKey);
-  
-  try {
-    const { data: states } = await supabase
-      .from('states')
-      .select('slug')
-      .eq('is_active', true);
-    
-    const dbPaths = (states || []).map((state: any) => ({
-      params: { stateSlug: state.slug },
-    }));
-    
-    // Always include hardcoded states in paths
-    const hardcodedPaths = HARDCODED_STATES.map(slug => ({ params: { stateSlug: slug } }));
-    
-    // Merge and deduplicate
-    const allPathsMap = new Map();
-    [...hardcodedPaths, ...dbPaths].forEach(p => {
-      allPathsMap.set(p.params.stateSlug, p);
-    });
-    
-    console.log(`[ISR] Generating ${allPathsMap.size} state pages`);
-    
-    return {
-      paths: Array.from(allPathsMap.values()),
-      fallback: 'blocking',
-    };
-  } catch (error) {
-    console.error('[ISR] Error fetching states:', error);
-    return { 
-      paths: HARDCODED_STATES.map(slug => ({ params: { stateSlug: slug } })),
-      fallback: 'blocking' 
-    };
-  }
-};
-
-// Hardcoded state data as fallback
-const HARDCODED_STATE_DATA: Record<string, any> = {
-  'ca': { id: 'ca', name: 'California', slug: 'ca', abbreviation: 'CA' },
-  'ma': { id: 'ma', name: 'Massachusetts', slug: 'ma', abbreviation: 'MA' },
-  'ct': { id: 'ct', name: 'Connecticut', slug: 'ct', abbreviation: 'CT' },
-  'nj': { id: 'nj', name: 'New Jersey', slug: 'nj', abbreviation: 'NJ' },
-};
-
-// ISR: Revalidate every 60 seconds
-export const getStaticProps: GetStaticProps<Props> = async ({ params }) => {
-  const stateSlug = params?.stateSlug as string;
-  
-  if (!stateSlug) {
-    return { notFound: true };
-  }
-
-  const supabase = createClient(supabaseUrl, supabaseKey);
-  const queryClient = new QueryClient();
-
-  try {
-    // Fetch state data
-    const { data: state } = await supabase
-      .from('states')
-      .select('*')
-      .eq('slug', stateSlug)
-      .eq('is_active', true)
-      .single();
-
-    // If not found in DB, use hardcoded fallback
-    const stateData = state || HARDCODED_STATE_DATA[stateSlug];
-    
-    if (!stateData) {
-      console.log(`[ISR] State not found: ${stateSlug}`);
-      return { notFound: true };
-    }
-
-    // Fetch cities in this state (empty array if DB fails)
-    let cities: any[] = [];
-    try {
-      const { data: citiesData } = await supabase
-        .from('cities')
-        .select('*')
-        .eq('state_id', stateData.id)
-        .eq('is_active', true)
-        .order('name');
-      cities = citiesData || [];
-    } catch (e) {
-      console.log(`[ISR] Could not fetch cities for ${stateSlug}`);
-    }
-
-    // Fetch clinics in this state (empty array if DB fails)
-    let clinics: any[] = [];
-    try {
-      const { data: clinicsData } = await supabase
-        .from('clinics')
-        .select('*, city:cities(name, slug)')
-        .eq('state_id', stateData.id)
-        .eq('is_active', true)
-        .order('rating', { ascending: false })
-        .limit(20);
-      clinics = clinicsData || [];
-    } catch (e) {
-      console.log(`[ISR] Could not fetch clinics for ${stateSlug}`);
-    }
-
-    // Prefetch data
-    await queryClient.prefetchQuery({
-      queryKey: ['state', stateSlug],
-      queryFn: () => stateData,
-    });
-
-    await queryClient.prefetchQuery({
-      queryKey: ['cities-by-state', stateData.id],
-      queryFn: () => cities,
-    });
-
-    await queryClient.prefetchQuery({
-      queryKey: ['clinics-by-state', stateData.id],
-      queryFn: () => clinics,
-    });
-
-    const seoSlug = `${stateSlug}`;
-    await queryClient.prefetchQuery({
-      queryKey: ['seo-page-content', seoSlug],
-      queryFn: () => fetchSeoPageContent(seoSlug, supabase),
-    });
-
-    return {
-      props: {
-        dehydratedState: dehydrate(queryClient),
-        stateSlug,
-        stateData,
-        citiesData: cities,
-      },
-      revalidate: 3600,
-    };
-  } catch (error) {
-    console.error(`[ISR] Error fetching state ${stateSlug}:`, error);
-    
-    // Fallback to hardcoded data on error
-    const fallbackState = HARDCODED_STATE_DATA[stateSlug];
-    if (fallbackState) {
-      await queryClient.prefetchQuery({
-        queryKey: ['state', stateSlug],
-        queryFn: () => fallbackState,
-      });
-      
-      await queryClient.prefetchQuery({
-        queryKey: ['cities-by-state', fallbackState.id],
-        queryFn: () => [],
-      });
-      
-      await queryClient.prefetchQuery({
-        queryKey: ['clinics-by-state', fallbackState.id],
-        queryFn: () => [],
-      });
-      
-      return {
-        props: {
-          dehydratedState: dehydrate(queryClient),
-          stateSlug,
-          stateData: fallbackState,
-          citiesData: [],
-        },
-        revalidate: 3600,
-      };
-    }
-    
-    return { notFound: true };
-  }
-};
-
-export default function StatePageWrapper({ dehydratedState, stateData, citiesData, stateSlug }: Props) {
+export default function StatePage({ slug, name, abbr, guide, stats, top, all, cities, treatments, focus }: Props) {
+  const n = (v: number) => v.toLocaleString('en-US');
   return (
-    <HydrationBoundary key={stateSlug} state={dehydratedState}>
-      <StatePage initialState={stateData} initialCities={citiesData} />
-    </HydrationBoundary>
+    <Frame>
+      <SEOHead title={guide.title} description={guide.description} canonical={`/${slug}`} />
+      <div className="x-wrap">
+        <div className="x-hero">
+          <Crumbs items={[{ name: 'Home', href: '/' }, { name, href: `/${slug}` }]} />
+          <h1 className="x-h1">Dentists in {name}, <em>city by city</em></h1>
+          <p className="x-lead">{guide.lead}</p>
+          <SearchBar cities={cities} treatments={treatments} />
+        </div>
+
+        <div className="x-window">
+          <div className="x-window-head">
+            <h2>{name} <em>in numbers</em></h2>
+            <div className="x-chips">
+              <span className="x-chip solid">{n(stats.total)} practices</span>
+              <span className="x-chip solid">{all.length} cities</span>
+              <span className="x-chip solid">{n(stats.claimed)} claimed</span>
+            </div>
+          </div>
+          <div className="x-grid">
+            <Card span={4} title={`Open each day in ${abbr}`} sub={`Of ${n(stats.withHours)} practices with listed hours`}>
+              <WeekChart perDay={stats.perDay} />
+            </Card>
+            <Card span={4} title="Largest city listings" sub="Practices per city">
+              <Columns items={top.slice(0, 5).map((c) => ({ label: c.name, value: c.count }))} />
+            </Card>
+            <Card span={4} title="Practices by focus" sub="Where the practice name states a specialty">
+              <Radar items={stats.specialties.slice(0, 6)} />
+            </Card>
+            <Card span={7} title="Early, late and weekend care" sub={`Across ${name}`}>
+              <Meters total={stats.withHours} items={[
+                { label: 'Open by 8am on a weekday', value: stats.early },
+                { label: 'Open until 6pm or later', value: stats.evening },
+                { label: 'Open Saturday', value: stats.saturday },
+                { label: 'Open Sunday', value: stats.sunday },
+              ]} />
+            </Card>
+            <section className="x-card x-c5 x-feature">
+              <div>
+                <h3>Start with {top[0]?.name}</h3>
+                <p>The biggest set of {name} listings: {top[0]?.count} practices, followed by {top[1]?.name} ({top[1]?.count}) and {top[2]?.name} ({top[2]?.count}).</p>
+              </div>
+              {top[0] && <A className="x-btn" href={top[0].href}>Dentists in {top[0].name}</A>}
+            </section>
+          </div>
+        </div>
+
+        <section className="x-section">
+          <h2>Seeing a dentist in {name}</h2>
+          <div className="x-two">
+            <div className="x-prose">
+              {guide.sections.map((s) => (
+                <div key={s.h2}>
+                  <h2>{s.h2}</h2>
+                  {s.body.map((p) => <p key={p}>{p}</p>)}
+                </div>
+              ))}
+            </div>
+            <aside className="x-aside">
+              {focus.map((f) => (
+                <div className="x-card" key={f.key}>
+                  <h3>{f.label} in {abbr}</h3>
+                  <p className="x-sub">Cities with the most {f.plural}</p>
+                  <div className="x-chips">
+                    {f.cities.map((c) => <A key={c.href} className="x-chip solid" href={c.href}>{c.name} {c.count}</A>)}
+                  </div>
+                </div>
+              ))}
+            </aside>
+          </div>
+        </section>
+
+        <section className="x-section">
+          <h2>All {name} cities</h2>
+          <p className="x-note">The number is how many practices are listed.</p>
+          <LinkCloud items={all.map((c) => ({ href: c.href, label: c.name, note: String(c.count) }))} />
+        </section>
+
+        <Faq heading={`${name} dental questions`} items={guide.faqs} />
+      </div>
+    </Frame>
   );
 }
+
+export const getStaticPaths: GetStaticPaths = async () => ({
+  paths: Object.keys(STATE_GUIDES).map((stateSlug) => ({ params: { stateSlug } })),
+  fallback: 'blocking',
+});
+
+export const getStaticProps: GetStaticProps<Props> = async ({ params }) => {
+  const slug = String(params?.stateSlug);
+  if (!STATE_GUIDES[slug]) return { notFound: true };
+  const [index, hours, treatments] = await Promise.all([getIndex(), getAllHours(), getTreatments()]);
+  const state = index.states.find((s) => s.slug === slug);
+  if (!state) return { notFound: true };
+  const inState = index.cities.filter((c) => c.stateSlug === slug);
+  const clinics = inState.flatMap((c) => index.byCity.get(c.id) ?? []);
+
+  const focus = (['orthodontics', 'pediatric', 'surgery'] as SpecialtyKey[]).map((key) => {
+    const s = SPECIALTIES.find((x) => x.key === key)!;
+    const list = inState
+      .map((c) => ({ c, count: (index.byCity.get(c.id) ?? []).filter((k) => specialtyOf(k.name).includes(key)).length }))
+      .filter((x) => x.count >= MIN_LOCAL_MATCHES)
+      .sort((a, b) => b.count - a.count)
+      .slice(0, 6)
+      .map((x) => ({ ...cityLink(index, x.c), count: x.count }));
+    const treatment = key === 'orthodontics' ? 'braces' : key === 'pediatric' ? 'pediatric-dentistry' : 'dental-implants';
+    return { key, label: s.label, plural: s.plural, cities: list.map((l) => ({ ...l, href: `${l.href}/${treatment}` })) };
+  }).filter((f) => f.cities.length);
+
+  return {
+    props: {
+      slug, name: state.name, abbr: state.abbr, guide: STATE_GUIDES[slug],
+      stats: statsFor(clinics, hours),
+      top: topCities(index, slug, 6),
+      all: inState.map((c) => cityLink(index, c)).filter((c) => c.count > 0).sort((a, b) => a.name.localeCompare(b.name)),
+      cities: searchCities(index).filter((c) => c.value.startsWith(`${slug}/`)),
+      treatments, focus,
+    },
+    revalidate: DAY,
+  };
+};

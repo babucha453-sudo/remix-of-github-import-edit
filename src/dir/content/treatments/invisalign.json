@@ -1,0 +1,121 @@
+{
+  "name": "Invisalign",
+  "tagline": "Straightening teeth with removable clear trays",
+  "summary": "Invisalign is a trademarked brand of clear aligners that move teeth in small stages. Results depend on your case and on wearing the trays as directed, usually most of the day and night.",
+  "metaTitle": "Invisalign Clear Aligners: A Patient Guide",
+  "metaDescription": "How Invisalign clear aligners work, who they may suit, daily wear and cleaning rules, retainers and questions to ask before starting.",
+  "intro": [
+    "Instead of brackets and wires, clear aligner treatment uses a series of thin plastic trays. Each one is shaped slightly differently from the last. Wearing them in order nudges your teeth toward a planned position.",
+    "Invisalign is one well-known brand, made by Align Technology. Other clear aligner systems exist, and your provider can tell you which they use and why.",
+    "The appeal is easy to see. The trays are hard to notice and come out for meals and brushing. That freedom is also the catch, because progress rests largely on your own habits."
+  ],
+  "facts": [
+    {
+      "value": "20-22 hours",
+      "label": "Typical daily wear"
+    },
+    {
+      "value": "1-2 weeks",
+      "label": "Common time per tray"
+    },
+    {
+      "value": "Retainers",
+      "label": "Needed after treatment"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "What aligners can and cannot handle",
+      "body": [
+        "Aligners are often used for crowding, gaps and many mild to moderate bite problems. Some movements are harder to achieve with plastic, such as large rotations or major changes to how the jaws meet. Braces, or a mix of both, may work better then.",
+        "Teeth and gums need to be healthy before anything moves. Untreated decay or gum disease should be dealt with first.",
+        "Age alone does not rule anyone out. Adults often choose this route. Existing crowns, bridges or implants need special planning, since an implant will not move the way a natural tooth does."
+      ]
+    },
+    {
+      "h2": "Daily routine with trays",
+      "body": [
+        "The trays only work while they are on your teeth. Skipping hours adds up and can leave teeth behind schedule."
+      ],
+      "list": [
+        "Remove them to eat and to drink anything except plain water",
+        "Brush before putting them back so sugar is not trapped",
+        "Clean them as instructed and keep them away from hot water",
+        "Store them in the case, not in a napkin",
+        "Keep your previous tray in case the current one is lost"
+      ]
+    },
+    {
+      "h2": "Extras you might not expect",
+      "body": [
+        "Many plans include small tooth-colored bumps, called attachments, bonded to some teeth. They give the plastic something to grip. You may also wear elastics. In some cases a tiny amount of enamel is smoothed between teeth to make room.",
+        "Speech can sound a little different for a few days. Pressure and tenderness are common after switching trays. Possible risks include root shortening, gum irritation and changes in bite, which is why check-ins matter.",
+        "Ask what happens if teeth stop following the plan. The provider may rescan your mouth and order a new set of trays, which adds time."
+      ]
+    },
+    {
+      "h2": "Cost and the do-it-yourself question",
+      "body": [
+        "Price depends on how complex the movement is, how many trays are needed, whether refinements are included and your provider and area. Some dental plans have a separate orthodontic benefit. Ask what the quote covers, including retainers.",
+        "Be careful with aligners sold without an in-person exam. Moving teeth without X-rays and a gum check can miss problems that make tooth movement harmful."
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Consultation and records",
+      "text": "The provider examines your mouth, takes photos and X-rays and scans or takes impressions of your teeth."
+    },
+    {
+      "title": "Digital planning",
+      "text": "Software maps the intended movements. You can often preview the goal, though a preview is not a guarantee."
+    },
+    {
+      "title": "Fitting",
+      "text": "You receive the first trays, practice taking them in and out and have any attachments placed."
+    },
+    {
+      "title": "Progress checks",
+      "text": "Periodic visits or remote photo reviews confirm the teeth are tracking with the plan."
+    },
+    {
+      "title": "Refine and retain",
+      "text": "Extra trays may fine-tune the result. A retainer then holds the teeth in place."
+    }
+  ],
+  "questions": [
+    "Is my case a good match for aligners, or would braces be more predictable?",
+    "About how long might treatment take for me?",
+    "Will I need attachments, elastics or enamel smoothing?",
+    "Are refinement trays and replacement trays part of the fee?",
+    "What retainer schedule will I follow afterward?"
+  ],
+  "faqs": [
+    {
+      "q": "How long does treatment take?",
+      "a": "It ranges from several months for small changes to well over a year for more involved ones. Your estimate can change if teeth respond slowly or trays are not worn enough."
+    },
+    {
+      "q": "Can I chew gum with aligners in?",
+      "a": "No. Gum sticks to the plastic. Take the trays out for gum and meals, then clean your teeth before reinserting them."
+    },
+    {
+      "q": "What if I lose a tray?",
+      "a": "Contact your provider. Depending on timing, you may be told to go back to the previous tray or move ahead to the next one."
+    },
+    {
+      "q": "Can teenagers use them?",
+      "a": "Some can. Success depends on tooth development and on the teen wearing the trays reliably, which the orthodontist will consider."
+    },
+    {
+      "q": "Will my teeth stay straight forever?",
+      "a": "Teeth tend to drift back over time. Wearing a retainer as directed, often long term at night, is what protects the result."
+    }
+  ],
+  "provider": "Orthodontists specialize in moving teeth and correcting bites. Many general dentists with clear aligner training also provide this treatment, often for less complex cases.",
+  "related": [
+    "braces",
+    "teeth-whitening",
+    "smile-makeover"
+  ]
+}

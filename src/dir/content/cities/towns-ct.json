@@ -1,0 +1,291 @@
+{
+ "avon": {
+  "county": "Hartford County",
+  "intro": "Avon is a Farmington Valley suburb west of Hartford, set against the long ridge of Talcott Mountain. Shops and offices line West Main Street, and the mountain crossing toward West Hartford is something residents factor in when choosing where to go.",
+  "areas": [],
+  "around": "U.S. 44 and Route 10 meet in town. Rush-hour traffic on Route 44 over Avon Mountain can be slow, and most offices have their own lots."
+ },
+ "berlin": {
+  "county": "Hartford County",
+  "intro": "Berlin is a central Connecticut town made up of sections with their own identities, long known to drivers for the Berlin Turnpike. A Berlin, Kensington or East Berlin address may each point to a different part of the same town.",
+  "areas": [
+   "Kensington",
+   "East Berlin",
+   "Worthington Ridge"
+  ],
+  "around": "The Berlin Turnpike (U.S. 5/Route 15) and Route 372 are key roads. Berlin station serves Hartford Line and Amtrak trains."
+ },
+ "bethel": {
+  "county": "Fairfield County",
+  "intro": "Bethel, the birthplace of showman P. T. Barnum, has a walkable downtown on Greenwood Avenue. It sits beside Danbury, so residents can choose between a small-town center near home and the larger spread of offices next door.",
+  "areas": [],
+  "around": "Routes 53 and 302 meet downtown, with Interstate 84 close by. Metro-North's Danbury Branch stops at Bethel, near the shops and municipal parking."
+ },
+ "bloomfield": {
+  "county": "Hartford County",
+  "intro": "Bloomfield borders Hartford's north side and stretches from a compact center to wooded land at Penwood State Park. Corporate campuses bring commuters in by day, while residents tend to look around the center or along Cottage Grove Road.",
+  "areas": [],
+  "around": "Routes 178, 187, 189 and 218 cross the town. CTtransit buses run to Hartford, and parking at suburban office buildings is generally simple."
+ },
+ "bolton": {
+  "county": "Tolland County",
+  "intro": "Bolton is a small, hilly town east of Manchester with lakes and the rocky cut known as Bolton Notch. Local services are few, so many households fold dental visits into trips to Manchester or Vernon.",
+  "areas": [],
+  "around": "Interstate 384, U.S. 6, U.S. 44 and Route 85 serve the town. You will need a car, and hilly stretches can be tricky in winter weather."
+ },
+ "bozrah": {
+  "county": "New London County",
+  "intro": "Bozrah is a very small rural town just west of Norwich, with the old mill village of Fitchville among its few focal points. Residents realistically look to Norwich, Colchester or Lebanon as well, since choices within town are limited.",
+  "areas": [],
+  "around": "Route 82 and Route 163 are the local roads, and Route 2 provides faster travel toward Hartford or Norwich. Driving is effectively the only option."
+ },
+ "branford": {
+  "county": "New Haven County",
+  "intro": "Branford is a shoreline town east of New Haven, with a town green, beach neighborhoods and the rocky Thimble Islands offshore. Villages such as Stony Creek sit well away from the Route 1 businesses, adding a few minutes to errands.",
+  "areas": [
+   "Stony Creek",
+   "Short Beach",
+   "Indian Neck",
+   "Pine Orchard"
+  ],
+  "around": "Interstate 95 and U.S. 1 are the main routes. Shore Line East trains stop at Branford, and parking near the green can be busy at midday."
+ },
+ "brookfield": {
+  "county": "Fairfield County",
+  "intro": "Brookfield lies between Candlewood Lake and Lake Lillinonah, north of Danbury. Its business activity is concentrated along Federal Road, which residents know well, while the historic center on higher ground remains much quieter.",
+  "areas": [],
+  "around": "U.S. 7, U.S. 202, Route 25 and Interstate 84 serve the town. Expect to drive, and allow for congestion along Federal Road on weekends."
+ },
+ "cos-cob": {
+  "county": "Fairfield County",
+  "intro": "Cos Cob is a section of Greenwich on the Mianus River, remembered for the art colony where American Impressionists painted. A short commercial stretch on East Putnam Avenue gives it a neighborhood feel distinct from Greenwich Avenue downtown.",
+  "areas": [],
+  "around": "Cos Cob station is on Metro-North's New Haven Line. U.S. 1 and Interstate 95 pass through, and shop parking along Putnam Avenue is limited at busy hours."
+ },
+ "darien": {
+  "county": "Fairfield County",
+  "intro": "Darien is a coastal Fairfield County town with a compact downtown on the Post Road and many New York commuters. Appointment times early or late in the day can be in demand, which is worth raising when contacting an office.",
+  "areas": [
+   "Noroton",
+   "Noroton Heights",
+   "Tokeneke"
+  ],
+  "around": "Metro-North serves Darien and Noroton Heights stations. Interstate 95 and U.S. 1 run across town, with permit rules covering much of the station parking."
+ },
+ "east-haven": {
+  "county": "New Haven County",
+  "intro": "East Haven is a residential shoreline town bordering New Haven, with its own town beach and a historic green. Main Street and Frontage Road carry much of the commerce, close enough to New Haven that residents often consider both.",
+  "areas": [],
+  "around": "Interstate 95, U.S. 1, Route 80 and Route 142 are the routes to know. CTtransit buses connect with New Haven, and most storefronts have lots."
+ },
+ "east-lyme": {
+  "county": "New London County",
+  "intro": "East Lyme takes in the beach village of Niantic, with its boardwalk, and the inland Flanders area. Since people often identify with the village name, search both Niantic and East Lyme when looking for an office nearby.",
+  "areas": [
+   "Niantic",
+   "Flanders",
+   "Giants Neck"
+  ],
+  "around": "Interstate 95, Interstate 395, Route 156 and Route 161 serve the town. Summer traffic builds around Niantic's Main Street and the road to Rocky Neck State Park."
+ },
+ "farmington": {
+  "county": "Hartford County",
+  "intro": "Farmington is known for its historic village, Hill-Stead Museum, Miss Porter's School and the UConn Health campus. The town also includes the separate mill village of Unionville, so check which end an office is on before booking.",
+  "areas": [],
+  "around": "Interstate 84 and Routes 4 and 10 are the main roads. Route 4 gets congested near the village at peak times, so build in a margin."
+ },
+ "gales-ferry": {
+  "county": "New London County",
+  "intro": "Gales Ferry is a village in the town of Ledyard, on the east bank of the Thames River, with ties to the Harvard-Yale boat race. It is chiefly residential, and many people head to Groton or Norwich for a wider range of services.",
+  "areas": [],
+  "around": "Route 12 follows the river and is the main approach. A car is the practical way to appointments, with straightforward parking at roadside businesses."
+ },
+ "kensington": {
+  "county": "Hartford County",
+  "intro": "Kensington is a village section of the town of Berlin, with local businesses along Farmington Avenue. It reads as a neighborhood center in its own right, and nearby New Britain and Southington are within a short drive.",
+  "areas": [],
+  "around": "Routes 71 and 372 serve the village, and the Berlin Turnpike is not far. Berlin's rail station, close by, has Hartford Line service."
+ },
+ "litchfield": {
+  "county": "Litchfield County",
+  "intro": "Litchfield is a hill town recognized for its green, white clapboard houses and the site of one of the nation's first law schools. Rural villages surround the center, and weekend visitors can make the green busy in foliage season.",
+  "areas": [
+   "Bantam",
+   "Northfield",
+   "East Litchfield",
+   "Milton"
+  ],
+  "around": "U.S. 202, Route 63 and Route 118 are the main roads. There is no train, so drive, and watch for time limits when parking around the green."
+ },
+ "middlebury": {
+  "county": "New Haven County",
+  "intro": "Middlebury is a leafy town west of Waterbury, home to Lake Quassapaug and the Quassy amusement park. Its small center and office parks near the highway offer local options, with Waterbury and Southbury close for others.",
+  "areas": [],
+  "around": "Interstate 84 and Routes 63, 64 and 188 cross the town. Driving is usual, and offices typically provide parking on the property."
+ },
+ "monroe": {
+  "county": "Fairfield County",
+  "intro": "Monroe is a suburban town north of Bridgeport and Trumbull, with a traditional green and the Stepney area at its northern end. Most commercial addresses sit along Route 25 or Route 111, where residents run their everyday errands.",
+  "areas": [],
+  "around": "Routes 25, 59, 110 and 111 are the principal roads. No passenger rail stops in town, and Route 25 can back up during the evening commute."
+ },
+ "mystic": {
+  "county": "New London County",
+  "intro": "Mystic is a village split between the towns of Groton and Stonington, famous for the Seaport Museum and its drawbridge. An office with a Mystic address may be on either side of the river, which matters when the bridge opens for boats.",
+  "areas": [],
+  "around": "Interstate 95, U.S. 1 and Route 27 lead in, and Amtrak stops at Mystic station. Downtown parking is scarce in summer, so arrive early."
+ },
+ "new-canaan": {
+  "county": "Fairfield County",
+  "intro": "New Canaan is an affluent residential town known for mid-century modern architecture, including Philip Johnson's Glass House. Elm Street and its neighboring blocks make a compact downtown where many professional services are within a few minutes' walk of each other.",
+  "areas": [],
+  "around": "The New Canaan Branch of Metro-North ends downtown and also stops at Talmadge Hill. The Merritt Parkway and Routes 106, 123 and 124 serve drivers."
+ },
+ "newtown": {
+  "county": "Fairfield County",
+  "intro": "Newtown is a geographically large town recognized by the tall flagpole standing in the middle of Main Street. Villages such as Sandy Hook have their own centers, so a dentist on one side may not be convenient from another.",
+  "areas": [
+   "Sandy Hook",
+   "Hawleyville",
+   "Botsford",
+   "Dodgingtown"
+  ],
+  "around": "Interstate 84 and Routes 25, 34 and 302 are the main roads. Plan to drive; the flagpole intersection and school-hour traffic can slow trips through the center."
+ },
+ "north-haven": {
+  "county": "New Haven County",
+  "intro": "North Haven is a suburb on the Quinnipiac River with large retail areas near Universal Drive and quieter residential hills. Its easy highway access means patients from surrounding towns find it reachable, while locals may favor offices along Washington Avenue.",
+  "areas": [],
+  "around": "Interstate 91, the Wilbur Cross Parkway, U.S. 5 and Route 22 serve the town. CTtransit buses run toward New Haven, and plaza parking is plentiful."
+ },
+ "old-saybrook": {
+  "county": "Middlesex County",
+  "intro": "Where the Connecticut River meets Long Island Sound, Old Saybrook has a busy Main Street and summer beach neighborhoods. It serves as a shopping stop for the lower river valley, and its pace picks up considerably from June to August.",
+  "areas": [
+   "Saybrook Point",
+   "Cornfield Point",
+   "Knollwood",
+   "Fenwick"
+  ],
+  "around": "Interstate 95, U.S. 1 and Route 154 are the key roads. Shore Line East and Amtrak trains stop at Old Saybrook station."
+ },
+ "orange": {
+  "county": "New Haven County",
+  "intro": "The town of Orange, west of New Haven, pairs a quiet residential interior and town green with heavy commercial development along the Boston Post Road. It is easy to confuse with Orange in New Jersey or California, so confirm the state when searching.",
+  "areas": [],
+  "around": "U.S. 1, Interstate 95 and the Wilbur Cross Parkway give access. The Post Road is congested at shopping peaks, and driving is how most people get around."
+ },
+ "plainville": {
+  "county": "Hartford County",
+  "intro": "Plainville is a small, flat town tucked among Bristol, New Britain, Farmington and Southington. Its downtown is modest and its neighbors are close, making it reasonable to compare offices across several town lines when looking for a convenient time.",
+  "areas": [],
+  "around": "Routes 10, 72 and 177 run through town, with Interstate 84 nearby. CTtransit buses offer some service, though most patients drive."
+ },
+ "plantsville": {
+  "county": "Hartford County",
+  "intro": "Plantsville is a village within the town of Southington, clustered where older brick and frame buildings line West Main and South Main streets. Antique shops and local businesses give it a defined center separate from downtown Southington.",
+  "areas": [],
+  "around": "Route 10 passes through, and Interstate 84 and Interstate 691 are close. A linear rail trail runs nearby, but expect to arrive at appointments by car."
+ },
+ "portland": {
+  "county": "Middlesex County",
+  "intro": "Portland faces Middletown across the Connecticut River and once supplied the brownstone used in many East Coast buildings. Main Street holds the local shops, and residents often cross the bridge when they want more choice in services.",
+  "areas": [],
+  "around": "Routes 17 and 66 are the main roads, with the Arrigoni Bridge leading to Middletown. Bridge traffic can be heavy during commuting hours."
+ },
+ "prospect": {
+  "county": "New Haven County",
+  "intro": "Prospect is a small residential town on high ground just south of Waterbury. It has a compact civic center and limited commercial space, so many households look toward Cheshire, Naugatuck or Waterbury as well as their own town.",
+  "areas": [],
+  "around": "Routes 68 and 69 intersect near the center. Driving is necessary for most trips, and the higher elevation can mean slicker roads in winter."
+ },
+ "ridgefield": {
+  "county": "Fairfield County",
+  "intro": "Ridgefield is known for a long, elegant Main Street, the Aldrich Contemporary Art Museum and a Revolutionary War battle site. Outlying districts are spread widely toward the New York line, and some residents live closer to Route 7 businesses than downtown.",
+  "areas": [
+   "Branchville",
+   "Ridgebury",
+   "Titicus",
+   "Farmingville"
+  ],
+  "around": "Routes 7, 33, 35 and 116 serve the town. Metro-North's Danbury Branch stops at Branchville, and downtown parking lots sit behind Main Street."
+ },
+ "riverside": {
+  "county": "Fairfield County",
+  "intro": "Riverside is a residential section of Greenwich along the eastern bank of the Mianus River. Its few shopping spots near the Post Road serve a mainly single-family area, with Old Greenwich and Cos Cob immediately on either side.",
+  "areas": [],
+  "around": "Riverside station is on the New Haven Line. Drivers use U.S. 1 and Interstate 95, and narrow residential streets leave little casual curb parking."
+ },
+ "simsbury": {
+  "county": "Hartford County",
+  "intro": "Simsbury is a Farmington Valley town overlooked by the Heublein Tower, with a main street of shops along Hopmeadow Street. Its separate villages mean residents in Tariffville or West Simsbury may weigh options in neighboring towns too.",
+  "areas": [
+   "Weatogue",
+   "Tariffville",
+   "West Simsbury"
+  ],
+  "around": "Routes 10, 185 and 315 are the roads to know. CTtransit offers limited bus service, and cyclists use the Farmington Valley trails, though most drive."
+ },
+ "southbury": {
+  "county": "New Haven County",
+  "intro": "Southbury has a large retirement community at Heritage Village alongside family neighborhoods and Housatonic River valley countryside. Shops and offices cluster near the highway exits and Main Street South, a familiar area for residents of surrounding hill towns as well.",
+  "areas": [
+   "South Britain",
+   "Southford",
+   "Heritage Village"
+  ],
+  "around": "Interstate 84, U.S. 6 and Routes 67 and 172 serve the town. There is no rail service, and parking at shopping centers is easy."
+ },
+ "southport": {
+  "county": "Fairfield County",
+  "intro": "Southport is a village within the town of Fairfield, with a sheltered harbor and streets of eighteenth and nineteenth century homes. Its own business district is small, so residents often continue to Fairfield Center or Westport for more selection.",
+  "areas": [],
+  "around": "Southport station is on Metro-North's New Haven Line. U.S. 1 and Interstate 95 run along the village's inland side, and curb space near the harbor is limited."
+ },
+ "suffield": {
+  "county": "Hartford County",
+  "intro": "Suffield is a river town on the Massachusetts border, with a tobacco-farming past and Suffield Academy facing its long green. People near the state line sometimes find Massachusetts offices close, though insurance coverage should be checked first.",
+  "areas": [],
+  "around": "Routes 75, 159 and 168 are the main roads, and Bradley International Airport is just south. Expect to drive and to park without much difficulty."
+ },
+ "uncasville": {
+  "county": "New London County",
+  "intro": "Uncasville is a village in the town of Montville on the Thames River, widely recognized as the home of Mohegan Sun. Casino work runs around the clock, so patients on shifts may want to ask offices about early or late slots.",
+  "areas": [],
+  "around": "Interstate 395, Route 32 and Route 2A are the principal routes. Traffic near the casino varies with events, and driving is the usual way to appointments."
+ },
+ "waterford": {
+  "county": "New London County",
+  "intro": "Waterford borders New London and combines the retail corridor on Hartford Turnpike with a long shoreline that includes Harkness Memorial State Park. The Quaker Hill section to the north feels quite separate from the beaches in the south.",
+  "areas": [],
+  "around": "Interstate 95, Interstate 395, U.S. 1 and Route 85 serve the town. SEAT buses reach some shopping areas, though a car makes appointments much simpler."
+ },
+ "westport": {
+  "county": "Fairfield County",
+  "intro": "Westport straddles the Saugatuck River, with a downtown of shops, Compo Beach on the Sound and a long association with artists and writers. Beach-season and station-area traffic shape the day, so mid-morning visits are often the calmest.",
+  "areas": [
+   "Saugatuck",
+   "Greens Farms",
+   "Compo Beach"
+  ],
+  "around": "Metro-North stops at Westport and Greens Farms. Interstate 95, the Merritt Parkway and U.S. 1 handle drivers, and downtown relies on shared public lots."
+ },
+ "winsted": {
+  "county": "Litchfield County",
+  "intro": "Winsted is the main community of the town of Winchester, a former mill center along the Mad River in the northwest hills. Its Main Street draws people from smaller surrounding towns, and Highland Lake is a well-known spot just above it.",
+  "areas": [],
+  "around": "Route 8 and U.S. 44 meet here. There is no passenger rail, and travel from outlying hill towns can take longer when it snows."
+ },
+ "wolcott": {
+  "county": "New Haven County",
+  "intro": "Wolcott is a hilly suburban town bordering Waterbury and Bristol, made up mostly of single-family neighborhoods. Its commercial stretch along Wolcott Road is where residents usually look first before considering the larger neighboring cities.",
+  "areas": [],
+  "around": "Route 69 and Route 322 are the main roads. Public transit is minimal, so appointments generally mean driving, with parking available at roadside plazas."
+ },
+ "woodbridge": {
+  "county": "New Haven County",
+  "intro": "Woodbridge is a wooded, low-density town on New Haven's northwestern edge. Business space is concentrated in a small area near the Amity section, so households frequently include New Haven or Orange offices in their search.",
+  "areas": [],
+  "around": "Routes 63, 69 and 114 cross the town, and the Wilbur Cross Parkway is close. A car is expected, as homes are widely spaced."
+ }
+}

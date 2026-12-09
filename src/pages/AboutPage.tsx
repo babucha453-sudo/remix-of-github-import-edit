@@ -45,8 +45,8 @@ const AboutPage = () => {
   return (
     <PageLayout>
       <SEOHead
-        title={seoContent?.meta_title || "About AppointPanda | Dental Directory"}
-        description={seoContent?.meta_description || "Learn about AppointPanda, a dental directory that helps people in the United States find dentists and request appointments online."}
+        title={"About AppointPanda | Dental Directory"}
+        description={"Learn about AppointPanda, a dental directory that helps people in the United States find dentists and request appointments online."}
         canonical="/about/"
         keywords={['about appointpanda', 'dental directory', 'find dentist', 'dental care platform']}
       />

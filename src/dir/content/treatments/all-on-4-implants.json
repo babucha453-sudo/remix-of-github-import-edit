@@ -1,0 +1,133 @@
+{
+  "name": "All-on-4 Implants",
+  "tagline": "A full row of fixed teeth held by four implants",
+  "summary": "All-on-4 replaces every tooth in one jaw with a bridge screwed onto four implants. It stays in your mouth and is removed only by a dental professional.",
+  "metaTitle": "All-on-4 Dental Implants: Process and Healing",
+  "metaDescription": "Learn how All-on-4 implants work, who may qualify, what healing looks like, how to clean the bridge and what to ask before you commit.",
+  "intro": [
+    "All-on-4 is a way to replace a whole arch of teeth. An arch means all the upper teeth or all the lower teeth. Four implants are placed in the jawbone, and one connected bridge is attached to them.",
+    "People usually look into it when most teeth in a jaw are missing, loose or too damaged to save. It can also be an option for someone who is tired of a denture that slips. The decision is a big one, because healthy-enough teeth are sometimes removed to make room."
+  ],
+  "facts": [
+    {
+      "value": "4 implants",
+      "label": "Support one full arch"
+    },
+    {
+      "value": "Several months",
+      "label": "Healing before final teeth"
+    },
+    {
+      "value": "Fixed",
+      "label": "You do not take it out"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Why four can be enough",
+      "body": [
+        "The two front implants usually go in straight. The two back implants are often set at an angle. Tilting them lets each one reach more solid bone and spreads support farther back along the jaw.",
+        "This layout can reduce the need for bone grafting, but it does not remove it for everyone. Some mouths call for five or six implants instead. The number should follow your bone, your bite and your health, not a brand name."
+      ]
+    },
+    {
+      "h2": "Who may need to wait or look elsewhere",
+      "body": [
+        "A careful exam and a 3D scan come first. Certain things raise the chance of healing problems and should be talked through before surgery."
+      ],
+      "list": [
+        "Any tobacco or nicotine habit",
+        "Diabetes that is not well controlled",
+        "Active gum disease",
+        "Heavy clenching or grinding",
+        "Past radiation to the jaw",
+        "Medicines for osteoporosis or cancer that affect bone"
+      ]
+    },
+    {
+      "h2": "Temporary teeth are not the finished teeth",
+      "body": [
+        "Many patients leave surgery with a temporary bridge the same day. This works only if the implants are firm enough when placed. If they are not, you may wear a removable denture while the bone heals.",
+        "The temporary bridge is lighter and weaker than the final one. You will likely be told to eat soft foods for weeks or months. Chewing hard food too early can disturb the implants before they bond with bone."
+      ]
+    },
+    {
+      "h2": "Living with a fixed arch",
+      "body": [
+        "The bridge does not come out at night, so cleaning has to happen around it. Plan on a few extra minutes each day. Regular visits let the team check the gums, the bite and the small screws that hold everything down.",
+        "The teeth on the bridge can wear or chip over the years. A night guard may be advised if you grind. Report any new clicking or movement early, since a loose screw is far easier to fix than a cracked frame."
+      ]
+    },
+    {
+      "h2": "What shapes the price",
+      "body": [
+        "Ask for a written plan that lists each stage. The total can change a lot from one case to another."
+      ],
+      "list": [
+        "Treating one arch or both",
+        "Number of teeth that need removal",
+        "Grafting or extra implants",
+        "Material of the final bridge, such as acrylic over a metal frame or zirconia",
+        "Type of sedation or anesthesia",
+        "Whether follow-up visits and repairs are included"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Planning visit",
+      "text": "The team reviews your health history, takes a 3D scan and records your bite. You discuss tooth color, shape and other ways to replace the teeth."
+    },
+    {
+      "title": "Surgery day",
+      "text": "Remaining teeth in the arch are removed if needed. The jaw may be smoothed, and the implants are placed while you are numb or sedated."
+    },
+    {
+      "title": "Temporary bridge",
+      "text": "If the implants are stable, a temporary set of teeth is screwed on. Your bite is adjusted so no single spot takes too much force."
+    },
+    {
+      "title": "Healing period",
+      "text": "Bone grows against the implants over several months. Checkups confirm that gums are healing and screws remain tight."
+    },
+    {
+      "title": "Final bridge",
+      "text": "New impressions or digital scans are made. After one or more try-ins, the lasting bridge is attached."
+    }
+  ],
+  "questions": [
+    "Which of my teeth could be saved if I chose a different plan?",
+    "What happens on surgery day if an implant is not firm enough?",
+    "What material will my final bridge be, and why?",
+    "How often will you unscrew the bridge for cleaning or inspection?",
+    "Who pays if the bridge cracks or an implant fails?"
+  ],
+  "faqs": [
+    {
+      "q": "Will it feel like my natural teeth?",
+      "a": "It usually feels steadier than a removable denture. It will not feel exactly like natural teeth, since implants lack the ligament that senses pressure. Speech may take a few weeks to settle."
+    },
+    {
+      "q": "How do I clean under the bridge?",
+      "a": "Brush all sides twice a day. Use a water flosser, floss threaders or small brushes to clear the space between the bridge and your gums. Your hygienist can show you the angles."
+    },
+    {
+      "q": "Can an implant fail?",
+      "a": "Yes. An implant may not bond with bone, or it may loosen later from infection or overload. A failed implant can sometimes be replaced after the area heals."
+    },
+    {
+      "q": "Is there much pain after surgery?",
+      "a": "Expect soreness, swelling and some bruising for several days. Your dentist will give a plan for pain control. Swelling that grows after the third day deserves a call."
+    },
+    {
+      "q": "When should I get help right away?",
+      "a": "Call the office promptly for fever, pus, a loose bridge, bleeding that will not stop with pressure or new numbness. Go to an emergency room if swelling makes it hard to breathe or swallow."
+    }
+  ],
+  "provider": "This treatment is often shared between a surgeon, such as an oral surgeon or periodontist, and a prosthodontist or general dentist who designs the teeth. Some dentists with added implant training handle both parts.",
+  "related": [
+    "dental-implants",
+    "dentures",
+    "full-mouth-reconstruction"
+  ]
+}

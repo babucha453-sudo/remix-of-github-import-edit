@@ -1,0 +1,121 @@
+{
+  "name": "Sedation Dentistry",
+  "tagline": "Options for staying calm during dental treatment",
+  "summary": "Sedation uses medicine to relax you or reduce awareness while dental work is done. Levels range from light calming to general anesthesia, each with its own safety rules.",
+  "metaTitle": "Sedation Dentistry: Levels, Safety and Prep",
+  "metaDescription": "Compare nitrous oxide, oral sedatives, IV sedation and general anesthesia, learn how to prepare and see what safety questions to ask.",
+  "intro": [
+    "Fear keeps many people away from the dentist for years. Others gag easily, cannot sit still because of a medical condition or face a long appointment. Sedation is one way to make care possible.",
+    "It helps to separate two things. Sedation affects how awake and anxious you feel. A local anesthetic blocks pain at the tooth. With most sedation you still need both.",
+    "It does not make dental work disappear, and it adds its own risks. The goal is to use the lightest level that lets you get through treatment safely."
+  ],
+  "facts": [
+    {
+      "value": "4 levels",
+      "label": "Minimal to general anesthesia"
+    },
+    {
+      "value": "Escort",
+      "label": "Often needed for the ride home"
+    },
+    {
+      "value": "Health review",
+      "label": "Required before sedating"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Comparing the main choices",
+      "body": [
+        "What an office can offer depends on the dentist's training and state permit."
+      ],
+      "list": [
+        "Nitrous oxide: gas breathed through a nose mask that wears off quickly",
+        "Oral sedative: a pill or liquid taken before treatment, with effects that last for hours",
+        "IV sedation: medicine given through a vein and adjusted as you go",
+        "General anesthesia: you are fully unconscious and need advanced airway care and monitoring"
+      ]
+    },
+    {
+      "h2": "Health details that change the plan",
+      "body": [
+        "Give a complete history, even for things that seem unrelated. Sleep apnea, heart or lung disease, liver or kidney problems, obesity, pregnancy and past reactions to anesthesia all matter. So do prescriptions, supplements, cannabis, alcohol and other drugs, since some combine dangerously with sedatives.",
+        "Some people are safer being treated in a hospital or surgery center. Children and older adults need extra care with dosing and monitoring.",
+        "Mention loose teeth, a recent cold or cough and any trouble opening your mouth or lying flat. A new illness may be reason to reschedule rather than push ahead."
+      ]
+    },
+    {
+      "h2": "Before and after the appointment",
+      "body": [
+        "Follow the eating and drinking instructions exactly. For deeper sedation you may be told to fast for several hours. Ask which regular medicines to take that day. Wear loose sleeves and leave contact lenses at home if asked.",
+        "After oral, IV or general sedation, plan on a responsible adult to drive you and stay nearby. Do not drive, use machinery, drink alcohol or sign important papers until the time your provider gives.",
+        "Plan a quiet rest of the day. Have simple soft food ready, arrange child care if needed and keep the office phone number where your companion can find it. Ask when to start pain medicine, since lingering sedatives may affect what is safe to take."
+      ]
+    },
+    {
+      "h2": "Side effects, warning signs and fees",
+      "body": [
+        "Drowsiness, nausea, dizziness and patchy memory are possible. Rarely, breathing or heart problems occur, which is why oxygen levels and other vital signs are watched.",
+        "Once home, whoever is with you should call 911 if you are very hard to wake, breathe slowly or noisily, or turn blue or gray around the lips.",
+        "Charges depend on the type of sedation, how long it runs, who provides it and the setting. Dental plans often cover it only in certain cases."
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Consult first",
+      "text": "You discuss your fears, health and the planned work, then choose a level of sedation together and sign consent."
+    },
+    {
+      "title": "Check in",
+      "text": "On the day, the team confirms fasting, medicines and your ride, and records vital signs."
+    },
+    {
+      "title": "Sedate and monitor",
+      "text": "The medicine is given and your breathing, oxygen and response are watched throughout."
+    },
+    {
+      "title": "Treat",
+      "text": "Numbing is applied and the dental work proceeds while you stay relaxed or asleep."
+    },
+    {
+      "title": "Recover and release",
+      "text": "You rest until you meet the office's discharge standards, then head home with written directions."
+    }
+  ],
+  "questions": [
+    "What sedation permit and emergency training do you hold?",
+    "Who will watch my breathing while you work on my teeth?",
+    "What monitors and rescue equipment are in the room?",
+    "Is my health history a reason to be treated somewhere else?",
+    "When can I safely drive and return to work?"
+  ],
+  "faqs": [
+    {
+      "q": "Will I be asleep?",
+      "a": "Not with most dental sedation. You can usually respond to voice or touch, though you may remember little. Only general anesthesia makes you fully unconscious."
+    },
+    {
+      "q": "Can I take my own anxiety pill beforehand?",
+      "a": "Do not do so without telling your dentist. Stacking it with other sedatives can slow breathing."
+    },
+    {
+      "q": "Is sedation only for major surgery?",
+      "a": "No. It can be used for cleanings or fillings when anxiety or gagging would otherwise block care."
+    },
+    {
+      "q": "Are there calming options without medicine?",
+      "a": "Yes. Agreeing on a stop signal, music, slow breathing, shorter visits and clear explanations help many people."
+    },
+    {
+      "q": "Is it safe for children?",
+      "a": "It can be, with a trained team, careful screening and monitoring. Ask specifically about experience with your child's age."
+    }
+  ],
+  "provider": "Dentists with sedation training and the required state permit may provide it. Deep sedation and general anesthesia are typically handled by a dentist anesthesiologist, oral surgeon or physician anesthesiologist.",
+  "related": [
+    "wisdom-teeth-removal",
+    "pediatric-dentistry",
+    "tooth-extraction"
+  ]
+}

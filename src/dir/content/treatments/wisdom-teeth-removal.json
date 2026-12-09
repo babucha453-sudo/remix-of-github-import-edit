@@ -1,0 +1,120 @@
+{
+  "name": "Wisdom Teeth Removal",
+  "tagline": "Deciding about third molars and planning recovery",
+  "summary": "Wisdom teeth are the last molars to arrive and often lack room. Removal may be advised for pain, infection, damage or a high chance of future trouble.",
+  "metaTitle": "Wisdom Teeth Removal: Timing and Recovery",
+  "metaDescription": "Do your wisdom teeth need to come out? Learn about impaction, the surgery, a typical recovery timeline, risks and warning signs to watch.",
+  "intro": [
+    "Third molars usually show up between the late teens and mid-twenties. Some come in straight and cause no trouble. Others tilt sideways, break through only partway or stay buried. A tooth that is blocked like this is called impacted.",
+    "Not every wisdom tooth has to go. The choice rests on position, health, symptoms and age.",
+    "A quiet tooth is not always a healthy one. Decay or bone loss behind the second molar can build without pain, which is why dentists keep checking even when you feel fine."
+  ],
+  "facts": [
+    {
+      "value": "Ages 17-25",
+      "label": "When they commonly erupt"
+    },
+    {
+      "value": "Up to 4",
+      "label": "Some people have fewer"
+    },
+    {
+      "value": "About a week",
+      "label": "Many resume most routines"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Reasons to remove, reasons to watch",
+      "body": [
+        "Common reasons for removal include repeated infection of the gum flap over the tooth, decay that cannot be repaired, gum disease, a cyst or damage to the molar next door.",
+        "A healthy, fully erupted tooth that you can clean may simply be monitored with regular exams and X-rays. Removal tends to be easier when roots are not fully formed, which is one reason for a look in the mid to late teens.",
+        "Space matters too. The dentist looks at whether there is room for the tooth to finish coming in and whether your brush can reach it once it does. A tooth that is half covered by gum tends to trap food and bacteria."
+      ]
+    },
+    {
+      "h2": "Risks worth discussing",
+      "body": [
+        "Swelling, bruising, a stiff jaw and soreness are expected. Possible complications include dry socket, infection and, for upper teeth, an opening into the sinus. Lower roots can lie near nerves. Injury may cause numbness or tingling of the lip, chin or tongue. It is usually temporary but can rarely be lasting.",
+        "Tell the surgeon about medicines, birth control pills, smoking, vaping and past problems with anesthesia. Smoking raises the chance of dry socket, and some medicines affect bleeding or healing."
+      ]
+    },
+    {
+      "h2": "A rough recovery timeline",
+      "body": [
+        "Healing differs, and your surgeon's directions come first.",
+        "Prepare before surgery day. Arrange a ride if you will be sedated, set up pillows to keep your head raised and have gauze and soft foods at home."
+      ],
+      "list": [
+        "Day 1: rest, gauze pressure, cold packs, cool soft foods, no straws",
+        "Days 2 to 3: swelling often peaks; start gentle rinses if told to",
+        "Days 4 to 7: stiffness eases and more foods become comfortable",
+        "Following weeks: sockets keep filling in; rinse out trapped food as instructed"
+      ]
+    },
+    {
+      "h2": "When to call, and what affects the bill",
+      "body": [
+        "Contact the surgeon if pain sharply increases after the third day, swelling returns or worsens, you have fever or pus, or numbness persists. Trouble breathing or swallowing, or heavy bleeding that pressure will not stop, means calling 911 or going to an emergency room.",
+        "Fees depend on how many teeth are removed, how deeply they are impacted, the anesthesia chosen, imaging and whether dental or medical insurance applies. Ask for an estimate that lists each part."
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Consultation",
+      "text": "A panoramic X-ray, and sometimes 3D imaging, shows each tooth's angle and its distance from nerves."
+    },
+    {
+      "title": "Choose anesthesia",
+      "text": "Options range from numbing alone to IV sedation or general anesthesia. Fasting rules may apply."
+    },
+    {
+      "title": "Surgery",
+      "text": "The gum may be opened, a little bone cleared and the tooth removed in pieces."
+    },
+    {
+      "title": "Closure",
+      "text": "The site is rinsed, often stitched and packed with gauze."
+    },
+    {
+      "title": "Follow-up",
+      "text": "The surgeon may check healing or remove stitches that do not dissolve."
+    }
+  ],
+  "questions": [
+    "What problem are you seeing, or expecting, with each tooth?",
+    "What happens if we monitor these teeth for now?",
+    "How close are the lower roots to the nerve?",
+    "Should all of them come out at one time?",
+    "What kind of anesthesia do you recommend for me, and who gives it?"
+  ],
+  "faqs": [
+    {
+      "q": "Do wisdom teeth crowd the front teeth?",
+      "a": "Front teeth often shift with age whether or not wisdom teeth are present. Crowding alone is generally not a strong reason to remove them."
+    },
+    {
+      "q": "How much school or work will I miss?",
+      "a": "Many people plan a few days off. A difficult removal or a physical job may call for longer."
+    },
+    {
+      "q": "What can I eat at first?",
+      "a": "Yogurt, applesauce, mashed potatoes and lukewarm soup are easy choices. Avoid seeds, chips and spicy foods until the sites are calmer."
+    },
+    {
+      "q": "Is it too late as an older adult?",
+      "a": "No, though healing can be slower and the risk of complications higher with age. The benefit is weighed case by case."
+    },
+    {
+      "q": "Can a partly erupted tooth wait if it only hurts sometimes?",
+      "a": "Have it examined. Flare-ups tend to come back, and infection can spread. Planned removal is easier than an urgent one."
+    }
+  ],
+  "provider": "Oral and maxillofacial surgeons perform many wisdom tooth removals, especially impacted ones. Some general dentists remove less complicated third molars.",
+  "related": [
+    "tooth-extraction",
+    "sedation-dentistry",
+    "dental-x-rays"
+  ]
+}

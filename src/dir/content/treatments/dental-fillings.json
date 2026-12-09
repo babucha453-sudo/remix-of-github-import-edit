@@ -1,0 +1,124 @@
+{
+  "name": "Dental Fillings",
+  "tagline": "Repairing a cavity before it reaches the nerve",
+  "summary": "A filling replaces tooth structure lost to decay, wear or a small break. Removing decay and sealing the space helps stop the damage from going deeper.",
+  "metaTitle": "Dental Fillings: Materials and What to Expect",
+  "metaDescription": "Compare white, silver and other filling materials, learn how a cavity is treated and know which feelings are normal after the visit.",
+  "intro": [
+    "A cavity is a spot where acids from mouth bacteria have dissolved part of a tooth. Very early enamel damage can sometimes be reversed with fluoride and diet changes. Once there is a real hole, the tooth cannot rebuild it on its own.",
+    "Filling a cavity is one of the most common dental treatments. It is usually quick, and doing it early tends to keep the repair small."
+  ],
+  "facts": [
+    {
+      "value": "1 visit",
+      "label": "Most direct fillings"
+    },
+    {
+      "value": "20 to 60 min",
+      "label": "Depends on size and count"
+    },
+    {
+      "value": "Local numbing",
+      "label": "Used for deeper cavities"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Materials in plain terms",
+      "body": [
+        "Your dentist will weigh the size of the hole, its position and how dry the area can be kept."
+      ],
+      "list": [
+        "Composite resin: tooth-colored and bonded to the tooth, the common choice today",
+        "Glass ionomer: releases some fluoride and suits roots, baby teeth or short-term repairs",
+        "Amalgam: a silver-colored metal mix containing mercury, durable but used less often",
+        "Ceramic or gold: made outside the mouth as inlays for some larger cavities"
+      ]
+    },
+    {
+      "h2": "How decay gets deeper",
+      "body": [
+        "Enamel is the hard outer shell. Beneath it lies dentin, which is softer, so decay can spread faster once it gets there. At the center is the pulp, which holds nerves and blood vessels.",
+        "Signs of a cavity can include a visible pit, a brown or black spot, food catching in one place or a zing from sweets and cold. Many cavities show no signs at all. That is why X-rays are often needed to find decay between teeth.",
+        "Home habits slow the process. Fluoride toothpaste, daily cleaning between teeth and fewer sugary snacks and drinks all lower risk."
+      ]
+    },
+    {
+      "h2": "A note on silver fillings",
+      "body": [
+        "The FDA advises certain groups to avoid new amalgam when possible. These include pregnant or nursing people, those planning pregnancy, children, especially under six, and people with kidney disease, neurological disease or a known sensitivity to the metals.",
+        "For sound amalgam fillings already in place, removal is generally not advised. Taking them out can cost healthy tooth and release more mercury vapor."
+      ]
+    },
+    {
+      "h2": "Normal feelings and warning signs",
+      "body": [
+        "Cold or pressure sensitivity for a few days, or a couple of weeks, is common. It should slowly fade. A sharp spot or a bite that feels uneven can be trimmed in minutes.",
+        "Pain that wakes you, lingers long after something hot or cold, or gets worse may mean the nerve is inflamed. That can call for root canal treatment."
+      ]
+    },
+    {
+      "h2": "Why fillings get replaced",
+      "body": [
+        "No filling is forever. Decay can start at the edge, and years of chewing can crack or wear the material. The price of a filling usually rises with the number of surfaces involved and the material used. Some plans pay only the silver-filling rate on back teeth, leaving you the difference."
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Find the extent",
+      "text": "The dentist checks the tooth by sight, touch and often X-rays."
+    },
+    {
+      "title": "Numb if needed",
+      "text": "A gel and then an injection may be used so the area loses feeling."
+    },
+    {
+      "title": "Clear the decay",
+      "text": "Softened tooth is removed with a drill, hand tool or sometimes a laser."
+    },
+    {
+      "title": "Place the filling",
+      "text": "The space is cleaned and dried, and material is added. Resin is hardened with a light."
+    },
+    {
+      "title": "Adjust and polish",
+      "text": "You bite on marking paper so high points can be smoothed."
+    }
+  ],
+  "questions": [
+    "Is this a true cavity, or an early spot we could watch and treat with fluoride?",
+    "How close is the decay to the nerve?",
+    "Which material do you recommend for this particular tooth?",
+    "Is the cavity large enough that an onlay would hold better?",
+    "What is causing my cavities, and how can I cut the risk?"
+  ],
+  "faqs": [
+    {
+      "q": "Can I eat right after?",
+      "a": "Resin is hard once cured, but wait for numbness to wear off before chewing. Amalgam takes about a day to reach full strength, so go gently. Hot drinks can burn a numb mouth, so test them with care."
+    },
+    {
+      "q": "Does a small cavity need filling if it does not hurt?",
+      "a": "Often, yes, because decay usually causes no pain until it is deep. Spots limited to the outer enamel may be monitored instead. Ask to see the spot on the X-ray and to hear when it would be checked again."
+    },
+    {
+      "q": "Why do baby teeth get filled if they fall out?",
+      "a": "Baby teeth hold space for adult teeth and are needed for eating and speech. Untreated decay can cause pain and infection."
+    },
+    {
+      "q": "My filling fell out. What should I do?",
+      "a": "Book soon. Rinse gently, avoid chewing there and consider temporary filling material from a pharmacy. It is only a stopgap."
+    },
+    {
+      "q": "When is it an emergency?",
+      "a": "Severe pain with swelling or fever needs same-day care. Go to an emergency room if you cannot swallow or breathe comfortably."
+    }
+  ],
+  "provider": "General dentists place most fillings. Pediatric dentists treat children, and some states let specially trained dental therapists or expanded-function staff do parts of the work.",
+  "related": [
+    "inlays-onlays",
+    "dental-crowns",
+    "root-canal-treatment"
+  ]
+}

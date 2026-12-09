@@ -1,0 +1,120 @@
+{
+  "name": "Gum Disease Treatment",
+  "tagline": "Calming infection and protecting what holds your teeth",
+  "summary": "Gum treatment ranges from better daily cleaning to deep cleaning and surgery. The right level depends on how far the disease has reached into the gums and bone.",
+  "metaTitle": "Gum Disease Treatment: Stages and Options",
+  "metaDescription": "Bleeding or receding gums? Learn how gingivitis differs from periodontitis, which treatments are used and how to keep the disease under control.",
+  "intro": [
+    "Gum disease begins with plaque, a sticky film of bacteria that collects where the teeth meet the gums. Left in place, it irritates the tissue. Over time the damage can spread to the bone that anchors your teeth.",
+    "It is easy to miss because it often does not hurt. Pink in the sink when you brush is not something to brush off."
+  ],
+  "facts": [
+    {
+      "value": "Reversible",
+      "label": "Gingivitis, with proper care"
+    },
+    {
+      "value": "Manageable",
+      "label": "Periodontitis needs ongoing care"
+    },
+    {
+      "value": "3-4 months",
+      "label": "Common maintenance interval"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Two stages, two very different outlooks",
+      "body": [
+        "Gingivitis is the early form. Gums look red or puffy and bleed easily, but the bone is still intact. Professional cleaning and steady home care can usually turn it around.",
+        "Periodontitis is the advanced form. The gum pulls away and creates pockets that trap bacteria, and bone is lost. Treatment can slow or stop the process. Lost bone does not simply grow back on its own."
+      ]
+    },
+    {
+      "h2": "Warning signs and risk factors",
+      "body": [
+        "See a dentist if you notice any of these changes."
+      ],
+      "list": [
+        "Bleeding when you brush or floss",
+        "Bad breath or a bad taste that lingers",
+        "Gums that shrink back, making teeth look longer",
+        "Loose teeth or a change in how your bite fits",
+        "Pus at the gumline"
+      ]
+    },
+    {
+      "h2": "Matching the treatment to the damage",
+      "body": [
+        "Mild cases may need only a thorough cleaning and coaching on brushing and cleaning between teeth. When pockets have formed, the next step is usually scaling and root planing, also called deep cleaning. It removes buildup from below the gumline and smooths the root.",
+        "Some people also receive antibiotics, placed in a pocket or taken by mouth. If deep pockets remain, a periodontist may advise flap surgery to reach hidden deposits, or grafts to rebuild some lost tissue.",
+        "What you pay depends on how many areas of the mouth are involved, whether surgery or grafting is needed and how often maintenance visits are scheduled.",
+        "Healing takes patience. Gums may be tender for a few days after deep cleaning, and teeth can react to cold for a while. As swelling goes down, small spaces may appear that puffy tissue used to hide."
+      ]
+    },
+    {
+      "h2": "Health habits that tip the balance",
+      "body": [
+        "Smoking and vaping work against healthy gums, and smoking in particular makes treatment less successful. Diabetes and gum disease can each make the other harder to control, so keep your medical doctor informed. Genetics, hormone changes and medicines that dry the mouth also play a part.",
+        "Get care quickly for a painful, swollen spot on the gum, which may be an abscess. Head to an emergency room if swelling spreads to the face or neck, you have a fever with it, or swallowing or breathing becomes difficult."
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Measure the pockets",
+      "text": "A thin probe checks the depth around each tooth. The numbers are recorded so later visits can be compared."
+    },
+    {
+      "title": "Look at the bone",
+      "text": "X-rays show how much support remains and help set the stage of disease."
+    },
+    {
+      "title": "Clean below the gums",
+      "text": "Scaling and root planing is often split into two or more visits, with the area numbed."
+    },
+    {
+      "title": "Recheck after healing",
+      "text": "Several weeks later the pockets are measured again to see what has improved and what needs more."
+    },
+    {
+      "title": "Stay on maintenance",
+      "text": "Regular periodontal cleanings keep bacteria from rebuilding in places a toothbrush cannot reach."
+    }
+  ],
+  "questions": [
+    "What stage is my gum disease, and which teeth are affected most?",
+    "What were my pocket depths, and what numbers are we aiming for?",
+    "Would I benefit from seeing a periodontist now?",
+    "How do my health conditions or medicines affect my gums?",
+    "Which tools should I use to clean between my teeth?"
+  ],
+  "faqs": [
+    {
+      "q": "My gums bleed when I floss. Should I stop?",
+      "a": "Usually not. Bleeding often means the gums are inflamed and need gentle, regular cleaning. Have it checked, and call sooner if bleeding is heavy or does not improve within a couple of weeks."
+    },
+    {
+      "q": "Can gum disease be cured?",
+      "a": "Gingivitis can be reversed. Periodontitis is treated as a long-term condition that you control with home care and professional visits."
+    },
+    {
+      "q": "Will a special mouthwash fix it?",
+      "a": "A rinse may be a helpful add-on, but it cannot remove hardened tartar or reach the bottom of deep pockets. Do not rely on it alone."
+    },
+    {
+      "q": "Are loose teeth always lost?",
+      "a": "Not always. Controlling infection can help gums tighten, and teeth are sometimes splinted for support. Teeth with very little bone left may still need removal."
+    },
+    {
+      "q": "Can gum disease spread to other people?",
+      "a": "The bacteria involved can pass through saliva, but getting the disease depends on many things, including hygiene and your own risk factors. Ask family members to keep up their checkups."
+    }
+  ],
+  "provider": "General dentists and hygienists treat gingivitis and many cases of periodontitis. A periodontist is the specialist for advanced disease and gum surgery.",
+  "related": [
+    "deep-cleaning",
+    "bone-grafting",
+    "teeth-cleaning"
+  ]
+}

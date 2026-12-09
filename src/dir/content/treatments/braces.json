@@ -1,0 +1,123 @@
+{
+  "name": "Braces",
+  "tagline": "Steady, gentle force that moves teeth over time",
+  "summary": "Braces use brackets and wires to straighten teeth and improve the way they meet. Treatment suits children, teens and adults and often takes one to three years.",
+  "metaTitle": "Braces for Kids and Adults: What to Expect",
+  "metaDescription": "Compare metal, ceramic and lingual braces, see how a typical course of treatment goes and learn how to eat, clean and handle broken parts.",
+  "intro": [
+    "Braces correct crowded, spaced or crooked teeth. They also treat bite problems, such as an overbite, underbite or crossbite. A well-aligned bite can be easier to clean and may wear more evenly.",
+    "A bracket is glued to each tooth, and a wire runs through the brackets. The wire tries to return to its planned shape. That mild pull slowly remodels the bone around each root, so the tooth can shift."
+  ],
+  "facts": [
+    {
+      "value": "1 to 3 years",
+      "label": "Typical active treatment"
+    },
+    {
+      "value": "Age 7",
+      "label": "Advised first orthodontic check"
+    },
+    {
+      "value": "Retainers",
+      "label": "Needed after braces come off"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Picking a style",
+      "body": [
+        "All styles move teeth with the same basic idea. They differ in looks, comfort and upkeep."
+      ],
+      "list": [
+        "Metal braces: sturdy and widely used, with colored elastic ties if you like",
+        "Ceramic braces: tooth-colored and less noticeable, but they can be more brittle",
+        "Lingual braces: fixed behind the teeth, harder to see and often harder to get used to",
+        "Clear aligners: removable trays that are a separate option for some bites"
+      ]
+    },
+    {
+      "h2": "Eating with hardware on your teeth",
+      "body": [
+        "Broken brackets slow progress. Hard, sticky and chewy foods are the usual causes. Cut firm foods such as apples into thin pieces, and skip ice, popcorn kernels, hard candy, taffy and chewing pen caps. Sugary drinks that bathe the brackets also deserve limits."
+      ]
+    },
+    {
+      "h2": "The first week and each adjustment",
+      "body": [
+        "New braces can make teeth ache and cheeks feel rubbed. Soft foods such as yogurt, soup, eggs and pasta help. Over-the-counter pain relief may be used as the label directs. Wax placed over a rough bracket protects the lining of your mouth while it toughens up.",
+        "Elastics, if prescribed, only work when worn as directed. Skipping them is one of the common reasons treatment runs long. Missed visits and repeated breakage add time too."
+      ]
+    },
+    {
+      "h2": "Cleaning around brackets",
+      "body": [
+        "Food and plaque collect easily around brackets. If they stay there, you may find chalky white spots when the braces come off. Those spots are early damage to the enamel.",
+        "Brush after meals when you can, aiming above and below the wire. Clean between teeth every day with a floss threader, orthodontic floss or a water flosser. Keep seeing your regular dentist for cleanings, since orthodontic visits do not replace them."
+      ]
+    },
+    {
+      "h2": "Limits, risks and cost drivers",
+      "body": [
+        "Soreness for a few days after adjustments is common. Some people have slight root shortening, gum swelling or teeth that drift back later. Gum disease and cavities should be treated before braces go on.",
+        "The fee depends on how complex the bite is, how long care will take, the style you pick and extras such as expanders or retainers. Some dental plans have a separate orthodontic benefit, often with age limits."
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Records",
+      "text": "The orthodontist examines your bite and takes photos, X-rays and a scan or impressions."
+    },
+    {
+      "title": "Plan",
+      "text": "You review goals, timing and whether any teeth need to be removed or any appliance added."
+    },
+    {
+      "title": "Bonding the brackets",
+      "text": "Teeth are cleaned and prepared, brackets are glued on and the first wire is tied in. No numbing shot is needed."
+    },
+    {
+      "title": "Adjustments",
+      "text": "Every few weeks, wires or elastics are changed to keep teeth moving in the right direction."
+    },
+    {
+      "title": "Removal and retention",
+      "text": "Brackets come off, glue is polished away and you receive a retainer to hold the new position."
+    }
+  ],
+  "questions": [
+    "What exactly is wrong with my bite, and what happens if we leave it?",
+    "Would any permanent teeth have to come out?",
+    "How long do you expect my treatment to last?",
+    "What should I do if a bracket breaks on a weekend?",
+    "How many hours and years will I need a retainer?"
+  ],
+  "faqs": [
+    {
+      "q": "Am I too old for braces?",
+      "a": "Adults can have braces at any age if their teeth and gums are healthy. Movement may be slower than in a growing child, and some jaw problems also need surgery."
+    },
+    {
+      "q": "A wire is poking my cheek. What can I do?",
+      "a": "Cover the end with orthodontic wax and call the office. You may be able to nudge it with the eraser end of a clean pencil. Do not cut a wire unless you are told how."
+    },
+    {
+      "q": "Can I play sports?",
+      "a": "Yes, with a mouthguard made to fit over braces. Ask which type will not lock your teeth in place."
+    },
+    {
+      "q": "Why do teeth move back?",
+      "a": "The fibers and bone around moved teeth need time to settle, and mouths change with age. Wearing the retainer as directed is the main defense."
+    },
+    {
+      "q": "When is a braces problem urgent?",
+      "a": "A blow to the mouth, a swallowed or inhaled part, facial swelling or severe pain needs quick attention. Call emergency services if a piece causes coughing or trouble breathing."
+    }
+  ],
+  "provider": "Orthodontists are the dental specialists trained to move teeth and guide jaw growth. Some general dentists and pediatric dentists also offer braces for certain cases.",
+  "related": [
+    "invisalign",
+    "pediatric-dentistry",
+    "sports-mouthguards"
+  ]
+}

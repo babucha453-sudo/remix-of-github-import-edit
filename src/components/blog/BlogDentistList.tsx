@@ -70,8 +70,9 @@ export function BlogDentistList({
           type: 'clinic',
           specialty: 'Dental Clinic',
           location: loc,
-          rating: Number(c.rating) || 0,
-          reviewCount: c.review_count || 0,
+          // Imported star ratings are not shown.
+          rating: 0,
+          reviewCount: 0,
           image: c.cover_image_url || undefined,
           isVerified,
           clinicName: c.name,
@@ -96,7 +97,7 @@ export function BlogDentistList({
 
   if (!profiles?.length) return null;
 
-  const title = headingText || `Top ${profiles.length} Dentists${locationLabel ? ` in ${locationLabel}` : ''}`;
+  const title = headingText || `Practices mentioned${locationLabel ? ` in ${locationLabel}` : ''}`;
 
   return (
     <div className="my-10 not-prose">

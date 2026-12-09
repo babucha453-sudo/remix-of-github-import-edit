@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { useQuery } from '@tanstack/react-query';
 import { supabase } from '@/integrations/supabase/client';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
@@ -23,12 +23,15 @@ export default function EmergencyDentistFinder() {
   const [cityId, setCityId] = useState('');
   const [citySearch, setCitySearch] = useState('');
   const [searchTriggered, setSearchTriggered] = useState(false);
-  const [currentTime] = useState(new Date());
+  // Set after loading, so the saved page and the visitor's clock never disagree.
+  const [currentTime, setCurrentTime] = useState<Date | null>(null);
+  useEffect(() => setCurrentTime(new Date()), []);
 
-  const currentDay = currentTime.getDay();
-  const currentHour = currentTime.getHours();
-  const isWeekend = currentDay === 0 || currentDay === 6;
-  const isAfterHours = currentHour < 8 || currentHour >= 18;
+  const now = currentTime ?? new Date(0);
+  const currentDay = now.getDay();
+  const currentHour = now.getHours();
+  const isWeekend = currentTime !== null && (currentDay === 0 || currentDay === 6);
+  const isAfterHours = currentTime !== null && (currentHour < 8 || currentHour >= 18);
 
   // Fetch states
   const { data: states } = useQuery({
@@ -98,7 +101,7 @@ export default function EmergencyDentistFinder() {
       }).sort((a: any, b: any) => {
         if (a.is_open_now && !b.is_open_now) return -1;
         if (!a.is_open_now && b.is_open_now) return 1;
-        return (b.rating || 0) - (a.rating || 0);
+        return a.name.localeCompare(b.name);
       });
     },
     enabled: searchTriggered,
@@ -118,8 +121,8 @@ export default function EmergencyDentistFinder() {
   return (
     <PageLayout>
       <SEOHead
-        title={seoContent?.meta_title || "Emergency Dentist Near Me | AppointPanda"}
-        description={seoContent?.meta_description || "Find dental offices for toothaches, broken teeth, and other dental emergencies. Call ahead to confirm hours and availability."}
+        title={"Emergency Dentist Near Me | AppointPanda"}
+        description={"Find dental offices for toothaches, broken teeth, and other dental emergencies. Call ahead to confirm hours and availability."}
         canonical="/emergency-dentist/"
       />
 
@@ -136,7 +139,7 @@ export default function EmergencyDentistFinder() {
           <div className="flex items-center justify-center gap-4 mt-4">
             <Badge variant="outline" className="text-sm">
               <Clock className="h-3 w-3 mr-1" />
-              {format(currentTime, 'EEEE, h:mm a')}
+              {currentTime ? format(currentTime, 'EEEE, h:mm a') : 'Call ahead'}
             </Badge>
             {(isWeekend || isAfterHours) && (
               <Badge className="bg-amber-500/20 text-amber-600">
@@ -322,16 +325,6 @@ function ClinicCard({ clinic, isOpen }: { clinic: any; isOpen: boolean }) {
             <Badge variant="outline">Call for hours</Badge>
           )}
         </div>
-
-        {clinic.rating && (
-          <div className="flex items-center gap-1 mb-3">
-            <Star className="h-4 w-4 fill-amber-400 text-amber-400" />
-            <span className="font-medium">{clinic.rating.toFixed(1)}</span>
-            {clinic.review_count && (
-              <span className="text-sm text-muted-foreground">({clinic.review_count} reviews)</span>
-            )}
-          </div>
-        )}
 
         {clinic.emergency_hours && (
           <Badge variant="outline" className="mb-3 text-xs">{clinic.emergency_hours}</Badge>

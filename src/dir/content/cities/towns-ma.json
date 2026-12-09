@@ -1,0 +1,756 @@
+{
+ "abington": {
+  "county": "Plymouth County",
+  "intro": "Abington is a South Shore town between Brockton and Weymouth, known locally for Island Grove Park, where abolitionists once gathered. Its streets are mainly residential, and many families look to neighboring Rockland, Whitman or Weymouth for errands as readily as they stay in town.",
+  "areas": [],
+  "around": "Routes 18, 123 and 139 carry most local traffic. The MBTA's Kingston Line stops at Abington station for riders coming from Boston or Plymouth County."
+ },
+ "acton": {
+  "county": "Middlesex County",
+  "intro": "West of Concord, Acton is really a set of villages rather than one downtown, with Kelley's Corner serving as a busy shopping crossroads. Which village you live in can matter when picking a dental office, because cross-town traffic bunches up around school hours.",
+  "areas": [
+   "South Acton",
+   "West Acton",
+   "North Acton",
+   "East Acton",
+   "Acton Center"
+  ],
+  "around": "Route 2, Route 2A, Route 27 and Route 111 are the roads to know. South Acton station on the Fitchburg Line links the town with Cambridge and Boston."
+ },
+ "agawam": {
+  "county": "Hampden County",
+  "intro": "Agawam sits on the west bank of the Connecticut River, facing Springfield, and is widely recognized as the home of Six Flags New England. Away from the riverfront and Main Street, the town spreads into quieter residential sections, including the Feeding Hills side to the west.",
+  "areas": [
+   "Feeding Hills",
+   "North Agawam",
+   "Agawam Center"
+  ],
+  "around": "Route 57, Route 75, Route 147 and Route 159 do much of the work. The South End Bridge leads to Springfield, and PVTA buses serve the main corridors."
+ },
+ "allston": {
+  "county": "Suffolk County",
+  "intro": "Allston is a Boston neighborhood, not a separate town, with a large student and young-renter population and a dense run of restaurants and shops. Leases often turn over around September, so newcomers frequently find themselves looking for a new dental office then.",
+  "areas": [
+   "Allston Village",
+   "Lower Allston",
+   "Union Square"
+  ],
+  "around": "The Green Line's B branch runs along Commonwealth Avenue, the 66 bus heads to Harvard Square, and Boston Landing offers commuter rail. Street parking is tight, so transit or walking is often easier."
+ },
+ "andover": {
+  "county": "Essex County",
+  "intro": "Andover is a Merrimack Valley town whose Main Street downtown sits close to the campus of Phillips Academy. Neighborhoods range from the planned mill-era streets of Shawsheen Village to wooded areas out west, so \"near me\" can mean quite different things here.",
+  "areas": [
+   "Shawsheen Village",
+   "Ballardvale",
+   "West Andover"
+  ],
+  "around": "Interstates 93 and 495 and Routes 28 and 125 serve drivers. Haverhill Line trains stop at both Andover and Ballardvale stations."
+ },
+ "ashland": {
+  "county": "Middlesex County",
+  "intro": "A MetroWest town on the Sudbury River, Ashland lies between Framingham and Hopkinton and sees the Boston Marathon pass through each April. It is largely residential, with a modest center, and many households also use services in the neighboring communities.",
+  "areas": [],
+  "around": "Routes 126 and 135 cross the town. Ashland station on the Framingham/Worcester Line suits people who time appointments around a Boston commute."
+ },
+ "auburn": {
+  "county": "Worcester County",
+  "intro": "Directly south of Worcester, Auburn is where Robert Goddard launched his first liquid-fueled rocket. Today it is a suburb with a busy retail stretch around the mall and Southbridge Street, which many residents pass on their weekly errands.",
+  "areas": [],
+  "around": "The Massachusetts Turnpike, Interstates 290 and 395, and Routes 12 and 20 converge here. Most patients drive, and shopping-plaza offices generally have their own lots."
+ },
+ "auburndale": {
+  "county": "Middlesex County",
+  "intro": "Auburndale is one of Newton's villages, set along the Charles River near Lasell University. Its small commercial center and older houses give it a quieter feel than Newton's larger village hubs, which residents may also consider when looking for dental care.",
+  "areas": [],
+  "around": "Auburndale station is on the Framingham/Worcester Line, and Riverside on the Green Line's D branch is close by. Drivers reach Route 128 and the Turnpike quickly."
+ },
+ "belmont": {
+  "county": "Middlesex County",
+  "intro": "Bordering Cambridge, Watertown and Waltham, Belmont is a mostly residential town organized around a few compact business districts. Households here often choose a dentist by whichever center they already walk to, whether that is Cushing Square, Waverley or Belmont Center.",
+  "areas": [
+   "Belmont Center",
+   "Cushing Square",
+   "Waverley",
+   "Belmont Hill"
+  ],
+  "around": "Route 2 and Route 60 are the main drives, and MBTA buses connect with Harvard Square. Fitchburg Line trains also stop in town; check meter and time limits before parking."
+ },
+ "bourne": {
+  "county": "Barnstable County",
+  "intro": "Bourne straddles the Cape Cod Canal and holds both of the highway bridges onto the Cape. Its villages are spread on both sides of the water, so it pays to check which side an office is on before booking, particularly in summer.",
+  "areas": [
+   "Buzzards Bay",
+   "Sagamore",
+   "Monument Beach",
+   "Pocasset",
+   "Cataumet"
+  ],
+  "around": "Routes 6, 25 and 28 meet the Bourne and Sagamore bridges. Allow extra time on summer weekends and during bridge work, when canal crossings back up."
+ },
+ "braintree": {
+  "county": "Norfolk County",
+  "intro": "Braintree is a gateway between Boston and the South Shore, known for South Shore Plaza and the highway split on its northern side. Residential pockets sit away from those busy spots, giving patients a choice between a neighborhood office and one near the shops.",
+  "areas": [
+   "East Braintree",
+   "South Braintree",
+   "Braintree Highlands"
+  ],
+  "around": "Interstate 93, Route 3 and Route 37 serve drivers. Braintree station ends one branch of the Red Line and also takes commuter rail, with a parking garage."
+ },
+ "brighton": {
+  "county": "Suffolk County",
+  "intro": "Brighton is a Boston neighborhood west of Allston, with a mix of triple-deckers, apartment blocks and longtime residential streets near Boston College. Brighton Center along Washington Street is its everyday shopping spine and a familiar reference point for locating an office.",
+  "areas": [
+   "Brighton Center",
+   "Oak Square",
+   "Cleveland Circle"
+  ],
+  "around": "Green Line B and C service reaches different edges of the neighborhood, and buses run through Brighton Center. Boston Landing has commuter rail; curbside parking is often metered or permit-only."
+ },
+ "burlington": {
+  "county": "Middlesex County",
+  "intro": "Burlington's daytime crowd swells with workers from the office parks along Route 128, and the Burlington Mall area is the town's most familiar landmark. Residents live mostly in quieter streets set back from that corridor, while commuters sometimes book dental visits near work instead.",
+  "areas": [],
+  "around": "Route 128 (Interstate 95), Route 3 and Route 3A frame the town. MBTA bus service reaches Alewife, though most visits are made by car with lot parking."
+ },
+ "chestnut-hill": {
+  "county": "Middlesex County",
+  "intro": "Chestnut Hill is not a single municipality: the name covers a leafy district spread across parts of Newton, Brookline and Boston. Shopping centers along Route 9 and the Boston College area are familiar markers, so check an office's exact street address.",
+  "areas": [],
+  "around": "Route 9 (Boylston Street) is the main road. The Green Line's D branch has a Chestnut Hill stop, and the B branch terminates at Boston College."
+ },
+ "concord": {
+  "county": "Middlesex County",
+  "intro": "Known for the Old North Bridge and Walden Pond, Concord has two distinct village centers and a good deal of conserved land between them. Visitors fill the historic center in fair weather, something locals weigh when choosing where to schedule regular appointments.",
+  "areas": [
+   "Concord Center",
+   "West Concord",
+   "Nine Acre Corner"
+  ],
+  "around": "Route 2, Route 2A and Route 62 are the principal roads. Fitchburg Line trains stop at Concord and West Concord, both within reach of local shops."
+ },
+ "danvers": {
+  "county": "Essex County",
+  "intro": "Danvers, once known as Salem Village, is a North Shore crossroads that combines colonial-era sites with large retail areas such as the Liberty Tree Mall. People from surrounding towns pass through often, and many offices are easy to reach from a highway exit.",
+  "areas": [
+   "Danvers Square",
+   "Danversport",
+   "Hathorne",
+   "Tapleyville"
+  ],
+  "around": "Interstate 95, Route 128, U.S. 1 and Route 114 serve the town. There is no train station in Danvers, so plan on driving or an MBTA bus."
+ },
+ "dartmouth": {
+  "county": "Bristol County",
+  "intro": "Dartmouth is a broad South Coast town between New Bedford and Westport, running from retail corridors in the north to farmland and harbors in the south. Distances are real here, so the village an office sits in is worth checking.",
+  "areas": [
+   "North Dartmouth",
+   "South Dartmouth",
+   "Padanaram",
+   "Russells Mills"
+  ],
+  "around": "Interstate 195 and U.S. 6 are the main east-west routes. SRTA buses connect parts of the town with New Bedford, but most patients drive."
+ },
+ "dedham": {
+  "county": "Norfolk County",
+  "intro": "The Norfolk County seat, Dedham pairs a historic square with its courthouse and cinema against newer shopping at Legacy Place. Both settings are familiar to residents, and the choice often comes down to walkable older streets versus plaza-style convenience.",
+  "areas": [
+   "Dedham Square",
+   "East Dedham",
+   "Oakdale",
+   "Greenlodge",
+   "Riverdale"
+  ],
+  "around": "Interstate 95, U.S. 1 and Route 109 pass through. Franklin Line trains stop at Endicott and Dedham Corporate Center, and the square has time-limited parking."
+ },
+ "dracut": {
+  "county": "Middlesex County",
+  "intro": "Across the Merrimack River from Lowell and reaching up to the New Hampshire line, Dracut is a suburban town without one dominant downtown. Residents tend to orient by village names such as Collinsville, or by their usual route into Lowell.",
+  "areas": [
+   "Collinsville",
+   "Dracut Center",
+   "East Dracut",
+   "Navy Yard"
+  ],
+  "around": "Routes 38, 110 and 113 are the main roads, with Lowell Regional Transit Authority buses on some corridors. River crossings into Lowell can slow at commuting hours."
+ },
+ "duxbury": {
+  "county": "Plymouth County",
+  "intro": "Duxbury is a coastal South Shore town recognized for its long barrier beach, the wooden Powder Point Bridge and a sheltered bay. Homes are spread out around several small village areas, and many residents combine appointments with errands in Kingston or Marshfield.",
+  "areas": [
+   "Snug Harbor",
+   "South Duxbury",
+   "Millbrook",
+   "Hall's Corner"
+  ],
+  "around": "Route 3, Route 3A, Route 14 and Route 53 get people around. A car is the practical choice; the nearest commuter rail boarding is in neighboring Kingston."
+ },
+ "east-longmeadow": {
+  "county": "Hampden County",
+  "intro": "East Longmeadow lies southeast of Springfield, near the Connecticut line, and is known to many by the rotary at its center. Once a source of reddish-brown building stone, it is now chiefly residential, with shops and offices gathered along the roads meeting downtown.",
+  "areas": [],
+  "around": "Route 83 connects with Springfield and northern Connecticut, and PVTA buses serve parts of town. Give yourself a few extra minutes for the center rotary at busy times."
+ },
+ "easthampton": {
+  "county": "Hampshire County",
+  "intro": "Below the ridge of Mount Tom, Easthampton is a former mill city whose old factory buildings now house studios, eateries and small businesses. Nashawannuck Pond sits beside downtown, a handy landmark for anyone finding their way to a first visit.",
+  "areas": [],
+  "around": "Routes 10 and 141 are the main roads, with Interstate 91 a short drive away. PVTA buses link the city with Northampton and Holyoke."
+ },
+ "fairhaven": {
+  "county": "Bristol County",
+  "intro": "Fairhaven faces New Bedford across the Acushnet River and is notable for the ornate public buildings given by industrialist Henry Huttleston Rogers. The older center is compact, while Sconticut Neck stretches well out into Buzzards Bay, adding minutes to any trip.",
+  "areas": [
+   "Fairhaven Center",
+   "North Fairhaven",
+   "Sconticut Neck",
+   "West Island"
+  ],
+  "around": "U.S. 6, Route 240 and Interstate 195 serve drivers, and SRTA buses connect with New Bedford. The harbor bridge on Route 6 can open for boats and delay crossings."
+ },
+ "feeding-hills": {
+  "county": "Hampden County",
+  "intro": "Feeding Hills is the western section of Agawam rather than a town of its own, though it keeps its own mailing name. The area is mostly houses and open stretches, with a small commercial center where the main roads cross.",
+  "areas": [],
+  "around": "Routes 57, 147 and 187 are the roads most people use. Expect to drive, and look toward Agawam Center, West Springfield or Westfield for additional choices."
+ },
+ "franklin": {
+  "county": "Norfolk County",
+  "intro": "Franklin is a growing town near the Interstate 495 belt, with Dean College beside its downtown and a library tied to a gift of books from Benjamin Franklin. Subdivisions spread well beyond the center, so drive time matters when choosing an office.",
+  "areas": [],
+  "around": "Interstate 495 and Route 140 are the chief roads. The Franklin Line has stations downtown near Dean College and at Forge Park, close to the highway."
+ },
+ "gardner": {
+  "county": "Worcester County",
+  "intro": "Gardner calls itself the Chair City, a nod to its furniture-making past that visitors notice in the oversized chair on display. It is a compact hill city that also draws patients from smaller surrounding towns in north central Massachusetts.",
+  "areas": [],
+  "around": "Route 2 provides the main east-west link, with Routes 68, 101 and 140 branching out. MART buses operate locally, though driving is usual for appointments."
+ },
+ "georgetown": {
+  "county": "Essex County",
+  "intro": "Georgetown is a small inland town in Essex County, between the Newburyport and Haverhill areas, with a modest square at its heart and plenty of woodland around it. Local options are limited by size, so residents often consider neighboring towns too.",
+  "areas": [],
+  "around": "Interstate 95 passes the town, and Routes 97 and 133 meet near the center. There is no commuter rail station, so a car is generally needed."
+ },
+ "greenfield": {
+  "county": "Franklin County",
+  "intro": "Greenfield is the seat of Franklin County and the main service town for much of the upper Pioneer Valley, with Poet's Seat Tower overlooking downtown. People often travel in from hill towns, which makes combining dental visits with other errands sensible.",
+  "areas": [],
+  "around": "Interstate 91 and Route 2 meet here. The John W. Olver Transit Center downtown brings together FRTA buses and Amtrak service, and winter weather can lengthen rural drives."
+ },
+ "groveland": {
+  "county": "Essex County",
+  "intro": "On the south bank of the Merrimack River opposite Haverhill, Groveland is a small, mainly residential town. Its limited commercial areas mean many people look across the bridge or to nearby Georgetown and West Newbury for routine services.",
+  "areas": [],
+  "around": "Routes 97 and 113 are the town's through roads, and the Bates Bridge leads to Haverhill. Plan on driving, since local transit options are limited."
+ },
+ "hanover": {
+  "county": "Plymouth County",
+  "intro": "Hanover is a South Shore town where the Route 53 shopping corridor contrasts with quieter historic streets around Four Corners and the North River. Offices near the retail strip are convenient for errand days, though traffic there thickens on weekends.",
+  "areas": [
+   "Hanover Center",
+   "Four Corners",
+   "West Hanover"
+  ],
+  "around": "Route 3, Route 53 and Route 139 handle most trips. No train stops in town, and plaza parking along Route 53 is usually the simplest option."
+ },
+ "hingham": {
+  "county": "Plymouth County",
+  "intro": "Hingham is a harbor town known for the Old Ship Church, the wooded peninsula of World's End and the newer Shipyard development. With shopping split between the square, the waterfront and Derby Street near the highway, convenient offices can be far apart.",
+  "areas": [
+   "Hingham Square",
+   "West Hingham",
+   "South Hingham",
+   "Crow Point",
+   "Hingham Center"
+  ],
+  "around": "Route 3, Route 3A and Route 228 are key roads. Greenbush Line trains and the Boston ferry from the Shipyard serve commuters; rotary traffic can bunch at rush hour."
+ },
+ "holbrook": {
+  "county": "Norfolk County",
+  "intro": "Holbrook is a compact residential town tucked between Braintree, Randolph and Brockton. Its small size means a dental office a few minutes over the town line can be just as handy as one near the local center.",
+  "areas": [],
+  "around": "Routes 37 and 139 cross the town. Holbrook/Randolph station, on the commuter rail line toward Middleborough, serves riders heading to or from Boston."
+ },
+ "holden": {
+  "county": "Worcester County",
+  "intro": "Holden rises into the hills northwest of Worcester and is made up of a town center plus old mill villages. Families often weigh a close-to-home office in Holden against one in Worcester near a workplace or school.",
+  "areas": [
+   "Holden Center",
+   "Jefferson",
+   "Chaffins"
+  ],
+  "around": "Route 122A and Route 31 are the main roads. A car is the usual way to appointments, and winter conditions on the hills can slow travel."
+ },
+ "hudson": {
+  "county": "Middlesex County",
+  "intro": "Hudson grew up around mills on the Assabet River and now has a lively downtown of restaurants and independent businesses. The town is small enough that most homes are a short drive from Main Street, where evening parking fills up faster.",
+  "areas": [],
+  "around": "Routes 62 and 85 meet downtown, with Interstates 495 and 290 close by. Use municipal lots or street spaces in the center, and expect to drive."
+ },
+ "hyannis": {
+  "county": "Barnstable County",
+  "intro": "Hyannis is a village within the Town of Barnstable and serves as a commercial hub for Cape Cod, with Main Street, the harbor and island ferries. Year-round residents from across the mid-Cape come in for services, and summer visitors swell the streets.",
+  "areas": [],
+  "around": "Routes 6, 28 and 132 funnel into the village. Cape Cod Regional Transit Authority buses use the Hyannis Transportation Center; avoid peak beach traffic for appointments when you can."
+ },
+ "jamaica-plain": {
+  "county": "Suffolk County",
+  "intro": "Jamaica Plain, usually shortened to JP, is a Boston neighborhood framed by Jamaica Pond and the Arnold Arboretum. Centre and South streets are lined with independent businesses, and many residents prefer a dentist they can reach on foot or by bike.",
+  "areas": [
+   "Hyde Square",
+   "Jackson Square",
+   "Forest Hills",
+   "Egleston Square"
+  ],
+  "around": "Orange Line stations include Jackson Square, Stony Brook, Green Street and Forest Hills, and the 39 bus follows Centre Street. Parking can be scarce near the busiest blocks."
+ },
+ "lakeville": {
+  "county": "Plymouth County",
+  "intro": "Lakeville lives up to its name, with large ponds including Assawompset and Long Pond shaping where roads can go. It is a spread-out, low-density town, so residents commonly use offices in Middleborough or Taunton as well as closer ones.",
+  "areas": [],
+  "around": "Interstate 495 and Routes 18, 79 and 105 serve the town. Driving is the practical option, and routes around the ponds can be less direct than they look."
+ },
+ "lenox": {
+  "county": "Berkshire County",
+  "intro": "Lenox is a Berkshire town famous for Tanglewood, Shakespeare & Company and its Gilded Age estates. The village center is walkable, but summer concert season brings heavy visitor traffic that residents may want to avoid when booking midday or weekend appointments.",
+  "areas": [
+   "Lenox Village",
+   "Lenox Dale",
+   "New Lenox"
+  ],
+  "around": "U.S. 7, Route 7A, U.S. 20 and Route 183 are the roads in use. BRTA buses connect with Pittsfield and Lee, though many people drive."
+ },
+ "lexington": {
+  "county": "Middlesex County",
+  "intro": "Famous for the Battle Green where the Revolutionary War began, Lexington is a residential town with its busiest shops along Massachusetts Avenue in the center. Spring commemorations and tourist season can make that area harder to navigate than usual.",
+  "areas": [
+   "Lexington Center",
+   "East Lexington",
+   "North Lexington"
+  ],
+  "around": "Route 2, Interstate 95 and Route 4/225 are the main approaches. MBTA buses run to Alewife, and the Minuteman Bikeway passes right by the center."
+ },
+ "longmeadow": {
+  "county": "Hampden County",
+  "intro": "Longmeadow is a leafy residential suburb on Springfield's southern edge, recognized for its long town green lined with older homes. Commercial space is concentrated in a few places, including the Longmeadow Shops, so many residents also consider East Longmeadow or Springfield.",
+  "areas": [],
+  "around": "Interstate 91 and U.S. 5 run along the western side. Driving is typical, and school dismissal times are worth avoiding on the main residential streets."
+ },
+ "ludlow": {
+  "county": "Hampden County",
+  "intro": "Across the Chicopee River from Springfield's Indian Orchard section, Ludlow is known for its strong Portuguese community and the redeveloping Ludlow Mills. East Street is a familiar everyday corridor, while the town's eastern parts are noticeably more rural.",
+  "areas": [],
+  "around": "The Massachusetts Turnpike has an exit in Ludlow, and Route 21 runs north from the river. PVTA buses reach parts of town from Springfield."
+ },
+ "lunenburg": {
+  "county": "Worcester County",
+  "intro": "Lunenburg is a quieter town beside Fitchburg and Leominster, with a traditional center and Lake Whalom on its southern side. Residents often split errands between local businesses and the two neighboring cities, which widens the choice for dental visits.",
+  "areas": [],
+  "around": "Route 2A and Route 13 are the main routes, with Route 2 a short drive south. Most patients arrive by car and find parking on site."
+ },
+ "mansfield": {
+  "county": "Bristol County",
+  "intro": "Mansfield is a commuter-friendly town where a walkable downtown grew up around the railroad, and the Xfinity Center draws concert crowds each summer. On show evenings, roads on the south side get congested, which matters for late-day appointments there.",
+  "areas": [],
+  "around": "Interstates 95 and 495 and Routes 106 and 140 serve drivers. Mansfield station on the Providence/Stoughton Line sits downtown, with commuter lots that fill early."
+ },
+ "mashpee": {
+  "county": "Barnstable County",
+  "intro": "Mashpee, on Cape Cod's southern side, is the homeland of the Mashpee Wampanoag Tribe and includes the village-style Mashpee Commons shopping area. Seasonal residents change the pace considerably, so booking ahead for summer weeks is a sensible habit here.",
+  "areas": [
+   "Mashpee Commons",
+   "New Seabury",
+   "Popponesset"
+  ],
+  "around": "Routes 28, 130 and 151 are the main roads, meeting near the large rotary by Mashpee Commons. Expect to drive and to allow extra time in July and August."
+ },
+ "melrose": {
+  "county": "Middlesex County",
+  "intro": "A small city just north of Boston, Melrose is mostly residential, with Victorian-era houses and a walkable Main Street downtown. Many households commute into Boston, making early or late appointment times a point worth asking an office about.",
+  "areas": [
+   "Melrose Highlands",
+   "Wyoming Hill",
+   "Cedar Park"
+  ],
+  "around": "Haverhill Line trains stop at Wyoming Hill, Melrose/Cedar Park and Melrose Highlands, and Oak Grove on the Orange Line is nearby. Main Street and Lebanon Street carry local traffic."
+ },
+ "middleborough": {
+  "county": "Plymouth County",
+  "intro": "Middleborough is one of the state's largest towns by land area, with a historic downtown surrounded by farms, cranberry bogs and outlying villages. Two addresses in town can be a long drive apart, so check the map rather than the town name.",
+  "areas": [
+   "Middleborough Center",
+   "North Middleborough",
+   "South Middleborough",
+   "Rock Village"
+  ],
+  "around": "Interstate 495, U.S. 44 and Routes 18, 28 and 105 cross the town. MBTA commuter rail serves Middleborough, but reaching outlying villages generally requires a car."
+ },
+ "middleton": {
+  "county": "Essex County",
+  "intro": "Middleton is a small North Shore town along the Ipswich River, bordering Danvers and North Andover. Route 114 is where most shops and professional offices cluster, so even residents of the side streets usually know the commercial strip well.",
+  "areas": [],
+  "around": "Route 114 and Route 62 are the principal roads. There is no train service in town; arrive by car, and expect heavier traffic on 114 at commuting times."
+ },
+ "milford": {
+  "county": "Worcester County",
+  "intro": "Milford was built on pink granite quarrying and today acts as a service center for towns around the Interstate 495 corridor. Its busy Main Street and strong immigrant communities, including many Portuguese and Brazilian families, give downtown a distinct character.",
+  "areas": [],
+  "around": "Interstate 495 and Routes 16, 85, 109 and 140 serve the town. Driving is usual; downtown has street spaces and lots, while highway-side plazas have their own parking."
+ },
+ "milton": {
+  "county": "Norfolk County",
+  "intro": "Milton borders Boston's southern neighborhoods and rises toward the Blue Hills Reservation. It is predominantly residential, with a couple of small business areas, so patients often choose between East Milton Square, Milton Village or an office just over the line.",
+  "areas": [
+   "East Milton",
+   "Milton Village",
+   "Brush Hill"
+  ],
+  "around": "The Mattapan trolley connects with the Red Line at Ashmont, while Interstate 93 and Routes 28 and 138 serve drivers. East Milton Square parking can be tight."
+ },
+ "needham": {
+  "county": "Norfolk County",
+  "intro": "Needham is a western suburb bounded along much of its edge by the Charles River. Its center and Needham Heights each have their own shops, giving families a couple of natural places to look for a nearby dentist.",
+  "areas": [
+   "Needham Center",
+   "Needham Heights",
+   "Needham Junction",
+   "Birds Hill"
+  ],
+  "around": "Interstate 95 and Route 135 are the main roads. The Needham Line stops at Hersey, Needham Junction, Needham Center and Needham Heights."
+ },
+ "newburyport": {
+  "county": "Essex County",
+  "intro": "At the mouth of the Merrimack River, Newburyport has a brick-built downtown, a waterfront and access to Plum Island. Summer and weekend visitors crowd the historic core, so residents may prefer weekday appointments or offices out toward Storey Avenue.",
+  "areas": [
+   "Downtown",
+   "South End",
+   "Joppa",
+   "Plum Island"
+  ],
+  "around": "Interstate 95, U.S. 1, Route 1A and Route 113 serve the city. Newburyport is the end of a commuter rail line; use the garage or lots downtown."
+ },
+ "north-andover": {
+  "county": "Essex County",
+  "intro": "North Andover combines an old New England common in the Old Center with mill-district streets closer to Lawrence and the Merrimack College campus. The southern part is greener and more spread out, which affects how handy any one office will be.",
+  "areas": [
+   "Old Center",
+   "Machine Shop Village",
+   "Downtown"
+  ],
+  "around": "Interstate 495 and Routes 114, 125 and 133 carry traffic. Commuter trains are boarded in neighboring towns and cities, so most residents drive to appointments."
+ },
+ "north-dartmouth": {
+  "county": "Bristol County",
+  "intro": "North Dartmouth is the busier northern part of Dartmouth, home to the UMass Dartmouth campus and the town's main mall and plaza district. Students, shoppers and longtime residents all share these roads, particularly along State Road and Faunce Corner.",
+  "areas": [],
+  "around": "Interstate 195 and U.S. 6 give direct access from New Bedford and Westport. SRTA buses reach the mall area and university, and offices usually offer lot parking."
+ },
+ "north-easton": {
+  "county": "Bristol County",
+  "intro": "North Easton is a village within the Town of Easton, shaped by the Ames shovel-making family and the buildings H. H. Richardson designed for them. The historic center is small, with further shops and offices spread along the town's main roads.",
+  "areas": [],
+  "around": "Routes 106, 123 and 138 are the nearby through roads, and Route 24 is a short drive east. Plan on traveling by car and parking at the office."
+ },
+ "northborough": {
+  "county": "Worcester County",
+  "intro": "Northborough lies between Worcester and Marlborough, with a small downtown on the Assabet River and large newer shopping areas toward Route 9. Residents are well placed to look in either direction if a preferred appointment time is not available locally.",
+  "areas": [],
+  "around": "U.S. 20 runs through the center, with Route 9, Interstate 290 and Interstate 495 nearby. Driving is the norm, and Main Street slows during the evening rush."
+ },
+ "norton": {
+  "county": "Bristol County",
+  "intro": "Norton is known for Wheaton College and for the wide Norton Reservoir beside its center. The town is mostly suburban and wooded, and its separate village areas mean people sometimes find Mansfield or Attleboro offices closer than ones across town.",
+  "areas": [
+   "Norton Center",
+   "Chartley",
+   "Barrowsville"
+  ],
+  "around": "Routes 123 and 140 meet in town, and Interstate 495 passes through. GATRA buses offer limited service, so most patients come by car."
+ },
+ "norwell": {
+  "county": "Plymouth County",
+  "intro": "Norwell is a wooded South Shore town along the North River, once busy with shipbuilding and now largely single-family neighborhoods. Business activity gathers toward its edges near Route 53 and the highway, which is where many residents go for appointments.",
+  "areas": [
+   "Norwell Center",
+   "Church Hill",
+   "Assinippi",
+   "Accord"
+  ],
+  "around": "Route 3, Route 53 and Route 123 are the main ways in. There is no rail station, and parking is generally available at office buildings."
+ },
+ "norwood": {
+  "county": "Norfolk County",
+  "intro": "Norwood has a defined downtown around its town square, along with the long run of car dealerships on Route 1 known as the Automile. It is denser than several neighbors, and some residents can walk from home to central offices.",
+  "areas": [],
+  "around": "U.S. 1 and Route 1A run through, with Interstate 95 close by. Franklin Line trains stop at Norwood Depot, Norwood Central and Windsor Gardens."
+ },
+ "osterville": {
+  "county": "Barnstable County",
+  "intro": "Osterville is a village of the Town of Barnstable on Nantucket Sound, associated with boatbuilding and a trim, walkable Main Street. It is quieter than nearby Hyannis, and residents often look there too when they need a wider choice of offices.",
+  "areas": [],
+  "around": "Reach the village from Route 28 by local roads such as Osterville-West Barnstable Road. A car is the practical option, and summer parking near Main Street gets scarce."
+ },
+ "plainville": {
+  "county": "Norfolk County",
+  "intro": "Plainville is a small town near the Rhode Island line, recognized for Plainridge Park Casino and its retail frontage on Route 1. Neighboring Wrentham and North Attleborough are close enough that residents often treat the area as one shopping district.",
+  "areas": [],
+  "around": "U.S. 1, Route 1A, Route 106 and Route 152 cross the town, with Interstate 495 at hand. Expect to drive to appointments and park on site."
+ },
+ "raynham": {
+  "county": "Bristol County",
+  "intro": "Raynham adjoins Taunton and has become a convenient stop for shopping and services along its main highways. Behind the commercial strips are residential streets and wetlands, so travel between parts of town usually funnels onto a few familiar roads.",
+  "areas": [],
+  "around": "U.S. 44, Route 138, Route 24 and Interstate 495 meet in and around town. Traffic on Route 44 builds at rush hour, so leave a little leeway."
+ },
+ "reading": {
+  "county": "Middlesex County",
+  "intro": "Reading is a northern suburb with a traditional downtown around Main and Haven streets, a short walk from the train. Its mostly residential layout means many families pick an office near the center or close to their children's school route.",
+  "areas": [],
+  "around": "Interstate 93, Interstate 95 and Route 28 give highway access. Reading station on the Haverhill Line serves downtown, where on-street parking comes with time limits."
+ },
+ "sandwich": {
+  "county": "Barnstable County",
+  "intro": "Sandwich is the oldest town on Cape Cod, known for its glassmaking history, Shawme Pond and Heritage Museums and Gardens. The historic village sits near the canal, while newer neighborhoods such as Forestdale lie well to the south.",
+  "areas": [
+   "Sandwich Village",
+   "East Sandwich",
+   "Forestdale"
+  ],
+  "around": "U.S. 6, Route 6A and Route 130 are the main roads. Driving is generally needed, and the narrow village streets are busiest during summer."
+ },
+ "saugus": {
+  "county": "Essex County",
+  "intro": "Saugus preserves a seventeenth-century ironworks site and is also well known for the commercial stretch of Route 1 cutting through it. Distinct village areas lie on either side, and crossing the highway can add more time than the distance suggests.",
+  "areas": [
+   "Cliftondale",
+   "Saugus Center",
+   "East Saugus",
+   "North Saugus",
+   "Lynnhurst"
+  ],
+  "around": "U.S. 1 and Route 107 are the major roads. MBTA buses serve local centers, and drivers should note where Route 1 allows turns around before setting out."
+ },
+ "seekonk": {
+  "county": "Bristol County",
+  "intro": "Seekonk borders East Providence, so daily life often crosses into Rhode Island for work, shopping and appointments. The town's own commercial activity lines Route 6, with quieter residential and farm areas stretching away from it.",
+  "areas": [],
+  "around": "U.S. 6, Interstate 195 and Routes 114A and 152 serve the town. Check which state an office is in before booking, since insurance networks may differ."
+ },
+ "shrewsbury": {
+  "county": "Worcester County",
+  "intro": "Shrewsbury sits just east of Worcester across Lake Quinsigamond, a well-known rowing venue. It has an older town center on higher ground and busy shopping along Route 9, offering two quite different settings for a dental visit.",
+  "areas": [],
+  "around": "Route 9, U.S. 20, Route 140 and Interstate 290 are the key roads. WRTA buses reach parts of town from Worcester, though parking at plazas makes driving easy."
+ },
+ "somerset": {
+  "county": "Bristol County",
+  "intro": "Somerset runs along the west bank of the Taunton River, looking across to Fall River. It is chiefly residential, with shops along Grand Army Highway and the county roads, and many residents are used to crossing the river for services.",
+  "areas": [],
+  "around": "U.S. 6, Route 103, Route 138 and Interstate 195 connect the town. The Braga and Veterans Memorial bridges lead to Fall River, and congestion there can affect timing."
+ },
+ "south-easton": {
+  "county": "Bristol County",
+  "intro": "South Easton is the southern part of the Town of Easton, bordering Raynham, West Bridgewater and Norton. It has a more roadside, spread-out character than the historic village to the north, with offices and plazas set along the main routes.",
+  "areas": [],
+  "around": "Routes 106 and 138 are the usual approaches, and Route 24 is nearby. Appointments are typically a drive, with parking at the door or in a shared lot."
+ },
+ "south-hadley": {
+  "county": "Hampshire County",
+  "intro": "South Hadley is home to Mount Holyoke College, whose campus faces the Village Commons shops and cinema. The Falls section near the Connecticut River has an older mill-village feel, so residents tend to think of the town as having two centers.",
+  "areas": [],
+  "around": "Routes 116, 202 and 33 are the main roads. PVTA buses link the college area with Holyoke and Amherst, useful for students arranging dental care."
+ },
+ "south-hamilton": {
+  "county": "Essex County",
+  "intro": "South Hamilton is the part of the Town of Hamilton that includes its main business area, near Wenham and Gordon-Conwell Theological Seminary. The surroundings are horse country and woodland, with a small cluster of shops and services close to the railroad.",
+  "areas": [],
+  "around": "Route 1A (Bay Road) is the main street through. Hamilton/Wenham station on the Newburyport branch of the commuter rail sits near the shops, and Route 128 is a short drive south."
+ },
+ "southampton": {
+  "county": "Hampshire County",
+  "intro": "Southampton is a rural Hampshire County town southwest of Northampton, with farms, forested hills and a small center along College Highway. Choices close to home are few by nature, so many residents look to Easthampton, Westfield or Northampton as well.",
+  "areas": [],
+  "around": "Route 10 (College Highway) is the main north-south road. You will almost certainly drive, and snowy days can make the outlying roads slower."
+ },
+ "southborough": {
+  "county": "Worcester County",
+  "intro": "Southborough is a MetroWest town of reservoirs, St. Mark's School and a handful of historic villages. Its commercial pockets are modest and scattered, so the most convenient dentist may depend on whether your day takes you toward Route 9 or the center.",
+  "areas": [
+   "Cordaville",
+   "Fayville",
+   "Southville"
+  ],
+  "around": "Routes 9, 30 and 85 are the local roads, with Interstate 495 and the Turnpike close. Southborough station on the Framingham/Worcester Line serves commuters."
+ },
+ "southwick": {
+  "county": "Hampden County",
+  "intro": "Southwick is easy to spot on a map as the notch that dips into Connecticut, with the Congamond Lakes along its southern end. The town has a rural-suburban mix, and College Highway holds most of the businesses residents visit.",
+  "areas": [],
+  "around": "Route 10/202 and Routes 57 and 168 are the roads in use. Plan to drive; Westfield and Agawam are the nearby places for a broader selection."
+ },
+ "stoneham": {
+  "county": "Middlesex County",
+  "intro": "Stoneham borders the Middlesex Fells and counts the Stone Zoo among its landmarks. The compact center around Central Square is surrounded by established neighborhoods, so many residents are only minutes from Main Street and the offices along it.",
+  "areas": [],
+  "around": "Interstates 93 and 95 and Route 28 give quick access. MBTA buses link to the Orange Line, but check parking arrangements for offices on Main Street."
+ },
+ "stoughton": {
+  "county": "Norfolk County",
+  "intro": "Stoughton is a diverse Norfolk County town with a busy center and a long retail stretch on Route 138. Residents range from households near the downtown tracks to those in wooded areas toward Easton and Canton.",
+  "areas": [],
+  "around": "Route 24 and Routes 27, 138 and 139 serve drivers. Stoughton station, the end of its commuter rail branch, is downtown, and BAT buses connect toward Brockton."
+ },
+ "sudbury": {
+  "county": "Middlesex County",
+  "intro": "Sudbury is a semi-rural western suburb known for Longfellow's Wayside Inn and extensive wetlands along the Sudbury River. Most shops and professional offices line Boston Post Road, making that corridor the natural starting point when searching for a local dentist.",
+  "areas": [
+   "Sudbury Center",
+   "South Sudbury",
+   "North Sudbury"
+  ],
+  "around": "U.S. 20, Route 27 and Route 117 are the principal roads. With no train station in town, patients drive, and Route 20 is slow at peak hours."
+ },
+ "swampscott": {
+  "county": "Essex County",
+  "intro": "Swampscott is a small seaside town next to Lynn and Marblehead, with fishing boats and beaches along Humphrey Street. Its compact size means most residents are close to an office, though the oceanfront can be busy on warm weekends.",
+  "areas": [],
+  "around": "Route 1A and Route 129 are the main roads. Swampscott station offers commuter rail to Boston and the North Shore, and winter parking restrictions are worth checking."
+ },
+ "swansea": {
+  "county": "Bristol County",
+  "intro": "Swansea lies between Fall River and the Rhode Island border, with inlets of Mount Hope Bay reaching into its southern side. Retail gathers along Route 6, while villages such as Ocean Grove keep a more residential, waterside feel.",
+  "areas": [
+   "Swansea Village",
+   "North Swansea",
+   "Ocean Grove"
+  ],
+  "around": "Interstate 195, U.S. 6, Route 103 and Route 118 are the routes to know. Driving is typical, with straightforward parking at most roadside offices."
+ },
+ "tewksbury": {
+  "county": "Middlesex County",
+  "intro": "Tewksbury adjoins Lowell and is a largely suburban town strung along Main Street, also known as Route 38. Many households work in the surrounding office corridors, so a dentist near the highway can be as practical as one near home.",
+  "areas": [],
+  "around": "Route 38, Route 133, Interstate 495 and Interstate 93 serve the town. LRTA buses cover some stretches, but most appointments are reached by car."
+ },
+ "wakefield": {
+  "county": "Middlesex County",
+  "intro": "Wakefield's signature feature is Lake Quannapowitt, whose loop path sits right beside the downtown common. The walkable center and the Greenwood neighborhood to the south give residents two familiar areas to weigh when choosing where to go.",
+  "areas": [
+   "Downtown",
+   "Greenwood",
+   "Montrose"
+  ],
+  "around": "Interstate 95/Route 128 and Route 129 handle through traffic. Haverhill Line trains stop at Wakefield and Greenwood, and some downtown spaces have time limits."
+ },
+ "wareham": {
+  "county": "Plymouth County",
+  "intro": "Wareham is the last stretch of mainland before much of the Cape traffic crosses the canal, with its own coves, bogs and the beach village of Onset. Villages are spread out, so confirm where an office actually is.",
+  "areas": [
+   "Onset",
+   "Wareham Village",
+   "East Wareham",
+   "West Wareham",
+   "Weweantic"
+  ],
+  "around": "U.S. 6, Route 28, Route 25 and Interstate 495 converge here. GATRA buses serve the town, and summer weekend backups on the highways deserve extra time."
+ },
+ "watertown": {
+  "county": "Middlesex County",
+  "intro": "Watertown sits along the Charles River beside Cambridge, with long-established Armenian businesses and the redeveloped Arsenal Yards. It is dense for a suburb, and many residents choose a dentist within walking distance of Watertown Square or Mount Auburn Street.",
+  "areas": [
+   "Watertown Square",
+   "East Watertown",
+   "Coolidge Square"
+  ],
+  "around": "MBTA buses are the transit backbone, including routes to Harvard and toward Kenmore. The Massachusetts Turnpike is nearby; check meters and lots before parking in the square."
+ },
+ "wayland": {
+  "county": "Middlesex County",
+  "intro": "Wayland is a residential town west of Boston with conservation land along the Sudbury River and beaches on Lake Cochituate. It has two main business areas, the traditional center to the north and Cochituate village to the south.",
+  "areas": [],
+  "around": "U.S. 20 and Routes 27, 30 and 126 are the main roads. There is no passenger rail station, so patients normally drive and park at the office."
+ },
+ "wellesley": {
+  "county": "Norfolk County",
+  "intro": "Wellesley is known for Wellesley College, Babson College and a series of neat village centers along Washington Street and nearby. Students and families alike tend to look close to whichever of those centers fits their weekly routine.",
+  "areas": [
+   "Wellesley Square",
+   "Wellesley Hills",
+   "Wellesley Farms",
+   "Linden Square"
+  ],
+  "around": "Routes 9, 16 and 135 carry local traffic. Three commuter rail stations on the Framingham/Worcester Line serve the town, and village parking is often time-limited."
+ },
+ "wellesley-hills": {
+  "county": "Norfolk County",
+  "intro": "Wellesley Hills is one of the village districts of the Town of Wellesley, recognized by its stone clock tower on Washington Street. Small professional buildings and shops sit near the station, with quiet residential slopes all around.",
+  "areas": [],
+  "around": "Route 9 and Route 16 pass close by, and Wellesley Hills station connects with Boston and points west. Look for office lots, as curb space is limited."
+ },
+ "west-bridgewater": {
+  "county": "Plymouth County",
+  "intro": "West Bridgewater is a small town just south of Brockton, with a modest center and a mix of homes, farmland and highway-side businesses. Residents often draw on Brockton, Easton and Bridgewater too, since all are a short drive away.",
+  "areas": [],
+  "around": "Route 24, Route 28 and Route 106 are the main roads. A car is the dependable way to appointments, and parking is rarely complicated."
+ },
+ "west-roxbury": {
+  "county": "Suffolk County",
+  "intro": "West Roxbury is a Boston neighborhood at the city's southwestern edge, with single-family streets that feel more suburban than much of Boston. Centre Street is its main shopping spine, where residents will recognise many of the neighborhood's professional offices.",
+  "areas": [],
+  "around": "Needham Line trains stop at Bellevue, Highland and West Roxbury, and buses run toward Forest Hills. The VFW Parkway helps drivers; side-street parking is easier than on Centre Street."
+ },
+ "westborough": {
+  "county": "Worcester County",
+  "intro": "Westborough sits where the Massachusetts Turnpike meets Interstate 495, bringing office parks alongside a classic rotary-centered downtown. Plenty of people work in town but live elsewhere, so midday dental appointments near the business parks can suit commuters.",
+  "areas": [],
+  "around": "Route 9, Route 30 and Route 135 supplement the two interstates. Westborough station on the Framingham/Worcester Line is outside the center, so a car helps for most trips."
+ },
+ "westford": {
+  "county": "Middlesex County",
+  "intro": "Westford is a hilly town off Interstate 495, known for the Nashoba Valley ski slopes and a historic common. Former mill and quarry villages give it several separate focal points, which is useful to remember when comparing office locations.",
+  "areas": [
+   "Westford Center",
+   "Graniteville",
+   "Forge Village",
+   "Nabnasset"
+  ],
+  "around": "Interstate 495 and Routes 40, 110 and 225 are the main roads. Most residents drive, with commuter rail available in neighboring communities."
+ },
+ "wilbraham": {
+  "county": "Hampden County",
+  "intro": "Wilbraham, east of Springfield, is a quiet town backed by wooded hills and home to Wilbraham and Monson Academy. Its commercial life is mostly along Boston Road in the north, apart from a small village center farther south.",
+  "areas": [],
+  "around": "U.S. 20 (Boston Road) is the main corridor, with the Turnpike accessible in neighboring towns. Driving is the usual choice, and offices tend to have parking."
+ },
+ "williamstown": {
+  "county": "Berkshire County",
+  "intro": "In the far northwestern corner of the state, Williamstown is a college town built around Williams College and visited for the Clark Art Institute. Spring Street is the compact shopping area, and many newcomers arrive with the academic year.",
+  "areas": [],
+  "around": "Route 2 and U.S. 7 meet here. BRTA buses connect with North Adams and the Pittsfield direction; in winter, allow for slower travel on hilly roads."
+ },
+ "wilmington": {
+  "county": "Middlesex County",
+  "intro": "Wilmington is a residential and light-industrial town between Boston and Lowell, with Silver Lake near its center. Employment parks draw daytime traffic, so some patients book near work while families usually favor offices along Main Street.",
+  "areas": [],
+  "around": "Interstate 93 and Routes 38, 62 and 129 are the key roads. Commuter rail serves both Wilmington and North Wilmington stations, on separate lines."
+ },
+ "winchester": {
+  "county": "Middlesex County",
+  "intro": "Winchester is a suburb with a compact downtown beside the Aberjona River and the Mystic Lakes along its southern edge. The center is small and walkable, making it a familiar meeting point for errands, school pickups and appointments alike.",
+  "areas": [],
+  "around": "Routes 3 and 38 pass through, and Interstate 93 is nearby. Lowell Line trains serve the town, including Wedgemere station; downtown parking is time-limited."
+ },
+ "winthrop": {
+  "county": "Suffolk County",
+  "intro": "Winthrop is a small, tightly built town on a peninsula next to Logan Airport, with water on most sides. Since leaving town takes some doing, many residents value finding dental care locally around the Center or Shirley Street.",
+  "areas": [
+   "Winthrop Center",
+   "Point Shirley",
+   "Cottage Park",
+   "Court Park"
+  ],
+  "around": "Route 145 leads off the peninsula toward East Boston and Revere. MBTA buses connect with the Blue Line at Orient Heights, and street parking can be tight."
+ }
+}

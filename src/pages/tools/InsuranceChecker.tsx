@@ -124,9 +124,9 @@ export default function InsuranceChecker() {
   return (
     <PageLayout>
       <SEOHead
-        title={seoContent?.meta_title || "Dental Insurance Checker | AppointPanda"}
+        title={"Dental Insurance Checker | AppointPanda"}
         noindex
-        description={seoContent?.meta_description || "Find dental offices to ask about your insurance. Confirm network status and coverage with your insurer before booking."}
+        description={"Find dental offices to ask about your insurance. Confirm network status and coverage with your insurer before booking."}
         canonical="/tools/insurance-checker/"
       />
 

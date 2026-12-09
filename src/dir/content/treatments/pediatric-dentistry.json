@@ -1,0 +1,117 @@
+{
+  "name": "Pediatric Dentistry",
+  "tagline": "Tooth care from the first baby tooth to the teen years",
+  "summary": "Pediatric dentistry focuses on the mouths of infants, children and teens, including those with special health care needs. Early visits build habits and catch trouble while it is small.",
+  "metaTitle": "Pediatric Dentistry: A Guide for Parents",
+  "metaDescription": "When to book a child's first dental visit, how to care for baby teeth, what happens at appointments and what to do after a mouth injury.",
+  "intro": [
+    "Baby teeth fall out, so it is tempting to think they matter less. In fact they help a child chew and speak, and they hold room for the adult teeth waiting underneath.",
+    "Decay can start as soon as a tooth appears. A calm, early start also helps a child see the dental chair as an ordinary place.",
+    "Parents do most of the daily work. The dental team's role is to check growth, point out weak spots and adjust advice as your child changes from a lap baby to a teenager who packs their own snacks."
+  ],
+  "facts": [
+    {
+      "value": "By age 1",
+      "label": "Recommended first visit"
+    },
+    {
+      "value": "20",
+      "label": "Baby teeth in a full set"
+    },
+    {
+      "value": "Around age 6",
+      "label": "First adult molars often arrive"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Home habits by age",
+      "body": [
+        "Brush twice a day with fluoride toothpaste. Under age 3, use a smear the size of a grain of rice. From 3 to 6, use a pea-sized amount. Children usually need an adult to help or finish the job until about age 7 or 8.",
+        "Avoid putting a baby to bed with a bottle of milk, formula or juice. During the day, limit frequent sipping and sticky snacks. Water is the safest between-meal drink."
+      ]
+    },
+    {
+      "h2": "Preventive care a dentist may suggest",
+      "body": [
+        "The plan changes with your child's age and risk of cavities.",
+        "Ask what each item is for and whether your child needs it now. Fluoride and sealants are common tools against decay, but timing depends on which teeth have come in and how likely cavities are."
+      ],
+      "list": [
+        "Fluoride varnish painted on the teeth",
+        "Sealants over the grooves of back molars",
+        "Space maintainers if a baby tooth is lost early",
+        "Advice on pacifiers and thumb sucking",
+        "A custom or fitted mouthguard for sports"
+      ]
+    },
+    {
+      "h2": "When your child feels scared of the visit",
+      "body": [
+        "Keep your own words simple and upbeat. Skip phrases like \"it won't hurt\" or \"no shots,\" which plant the very worry you want to avoid. Pick a time of day when your child is rested.",
+        "Pediatric dentists often use tell-show-do: they explain a tool, show it, then use it. If a child cannot cooperate for needed treatment, sedation or anesthesia may be discussed. Ask about risks, monitoring and who gives it.",
+        "Teens have their own challenges. Sports drinks, energy drinks, braces, tobacco, vaping and oral piercings can all affect the mouth. Some dentists set aside a few minutes to talk with a teen directly."
+      ]
+    },
+    {
+      "h2": "Bumps, breaks and swelling",
+      "body": [
+        "Call a dentist promptly after a mouth injury, even if the tooth looks fine. Do not push a knocked-out baby tooth back in. A knocked-out adult tooth is different: hold it by the crown, gently put it back in place or keep it in milk, and get care at once.",
+        "Take your child to an emergency room for facial swelling with fever, trouble breathing or swallowing, loss of consciousness or bleeding that continues despite pressure."
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Talk with the parent",
+      "text": "The dentist asks about health, feeding, brushing, fluoride and any habits or concerns."
+    },
+    {
+      "title": "Get comfortable",
+      "text": "A very young child may sit knee to knee on a parent's lap. Older children try the chair."
+    },
+    {
+      "title": "Check and clean",
+      "text": "Teeth, gums, bite and jaw growth are examined, then plaque is cleaned away. X-rays are taken only when needed."
+    },
+    {
+      "title": "Plan ahead",
+      "text": "You leave with advice suited to your child's age and a date for the next visit."
+    }
+  ],
+  "questions": [
+    "Is my child at low or high risk for cavities, and what makes you say so?",
+    "Does our water have fluoride, or should we think about other sources?",
+    "Are my child's molars ready for sealants?",
+    "Should we be concerned about thumb or pacifier use yet?",
+    "When should an orthodontist take a first look?"
+  ],
+  "faqs": [
+    {
+      "q": "Why fill a baby tooth that will fall out?",
+      "a": "A cavity can grow, cause pain and infection and affect the adult tooth below. Some baby molars stay until age 10 to 12."
+    },
+    {
+      "q": "Can my child see our family dentist?",
+      "a": "Often, yes. Many general dentists treat children. A pediatric dentist may be helpful for very young, anxious or medically complex patients."
+    },
+    {
+      "q": "My baby is teething. What is safe?",
+      "a": "Try a clean chilled teething ring or gentle gum rubbing. Avoid numbing gels with benzocaine for young children, and ask your pediatrician before giving medicine."
+    },
+    {
+      "q": "An adult tooth is coming in behind a baby tooth. Is that a problem?",
+      "a": "It happens often with lower front teeth, and the baby tooth may loosen on its own. Have it checked if it stays put."
+    },
+    {
+      "q": "Can I stay in the room?",
+      "a": "Policies differ between offices and by the child's age. Ask when you schedule so your child knows what to expect."
+    }
+  ],
+  "provider": "A pediatric dentist completes additional specialty training in children's dentistry after dental school. General or family dentists also provide routine care for many children.",
+  "related": [
+    "dental-sealants",
+    "fluoride-treatment",
+    "sports-mouthguards"
+  ]
+}

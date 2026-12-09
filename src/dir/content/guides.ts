@@ -1,0 +1,76 @@
+// Generated list of treatment guides.
+import all_on_4_implants from './treatments/all-on-4-implants.json';
+import bone_grafting from './treatments/bone-grafting.json';
+import braces from './treatments/braces.json';
+import cosmetic_dentistry from './treatments/cosmetic-dentistry.json';
+import deep_cleaning from './treatments/deep-cleaning.json';
+import dental_bonding from './treatments/dental-bonding.json';
+import dental_bridges from './treatments/dental-bridges.json';
+import dental_checkup from './treatments/dental-checkup.json';
+import dental_crowns from './treatments/dental-crowns.json';
+import dental_fillings from './treatments/dental-fillings.json';
+import dental_implants from './treatments/dental-implants.json';
+import dental_sealants from './treatments/dental-sealants.json';
+import dental_veneers from './treatments/dental-veneers.json';
+import dental_x_rays from './treatments/dental-x-rays.json';
+import dentures from './treatments/dentures.json';
+import emergency_dental_care from './treatments/emergency-dental-care.json';
+import fluoride_treatment from './treatments/fluoride-treatment.json';
+import full_mouth_reconstruction from './treatments/full-mouth-reconstruction.json';
+import general_dentistry from './treatments/general-dentistry.json';
+import gum_contouring from './treatments/gum-contouring.json';
+import gum_treatment from './treatments/gum-treatment.json';
+import inlays_onlays from './treatments/inlays-onlays.json';
+import invisalign from './treatments/invisalign.json';
+import laser_dentistry from './treatments/laser-dentistry.json';
+import night_guards from './treatments/night-guards.json';
+import pediatric_dentistry from './treatments/pediatric-dentistry.json';
+import root_canal_treatment from './treatments/root-canal-treatment.json';
+import sedation_dentistry from './treatments/sedation-dentistry.json';
+import smile_makeover from './treatments/smile-makeover.json';
+import sports_mouthguards from './treatments/sports-mouthguards.json';
+import teeth_cleaning from './treatments/teeth-cleaning.json';
+import teeth_whitening from './treatments/teeth-whitening.json';
+import tmj_treatment from './treatments/tmj-treatment.json';
+import tooth_extraction from './treatments/tooth-extraction.json';
+import wisdom_teeth_removal from './treatments/wisdom-teeth-removal.json';
+
+export type Guide = typeof all_on_4_implants & { sections: { h2: string; body: string[]; list?: string[] }[] };
+
+export const GUIDES: Record<string, Guide> = {
+  'all-on-4-implants': all_on_4_implants as Guide,
+  'bone-grafting': bone_grafting as Guide,
+  'braces': braces as Guide,
+  'cosmetic-dentistry': cosmetic_dentistry as Guide,
+  'deep-cleaning': deep_cleaning as Guide,
+  'dental-bonding': dental_bonding as Guide,
+  'dental-bridges': dental_bridges as Guide,
+  'dental-checkup': dental_checkup as Guide,
+  'dental-crowns': dental_crowns as Guide,
+  'dental-fillings': dental_fillings as Guide,
+  'dental-implants': dental_implants as Guide,
+  'dental-sealants': dental_sealants as Guide,
+  'dental-veneers': dental_veneers as Guide,
+  'dental-x-rays': dental_x_rays as Guide,
+  'dentures': dentures as Guide,
+  'emergency-dental-care': emergency_dental_care as Guide,
+  'fluoride-treatment': fluoride_treatment as Guide,
+  'full-mouth-reconstruction': full_mouth_reconstruction as Guide,
+  'general-dentistry': general_dentistry as Guide,
+  'gum-contouring': gum_contouring as Guide,
+  'gum-treatment': gum_treatment as Guide,
+  'inlays-onlays': inlays_onlays as Guide,
+  'invisalign': invisalign as Guide,
+  'laser-dentistry': laser_dentistry as Guide,
+  'night-guards': night_guards as Guide,
+  'pediatric-dentistry': pediatric_dentistry as Guide,
+  'root-canal-treatment': root_canal_treatment as Guide,
+  'sedation-dentistry': sedation_dentistry as Guide,
+  'smile-makeover': smile_makeover as Guide,
+  'sports-mouthguards': sports_mouthguards as Guide,
+  'teeth-cleaning': teeth_cleaning as Guide,
+  'teeth-whitening': teeth_whitening as Guide,
+  'tmj-treatment': tmj_treatment as Guide,
+  'tooth-extraction': tooth_extraction as Guide,
+  'wisdom-teeth-removal': wisdom_teeth_removal as Guide,
+};

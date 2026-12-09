@@ -1,0 +1,116 @@
+{
+  "name": "Gum Contouring",
+  "tagline": "Reshaping an uneven or heavy gumline",
+  "summary": "Gum contouring trims or repositions gum tissue to change how much of each tooth shows. It may be done for looks, or to expose more tooth before a repair.",
+  "metaTitle": "Gum Contouring: Reshaping a Gummy or Uneven Smile",
+  "metaDescription": "See who gum contouring may help, how a scalpel or laser reshapes the gumline, what healing is like and what to ask before you agree.",
+  "intro": [
+    "Teeth can look short or lopsided even when they are a normal size. Often the reason is where the gum sits. Gum contouring changes that border so the visible part of the teeth looks more even.",
+    "You may also hear the terms gingivectomy or crown lengthening. A gingivectomy removes gum tissue only. Crown lengthening may also reshape a little of the bone underneath."
+  ],
+  "facts": [
+    {
+      "value": "Often 1 visit",
+      "label": "For the procedure itself"
+    },
+    {
+      "value": "Local numbing",
+      "label": "Usual way to control pain"
+    },
+    {
+      "value": "Hard to undo",
+      "label": "Removed gum may need grafting"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Why a smile can look gummy",
+      "body": [
+        "The cause decides whether trimming will help at all. Sometimes gum tissue never moved back fully after the adult teeth came in. In other people the gums have swollen or overgrown from plaque, or from certain seizure, blood pressure or immune-suppressing medicines.",
+        "A gummy smile can also come from the way the upper jaw grew or how high the lip lifts. Cutting gum will not correct those. Your dentist may suggest orthodontics, jaw surgery or no treatment instead.",
+        "Teeth themselves can add to the effect. Worn or small teeth may look short even when the gums are in a normal place. In that case, bonding, veneers or crowns could matter more than moving the gum."
+      ]
+    },
+    {
+      "h2": "Checks that come before any trimming",
+      "body": [
+        "Healthy gums come first. Active gum disease needs treatment before cosmetic reshaping. The dentist measures the pockets around the teeth, takes X-rays and finds out where the bone sits. If the bone is close to the gum edge, removing soft tissue alone may let it creep back.",
+        "Tell the dentist if you smoke, have diabetes, take blood thinners or have a condition that slows healing. These can change the timing or the plan.",
+        "Ask to see photos of your own mouth with the planned changes marked. It is easier to speak up about symmetry before the work than after it."
+      ]
+    },
+    {
+      "h2": "Healing at home",
+      "body": [
+        "Soreness and mild swelling are common for several days. The surface of the gum usually settles within a few weeks. If bone was reshaped, the final position can take months to settle, and any new crown or veneer may wait until then."
+      ],
+      "list": [
+        "Eat soft, cool or lukewarm foods at first",
+        "Skip spicy, crunchy and acidic items while tender",
+        "Brush and rinse exactly as your dentist directs",
+        "Avoid tobacco, which slows healing"
+      ]
+    },
+    {
+      "h2": "Risks and limits to weigh",
+      "body": [
+        "Possible problems include bleeding, infection, tooth sensitivity and a gumline that heals unevenly. Taking away too much can expose the root. Contouring also cannot add tissue. Receding gums call for a different procedure, such as a graft.",
+        "The price varies with the number of teeth treated, whether bone is involved, the training of the provider and the type of anesthesia. Insurance often treats cosmetic reshaping differently from work needed to restore a tooth.",
+        "Contact the office quickly if bleeding does not slow with gentle pressure, swelling keeps growing, you notice pus or you run a fever."
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Design the new line",
+      "text": "The dentist marks or mocks up the planned edge so you can see the goal before anything is removed."
+    },
+    {
+      "title": "Numb the area",
+      "text": "A local anesthetic is given. You stay awake and may feel pressure."
+    },
+    {
+      "title": "Reshape the tissue",
+      "text": "Gum is removed or moved with a scalpel or a dental laser. Bone is adjusted too if the plan calls for it."
+    },
+    {
+      "title": "Protect and review",
+      "text": "You may get stitches or a soft dressing. A follow-up visit checks how the edge is healing."
+    }
+  ],
+  "questions": [
+    "What is causing my gum display, and will contouring address that cause?",
+    "Will you need to reshape bone, or only soft tissue?",
+    "Can I see a mock-up of the planned gumline?",
+    "How likely is regrowth in my case?",
+    "Should this happen before or after other cosmetic work?"
+  ],
+  "faqs": [
+    {
+      "q": "Will my gums grow back?",
+      "a": "Some regrowth can happen, especially if the underlying cause remains or the bone sits close to the new edge. Planning around bone level and keeping plaque down both help."
+    },
+    {
+      "q": "Does it hurt?",
+      "a": "Local numbing blocks sharp pain during the work. Afterward the area is usually sore for a few days. Ask which pain relievers are safe for you."
+    },
+    {
+      "q": "Is a laser better than a scalpel?",
+      "a": "Each has its uses. A soft tissue laser can limit bleeding in some cases, but it does not suit every plan, such as many that involve bone. The skill and planning matter more than the tool."
+    },
+    {
+      "q": "Can it be done during braces?",
+      "a": "Gums sometimes puff up with braces because cleaning is harder. Dentists often wait to see how they look after the braces come off and swelling fades."
+    },
+    {
+      "q": "Is this the same as gum disease surgery?",
+      "a": "No. Surgery for gum disease aims to reach infection and save support around teeth. Contouring mainly changes shape, although the tools can look similar."
+    }
+  ],
+  "provider": "Periodontists, who specialize in the gums and supporting bone, commonly perform this procedure. Some general dentists with added training also offer it, especially for minor soft tissue changes.",
+  "related": [
+    "laser-dentistry",
+    "smile-makeover",
+    "dental-veneers"
+  ]
+}

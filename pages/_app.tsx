@@ -8,9 +8,10 @@ import {
   QueryClient,
   QueryClientProvider,
 } from "@tanstack/react-query";
-import { Nunito } from "next/font/google";
+import { Urbanist } from "next/font/google";
 import dynamic from "next/dynamic";
 import "@/index.css";
+import "@/dir/theme.css";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { Toaster } from "@/components/ui/toaster";
 import { Toaster as Sonner } from "@/components/ui/sonner";
@@ -21,7 +22,8 @@ import { useDynamicFavicon } from "@/hooks/useDynamicFavicon";
 import { usePerformanceMonitor } from "@/hooks/usePerformanceMonitor";
 import { ErrorBoundary } from "@/components/common/ErrorBoundary";
 
-const nunito = Nunito({
+// The variable keeps its old name so existing styles pick up the new typeface.
+const nunito = Urbanist({
   subsets: ['latin'],
   weight: ['400', '500', '600', '700', '800'],
   display: 'swap',
@@ -110,7 +112,7 @@ function RouteChangeHandler({ children }: { children: React.ReactNode }) {
   );
 }
 
-export default function App({ Component, pageProps }: AppProps) {
+export default function App({ Component, pageProps, router }: AppProps) {
   const [queryClient] = useState(() => new QueryClient());
 
   useEffect(() => {
@@ -137,7 +139,8 @@ export default function App({ Component, pageProps }: AppProps) {
                   <VisitorTracker />
                   <DynamicFavicon />
                   <PerformanceMonitor />
-                  <PandaBot />
+                  {/* Booking and practice pages have their own buttons there; the chat button would cover them. */}
+                  {!/^\/(book|clinic)\//.test(router.pathname) && <PandaBot />}
                   <ErrorBoundary>
                     <RouteChangeHandler>
                       <Component {...pageProps} />

@@ -81,7 +81,7 @@ export function useCaptcha(): UseCaptchaReturn {
   useEffect(() => {
     if (config.provider === 'none') return;
 
-    const scriptUrl = config.provider === 'turnstile' ? CAPTCHA_SCRIPT_URL : RECAPTHA_SCRIPT_URL;
+    const scriptUrl = config.provider === 'turnstile' ? CAPTCHA_SCRIPT_URL : RECAPTCHA_SCRIPT_URL;
     const scriptId = config.provider === 'turnstile' ? 'turnstile-script' : 'recaptcha-script';
 
     loadScript(scriptUrl, scriptId).catch((err) => {
@@ -168,7 +168,7 @@ export function useCaptcha(): UseCaptchaReturn {
 
       if (!document.querySelector(`script[src="${RECAPTCHA_SCRIPT_URL}?render=${config.siteKey}"]`)) {
         const script = document.createElement('script');
-        script.src = `${RECAPTHA_SCRIPT_URL}?render=${config.siteKey}`;
+        script.src = `${RECAPTCHA_SCRIPT_URL}?render=${config.siteKey}`;
         script.async = true;
         script.onload = checkAndExecute;
         script.onerror = () => resolve(null);
