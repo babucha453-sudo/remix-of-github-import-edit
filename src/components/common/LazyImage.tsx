@@ -31,7 +31,7 @@ export function LazyImage({
 
   const isUnsplash = src.includes('unsplash.com');
   const optimizedSrc = isUnsplash && src.includes('?')
-    ? src.split('?')[0] + '?auto=format&fit=crop&q=75'
+    ? src.split('?')[0] + '?auto=format&fit=crop&w=1200&q=75'
     : src;
 
   return (
