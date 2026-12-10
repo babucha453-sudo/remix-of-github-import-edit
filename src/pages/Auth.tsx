@@ -1,3 +1,4 @@
+import { GOOGLE_SIGN_IN } from '@/dir/flags';
 import { useState, useEffect } from 'react';
 import { useNavigate, useLocation, Link } from 'react-router-dom';
 import { useAuth } from '@/hooks/useAuth';
@@ -96,18 +97,22 @@ export default function Auth() {
     const shouldRedirect = ['/auth', '/login', '/signup/dentist'].includes(location.pathname);
     if (!shouldRedirect) return;
 
+    // Only paths on this site are followed.
+    const back = new URLSearchParams(location.search).get('redirect');
     const timer = setTimeout(() => {
-      if (isSuperAdmin || isAdmin) {
+      if (back && /^\/(?![\/\\])[\w\-/?=&%.]*$/.test(back)) {
+        navigate(back, { replace: true });
+      } else if (isSuperAdmin || isAdmin) {
         navigate('/admin', { replace: true });
       } else if (isDentist) {
         navigate('/dashboard?tab=my-dashboard', { replace: true });
       } else {
-        navigate('/onboarding?new=true', { replace: true });
+        navigate('/claim-profile', { replace: true });
       }
-    }, 300);
+    }, isAdmin || isDentist ? 200 : 2000); // roles arrive a moment after the user
 
     return () => clearTimeout(timer);
-  }, [user, roles, isLoading, navigate, location.pathname]);
+  }, [user, roles, isLoading, navigate, location.pathname, location.search]);
 
   const handleLogin = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -130,18 +135,6 @@ export default function Auth() {
       toast.error(error.message.includes('Invalid login credentials') ? 'Invalid email or password' : error.message);
     } else {
       toast.success('Welcome back!');
-      // Force redirect on successful login - useEffect might take time to trigger
-      setTimeout(() => {
-        if (!roles.length) {
-          navigate('/onboarding?new=true', { replace: true });
-        } else if (roles.includes('dentist')) {
-          navigate('/dashboard?tab=my-dashboard', { replace: true });
-        } else if (roles.includes('super_admin') || roles.some(r => ['seo_team', 'content_team', 'marketing_team', 'support_team'].includes(r))) {
-          navigate('/admin', { replace: true });
-        } else {
-          navigate('/onboarding?new=true', { replace: true });
-        }
-      }, 1500);
     }
   };
 
@@ -270,6 +263,7 @@ export default function Auth() {
             </form>
           ) : (
             <>
+              {GOOGLE_SIGN_IN && (<>
               <Button
                 variant="outline"
                 className="w-full mb-6 h-12"
@@ -296,6 +290,7 @@ export default function Auth() {
                   <span className="bg-card px-3 text-muted-foreground">Or continue with email</span>
                 </div>
               </div>
+              </>)}
 
               <Tabs defaultValue="login" className="w-full">
                 <TabsList className="grid w-full grid-cols-2">
@@ -376,13 +371,13 @@ export default function Auth() {
                           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 3v4M3 5h4a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1H3m12 0v4m3-4h4a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1h-4m-6 0a1 1 0 0 1 0 2H8m6 0H8m6 0v8m-3-4v4m0 0h4" />
                         </svg>
                       </div>
-                      <h3 className="font-bold text-base mb-1">Are you a Dentist?</h3>
+                      <h3 className="font-bold text-base mb-1">Do you run a dental practice?</h3>
                       <p className="text-sm text-muted-foreground mb-4">
-                        Use our dedicated signup page for the best onboarding experience. It takes less than 2 minutes.
+                        Find your listing, create an account and send a claim request. Patients do not need an account.
                       </p>
-                      <Link to="/signup/dentist">
+                      <Link to="/claim-profile">
                         <Button className="w-full font-bold shadow-glow">
-                          Sign Up as a Dentist
+                          Claim your practice
                           <svg className="ml-2 h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" />
                           </svg>
@@ -390,6 +385,7 @@ export default function Auth() {
                       </Link>
                     </div>
 
+                    {GOOGLE_SIGN_IN && (<>
                     <div className="relative mb-2">
                       <div className="absolute inset-0 flex items-center">
                         <span className="w-full border-t" />
@@ -416,6 +412,7 @@ export default function Auth() {
                       )}
                       Continue with Google
                     </Button>
+                    </>)}
                   </div>
                 </TabsContent>
               </Tabs>

@@ -359,6 +359,11 @@ export default function ReviewRequestPage() {
                     </div>
                     <h2 className="text-xl font-bold mb-1">We're sorry to hear that</h2>
                     <p className="text-sm text-muted-foreground">Your feedback will help us do better</p>
+                    {request?.clinic?.google_place_id && (
+                      <a className="mt-3 inline-block text-sm font-semibold underline" href={`https://search.google.com/local/writereview?placeid=${request.clinic.google_place_id}`} target="_blank" rel="noopener noreferrer">
+                        You can also post a public review on Google
+                      </a>
+                    )}
                   </div>
                   
                   {/* Patient Name (required) */}

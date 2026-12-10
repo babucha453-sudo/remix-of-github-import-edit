@@ -374,6 +374,11 @@ export default function ReviewFunnelPage() {
                 </div>
                 <h2 className="text-xl font-bold text-foreground mb-1">We're sorry to hear that</h2>
                 <p className="text-muted-foreground text-sm">Help us improve your next visit</p>
+                {getGoogleReviewUrl() && (
+                  <a className="mt-3 inline-block text-sm font-semibold underline" href={getGoogleReviewUrl()!} target="_blank" rel="noopener noreferrer">
+                    You can also post a public review on Google
+                  </a>
+                )}
               </div>
 
               <div className="bg-white rounded-2xl border shadow-sm p-5 space-y-5">

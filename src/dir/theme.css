@@ -305,3 +305,16 @@ a.x-tile:hover { border-color: var(--x-ink); }
   .x-states li { font-size: 13px; }
   .x-pair .x-tile p { display: none; }
 }
+
+/* claim a listing */
+.x-claim { max-width: 620px; margin: 0 auto; display: grid; gap: 10px; }
+.x-claim h2 { font-size: 24px; font-weight: 700; }
+.x-claim .x-btn { cursor: pointer; justify-self: start; }
+.x-claim .x-btn:disabled { opacity: 0.6; }
+.x-claim .x-chips { margin-top: 14px; }
+.x-claim form { display: grid; gap: 4px; }
+.x-claim-list { list-style: none; margin: 0; padding: 0; display: grid; }
+.x-claim-list li { display: flex; gap: 12px; align-items: center; justify-content: space-between; padding: 12px 0; border-top: 1px solid #dfe3ec; }
+.x-claim-list li div { min-width: 0; display: grid; }
+.x-claim-list li span:not(.x-chip) { font-size: 13px; color: #667085; }
+.x-claim-list .x-btn, .x-claim-list .x-chip { flex: none; }

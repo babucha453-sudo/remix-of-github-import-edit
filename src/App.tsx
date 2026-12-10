@@ -29,7 +29,6 @@ const nunito = Nunito({
 import Index from "./pages/Index";
 import AISearchPage from "./pages/AISearchPage";
 import NotFound from "./pages/NotFound";
-import DentistSignupPage from "./pages/DentistSignupPage";
 
 // Lazy-loaded pages - code split for smaller initial bundle
 const Auth = lazyRetry(() => import("./pages/Auth"));
@@ -61,9 +60,6 @@ const BlogPage = lazyRetry(() => import("./pages/BlogPage"));
 const BlogPostPage = lazyRetry(() => import("./pages/BlogPostPage"));
 
 // Business Pages - lazy loaded
-const ClaimProfilePage = lazyRetry(() => import("./pages/ClaimProfilePage"));
-const ListYourPracticePage = lazyRetry(() => import("./pages/ListYourPracticePage"));
-const ListYourPracticeSuccessPage = lazyRetry(() => import("./pages/ListYourPracticeSuccessPage"));
 const PricingPage = lazyRetry(() => import("./pages/PricingPage"));
 const InsurancePage = lazyRetry(() => import("./pages/InsurancePage"));
 const InsuranceDetailPage = lazyRetry(() => import("./pages/InsuranceDetailPage"));
@@ -219,7 +215,6 @@ const App = () => {
                     {/* Auth */}
                     <Route path="/auth" element={<Auth />} />
                     <Route path="/auth/callback" element={<AuthCallback />} />
-                    <Route path="/signup/dentist" element={<DentistSignupPage />} />
                     <Route path="/onboarding" element={<GMBOnboarding />} />
                     <Route path="/gmb-select" element={<GMBBusinessSelection />} />
                     <Route path="/team-invite/:token" element={<TeamInvitePage />} />
@@ -246,9 +241,6 @@ const App = () => {
                     <Route path="/insurance/:insuranceSlug" element={<InsuranceDetailPage />} />
 
                     {/* Business */}
-                    <Route path="/claim-profile" element={<ClaimProfilePage />} />
-                    <Route path="/list-your-practice" element={<ListYourPracticePage />} />
-                    <Route path="/list-your-practice/success" element={<ListYourPracticeSuccessPage />} />
                     <Route path="/review/:clinicId" element={<ReviewFunnelPage />} />
                     <Route path="/rq/:requestCode" element={<ReviewRequestPage />} />
                     <Route path="/appointment/:token" element={<AppointmentManagePage />} />

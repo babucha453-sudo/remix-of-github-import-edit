@@ -145,7 +145,7 @@ export default function ClinicPage({ clinic, about, week, place, nearby, dentist
               <div className="x-card x-feature">
                 <div>
                   <h3>Is this your practice?</h3>
-                  <p>{clinic.record ? 'Send us your details to confirm this page, add hours and take requests.' : 'Claim the listing to fix your details, set hours and receive requests.'}</p>
+                  <p>{clinic.record ? 'Send us your details to confirm this page and add your hours.' : 'Claim the listing to fix your details and set your hours.'}</p>
                 </div>
                 {clinic.record
                   ? <A className="x-btn" href="/list-your-practice" rel="nofollow">Add your details</A>

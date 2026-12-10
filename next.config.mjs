@@ -43,7 +43,7 @@ const nextConfig = {
     const noindex = [{ key: "X-Robots-Tag", value: "noindex, nofollow" }];
     return [
       "admin", "auth", "dashboard", "dashboard-v2", "gmb-select", "onboarding", "unsubscribe",
-      "claim-profile", "list-your-practice/success", "appointment", "book", "form", "review", "rq",
+      "claim-profile", "appointment", "book", "form", "review", "rq",
     ].map((path) => ({ source: `/${path}/:rest*`, headers: noindex }));
   },
 
@@ -55,6 +55,11 @@ const nextConfig = {
       { source: "/find-dentist", destination: "/find-a-dentist", permanent: true },
       { source: "/garments", destination: "/", permanent: true },
       { source: "/cookie-policy", destination: "/privacy", permanent: true },
+      { source: "/list-your-practice/success", destination: "/list-your-practice", permanent: false },
+      // Google sign-in is off, so the Google-only set-up screens lead to claiming instead
+      { source: "/onboarding", destination: "/claim-profile", permanent: false },
+      { source: "/signup/dentist", destination: "/claim-profile", permanent: false },
+      { source: "/gmb-select", destination: "/claim-profile", permanent: false },
     ];
   },
 

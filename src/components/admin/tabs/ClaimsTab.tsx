@@ -20,6 +20,9 @@ export default function ClaimsTab() {
   const [rejectReason, setRejectReason] = useState('');
 
   const handleApprove = async (claim: any) => {
+    const listed = claim.clinic?.phone || 'the number on the practice website';
+    const warning = claim.clinic?.claim_status === 'claimed' ? 'WARNING: this practice is ALREADY CLAIMED. Approving moves it to a new person.\n\n' : '';
+    if (!window.confirm(`${warning}Approve only after you have phoned ${claim.clinic?.name} on ${listed} and the practice confirmed ${claim.requester_name || 'this person'}.\n\nDo not use a number the requester gave you.\n\nHave you done that?`)) return;
     await approveClaim.mutateAsync({ claimId: claim.id, clinicId: claim.clinic_id });
   };
 
@@ -139,11 +142,14 @@ export default function ClaimsTab() {
                       </div>
                       <div>
                         <p className="font-medium">{claim.clinic?.name || 'Unknown Clinic'}</p>
+                        <p className="text-xs text-muted-foreground">Call to verify: {claim.clinic?.phone || 'no number listed'}</p>
                       </div>
                     </div>
                   </TableCell>
                   <TableCell>
                     <div className="space-y-1 text-sm">
+                      {claim.requester_name && <p className="font-medium">{claim.requester_name}</p>}
+                      {claim.requester_phone && <p className="text-muted-foreground">Their phone: {claim.requester_phone}</p>}
                       {claim.business_email && (
                         <div className="flex items-center gap-1 text-muted-foreground">
                           <Mail className="h-3 w-3" />

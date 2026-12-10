@@ -30,7 +30,7 @@ export function useClaimRequests(status?: string) {
     queryFn: async () => {
       let query = supabase
         .from('claim_requests')
-        .select('*, clinic:clinics(id, name, slug)')
+        .select('*, clinic:clinics(id, name, slug, phone, website, claim_status)')
         .order('created_at', { ascending: false });
 
       if (status) query = query.eq('status', status);
